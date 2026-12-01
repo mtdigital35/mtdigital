@@ -2054,6 +2054,269 @@
                 transform: none;
             }
         }
+
+        /* =====================================================================
+           SEKTÖR ETİKETLERİ & AKTİF REFERANSLAR ŞERİDİ
+           ===================================================================== */
+        .sector-strip {
+            margin-top: 2.25rem;
+            padding: 1.4rem 1.5rem;
+            border-radius: 20px;
+            background: rgba(13, 17, 36, 0.72);
+            border: 1px solid var(--border-subtle);
+            text-align: center;
+        }
+
+        .sector-strip-title {
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: var(--cyan);
+            margin-bottom: 0.85rem;
+        }
+
+        .sector-pills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.55rem;
+        }
+
+        .sector-pill {
+            padding: 0.45rem 0.9rem;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .sector-pill:hover,
+        .sector-pill.active {
+            background: rgba(0, 240, 255, 0.14);
+            border-color: var(--border-cyan);
+            color: var(--cyan);
+            transform: translateY(-1px);
+        }
+
+        .clients-trust-row {
+            margin-top: 1.25rem;
+            padding-top: 1.15rem;
+            border-top: 1px solid var(--border-subtle);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 0.55rem;
+            font-size: 0.78rem;
+            color: var(--text-dim);
+        }
+
+        .client-chip {
+            padding: 0.3rem 0.7rem;
+            border-radius: 8px;
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.28);
+            color: #a7f3d0;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .client-chip:hover {
+            background: rgba(16, 185, 129, 0.2);
+            transform: translateY(-1px);
+        }
+
+        /* =====================================================================
+           KENDİ İŞLETME ADINLA CANLI DENE STÜDYOSU
+           ===================================================================== */
+        .studio-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        @media (min-width: 900px) {
+            .studio-grid {
+                grid-template-columns: 6fr 6fr;
+            }
+        }
+
+        .studio-controls {
+            display: flex;
+            flex-direction: column;
+            gap: 1.1rem;
+        }
+
+        .studio-type-btns {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.55rem;
+        }
+
+        .studio-type-btn {
+            padding: 0.65rem 0.55rem;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: var(--text-muted);
+            font-size: 0.78rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .studio-type-btn.active {
+            background: rgba(0, 240, 255, 0.14);
+            border-color: var(--cyan);
+            color: var(--cyan);
+            box-shadow: 0 0 16px rgba(0, 240, 255, 0.14);
+        }
+
+        .studio-preview-stage {
+            display: flex;
+            justify-content: center;
+        }
+
+        .studio-live-card {
+            width: 100%;
+            max-width: 390px;
+            border-radius: 24px;
+            padding: 1.5rem;
+            background: linear-gradient(155deg, rgba(13, 17, 36, 0.96) 0%, rgba(7, 9, 19, 0.98) 100%);
+            border: 1px solid rgba(0, 240, 255, 0.4);
+            box-shadow: 0 18px 46px rgba(0, 0, 0, 0.65), 0 0 28px rgba(0, 240, 255, 0.12);
+            text-align: center;
+        }
+
+        .studio-card-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--cyan);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 1rem;
+        }
+
+        .studio-card-biz {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--text-main);
+            margin-bottom: 0.3rem;
+            word-break: break-word;
+        }
+
+        .studio-card-sub {
+            font-size: 0.82rem;
+            color: var(--text-dim);
+            margin-bottom: 1.1rem;
+        }
+
+        .qr-svg-box {
+            display: inline-flex;
+            padding: 0.7rem;
+            border-radius: 16px;
+            background: #ffffff;
+            box-shadow: 0 8px 24px rgba(0, 240, 255, 0.18);
+            margin-bottom: 1rem;
+        }
+
+        .qr-svg-box svg {
+            display: block;
+            width: 148px;
+            height: 148px;
+        }
+
+        .studio-card-chip {
+            padding: 0.6rem 0.85rem;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            font-family: monospace;
+        }
+
+        /* =====================================================================
+           REHBERE KAYDET (.VCF) & WHATSAPP QR KARTI (İLETİŞİM)
+           ===================================================================== */
+        .btn-vcard {
+            margin-top: 0.65rem;
+            width: 100%;
+            padding: 0.65rem 0.9rem;
+            border-radius: 12px;
+            background: rgba(0, 240, 255, 0.09);
+            border: 1px solid rgba(0, 240, 255, 0.28);
+            color: #a5f3fc;
+            font-size: 0.82rem;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.45rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-vcard:hover {
+            background: rgba(0, 240, 255, 0.18);
+            transform: translateY(-1px);
+        }
+
+        .wa-qr-card {
+            background: rgba(7, 9, 19, 0.92);
+            border: 1px solid var(--border-subtle);
+            border-radius: 18px;
+            padding: 1.25rem;
+            display: flex;
+            align-items: center;
+            gap: 1.1rem;
+        }
+
+        .wa-qr-thumb {
+            flex-shrink: 0;
+            padding: 0.45rem;
+            border-radius: 12px;
+            background: #ffffff;
+        }
+
+        .wa-qr-thumb svg {
+            display: block;
+            width: 88px;
+            height: 88px;
+        }
+
+        .wa-qr-switch {
+            display: flex;
+            gap: 0.4rem;
+            margin-top: 0.6rem;
+        }
+
+        .wa-qr-tab {
+            padding: 0.26rem 0.6rem;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: var(--text-dim);
+            font-size: 0.72rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .wa-qr-tab.active {
+            background: rgba(16, 185, 129, 0.18);
+            border-color: rgba(16, 185, 129, 0.45);
+            color: #6ee7b7;
+        }
     </style>
 </head>
 <body>
@@ -2123,6 +2386,7 @@
             <a href="#portfolyo" class="mobile-nav-link">Ortaklarımız &amp; QR Menüler</a>
             <a href="#iban-kartlari" class="mobile-nav-link">QR IBAN Kartları</a>
             <a href="#nfc-demo" class="mobile-nav-link">NFC &amp; Google Yorum Demosu</a>
+            <a href="#kendin-dene" class="mobile-nav-link">Kendi İşletme Adınla Dene</a>
             <a href="#paketler" class="mobile-nav-link">Paket Seçenekleri</a>
             <a href="#sss" class="mobile-nav-link">Sıkça Sorulan Sorular</a>
             <a href="#iletisim" class="mobile-nav-link">İletişim &amp; Teklif Oluşturucu</a>
@@ -2339,6 +2603,29 @@
                     <button type="button" class="btn-primary" onclick="selectAllServicesAndScroll()">
                         <span>Tüm Hizmetler İçin Fiyat Al →</span>
                     </button>
+                </div>
+            </div>
+
+            <div class="sector-strip">
+                <div class="sector-strip-title">Hangi İşletmeler İçin Hazırlıyoruz? (Tıklayın, Kartınızı Önizleyin)</div>
+                <div class="sector-pills">
+                    <button type="button" class="sector-pill" onclick="applySectorDemo('Örnek Kafe & Bistro', 'menu')">Restoran &amp; Kafe</button>
+                    <button type="button" class="sector-pill" onclick="applySectorDemo('Lezzet Döner & Pide', 'menu')">Döner &amp; Pide</button>
+                    <button type="button" class="sector-pill" onclick="applySectorDemo('Stil Kuaför & Berber', 'iban')">Kuaför &amp; Berber</button>
+                    <button type="button" class="sector-pill" onclick="applySectorDemo('Parlak Oto Yıkama', 'google')">Oto Yıkama &amp; Bakım</button>
+                    <button type="button" class="sector-pill" onclick="applySectorDemo('FitLife Spor Salonu', 'iban')">Spor Salonu</button>
+                    <button type="button" class="sector-pill" onclick="applySectorDemo('Moda Butik Mağaza', 'iban')">Butik &amp; Mağaza</button>
+                    <button type="button" class="sector-pill" onclick="applySectorDemo('Şifa Klinik & Eczane', 'google')">Klinik &amp; Eczane</button>
+                    <button type="button" class="sector-pill" onclick="applySectorDemo('Tatlı Pastane & Fırın', 'menu')">Pastane &amp; Fırın</button>
+                </div>
+                <div class="clients-trust-row">
+                    <span>Canlı Yayındaki İşletmeler:</span>
+                    <a href="#portfolyo" class="client-chip">Bizim Dönerci Musa Usta</a>
+                    <a href="#portfolyo" class="client-chip">Enko'nun Yeri</a>
+                    <a href="#portfolyo" class="client-chip">Can Pide Buca</a>
+                    <a href="#iban-kartlari" class="client-chip">Tolga Doğan</a>
+                    <a href="#iban-kartlari" class="client-chip">Perde Evi</a>
+                    <a href="#iban-kartlari" class="client-chip">Hero Gym</a>
                 </div>
             </div>
         </div>
@@ -2767,9 +3054,65 @@
     </section>
 
     <!-- ===================================================================== -->
+    <!-- 5B-2. KENDİ İŞLETME ADINLA CANLI DENE STÜDYOSU                        -->
+    <!-- ===================================================================== -->
+    <section id="kendin-dene" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag purple">Canlı Kart Önizleme Stüdyosu</span>
+                <h2 class="section-title">Kendi İşletme Adınla Anında Dene</h2>
+                <p class="section-desc">
+                    İşletmenizin adını yazın ve kart türünü seçin; markanıza özel QR kartının telefon ekranında nasıl görüneceğini gerçek QR koduyla hemen görün.
+                </p>
+            </div>
+
+            <div class="glass-card">
+                <div class="studio-grid">
+                    <div class="studio-controls">
+                        <div class="form-group" style="margin-bottom:0;">
+                            <label for="studioBusinessInput" class="form-label" style="margin-bottom:0.45rem;">İşletme / Marka Adınız</label>
+                            <input type="text" id="studioBusinessInput" class="form-input" maxlength="40" value="Örnek Kafe & Bistro" placeholder="Örn: Yıldız Kebap / Moda Kuaför">
+                        </div>
+
+                        <div class="form-group" style="margin-bottom:0;">
+                            <span class="form-label" style="margin-bottom:0.45rem;">Önizlenecek Kart Türü</span>
+                            <div class="studio-type-btns">
+                                <button type="button" class="studio-type-btn active" data-studio-type="iban">QR IBAN Kartı</button>
+                                <button type="button" class="studio-type-btn" data-studio-type="google">Google Yorum</button>
+                                <button type="button" class="studio-type-btn" data-studio-type="menu">QR Menü</button>
+                            </div>
+                        </div>
+
+                        <p style="font-size:0.82rem;color:var(--text-dim);">
+                            Beğendiğiniz tasarımı tek tıkla teklif formuna aktarabilirsiniz; girdiğiniz işletme adı otomatik olarak forma doldurulur.
+                        </p>
+
+                        <button type="button" id="studioOrderBtn" class="btn-primary" style="width:100%;padding:0.9rem;">
+                            <span>Bu İsimle Özel Teklif İste →</span>
+                        </button>
+                    </div>
+
+                    <div class="studio-preview-stage">
+                        <div class="studio-live-card">
+                            <div class="studio-card-top">
+                                <span id="studioCardBadge">QR IBAN KARTI</span>
+                                <span>MT DIGITAL</span>
+                            </div>
+                            <div id="studioCardBiz" class="studio-card-biz">Örnek Kafe &amp; Bistro</div>
+                            <div id="studioCardSub" class="studio-card-sub">Kamerayla okutun, tek dokunuşla IBAN kopyalayın</div>
+                            <div id="studioQrBox" class="qr-svg-box" aria-label="Canlı QR Kod Önizlemesi"></div>
+                            <div id="studioCardChip" class="studio-card-chip">TR00 0000 •••• Tek Tık Kopyala</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
     <!-- 5C. NASIL ÇALIŞIR? (4 ADIMLI KURULUM SÜRECİ)                          -->
     <!-- ===================================================================== -->
-    <section id="nasil-calisir" class="section">
+    <section id="nasil-calisir" class="section section-alt">
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">Hızlı &amp; Sorunsuz Süreç</span>
@@ -2807,7 +3150,7 @@
     <!-- ===================================================================== -->
     <!-- 5D. POPÜLER PAKET KOMBİNASYONLARI                                     -->
     <!-- ===================================================================== -->
-    <section id="paketler" class="section section-alt">
+    <section id="paketler" class="section">
         <div class="container">
             <div class="section-header">
                 <span class="section-tag purple">İhtiyacınıza Göre Seçin</span>
@@ -2869,7 +3212,7 @@
     <!-- ===================================================================== -->
     <!-- 5E. SIKÇA SORULAN SORULAR (SSS)                                       -->
     <!-- ===================================================================== -->
-    <section id="sss" class="section">
+    <section id="sss" class="section section-alt">
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">Merak Edilenler</span>
@@ -2946,7 +3289,7 @@
     <!-- ===================================================================== -->
     <!-- 6. İLETİŞİM & ÇOKLU SEÇİMLİ WHATSAPP TEKLİF OLUŞTURUCU                -->
     <!-- ===================================================================== -->
-    <section id="iletisim" class="section section-alt">
+    <section id="iletisim" class="section">
         <div class="container">
             <div class="contact-wrapper">
                 <div class="section-header" style="margin-bottom: 2.25rem;">
@@ -2986,6 +3329,9 @@
                                     <span>WhatsApp</span>
                                 </a>
                             </div>
+                            <button type="button" class="btn-vcard" onclick="downloadVCard('MT Digital Hat 1', '+905336940251')">
+                                <span>Rehbere Kaydet (.vcf)</span>
+                            </button>
                         </div>
 
                         <div class="phone-card">
@@ -3014,6 +3360,21 @@
                                     </svg>
                                     <span>WhatsApp</span>
                                 </a>
+                            </div>
+                            <button type="button" class="btn-vcard" onclick="downloadVCard('MT Digital Hat 2', '+905539837625')">
+                                <span>Rehbere Kaydet (.vcf)</span>
+                            </button>
+                        </div>
+
+                        <div class="wa-qr-card">
+                            <div id="waQrThumb" class="wa-qr-thumb" aria-label="MT Digital WhatsApp QR Kodu"></div>
+                            <div>
+                                <div style="font-size:0.88rem;font-weight:800;color:var(--text-main);">Telefondan Okut, WhatsApp'tan Yaz</div>
+                                <div style="font-size:0.76rem;color:var(--text-dim);margin-top:0.2rem;">Bilgisayardan bakıyorsanız kameranızı QR koda tutarak doğrudan sohbet başlatabilirsiniz.</div>
+                                <div class="wa-qr-switch">
+                                    <button type="button" class="wa-qr-tab active" data-wa-line="905336940251">Hat 1 QR</button>
+                                    <button type="button" class="wa-qr-tab" data-wa-line="905539837625">Hat 2 QR</button>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -3587,7 +3948,7 @@
         }
 
         // Kaydırma Sırasında Kartları Yumuşakça Görünür Yapar (Scroll Reveal)
-        const revealTargets = document.querySelectorAll('.glass-card, .stat-box, .nfc-stage, .faq-item');
+        const revealTargets = document.querySelectorAll('.glass-card, .stat-box, .nfc-stage, .faq-item, .sector-strip, .wa-qr-card');
         if ('IntersectionObserver' in window) {
             const revealObserver = new IntersectionObserver((entries, obs) => {
                 entries.forEach(entry => {
@@ -3603,6 +3964,348 @@
                 revealObserver.observe(el);
             });
         }
+
+        // =====================================================================
+        // SAF JAVASCRIPT QR KOD ÜRETİCİ, KENDİN DENE STÜDYOSU & REHBERE KAYDET
+        // =====================================================================
+        function createQrMatrix(text) {
+            const bytes = Array.from(new TextEncoder().encode(text));
+            const specs = [
+                { v: 1, size: 21, dataCW: 19, eccCW: 7, align: null },
+                { v: 2, size: 25, dataCW: 34, eccCW: 10, align: 18 },
+                { v: 3, size: 29, dataCW: 55, eccCW: 15, align: 22 },
+                { v: 4, size: 33, dataCW: 80, eccCW: 20, align: 26 },
+                { v: 5, size: 37, dataCW: 108, eccCW: 26, align: 30 }
+            ];
+            const spec = specs.find(s => bytes.length <= s.dataCW - 2) || specs[specs.length - 1];
+            const payload = bytes.slice(0, spec.dataCW - 2);
+
+            const bits = [];
+            const pushBits = (val, len) => {
+                for (let i = len - 1; i >= 0; i--) bits.push((val >> i) & 1);
+            };
+            pushBits(0b0100, 4);
+            pushBits(payload.length, 8);
+            payload.forEach(b => pushBits(b, 8));
+            const maxBits = spec.dataCW * 8;
+            for (let i = 0; i < 4 && bits.length < maxBits; i++) bits.push(0);
+            while (bits.length % 8 !== 0) bits.push(0);
+            const padBytes = [0xec, 0x11];
+            let pi = 0;
+            while (bits.length < maxBits) {
+                pushBits(padBytes[pi % 2], 8);
+                pi++;
+            }
+
+            const dataCW = [];
+            for (let i = 0; i < bits.length; i += 8) {
+                let b = 0;
+                for (let j = 0; j < 8; j++) b = (b << 1) | bits[i + j];
+                dataCW.push(b);
+            }
+
+            const exp = new Uint8Array(512);
+            const log = new Uint8Array(256);
+            let x = 1;
+            for (let i = 0; i < 255; i++) {
+                exp[i] = x;
+                exp[i + 255] = x;
+                log[x] = i;
+                x <<= 1;
+                if (x & 0x100) x ^= 0x11d;
+            }
+            const gfMul = (a, b) => (a === 0 || b === 0 ? 0 : exp[log[a] + log[b]]);
+
+            let gen = [1];
+            for (let i = 0; i < spec.eccCW; i++) {
+                const next = new Array(gen.length + 1).fill(0);
+                const factor = exp[i];
+                for (let j = 0; j < gen.length; j++) {
+                    next[j] ^= gen[j];
+                    next[j + 1] ^= gfMul(gen[j], factor);
+                }
+                gen = next;
+            }
+
+            const msg = dataCW.concat(new Array(spec.eccCW).fill(0));
+            for (let i = 0; i < dataCW.length; i++) {
+                const coef = msg[i];
+                if (coef !== 0) {
+                    for (let j = 0; j < gen.length; j++) {
+                        msg[i + j] ^= gfMul(gen[j], coef);
+                    }
+                }
+            }
+            const allCW = dataCW.concat(msg.slice(dataCW.length));
+
+            const n = spec.size;
+            const grid = Array.from({ length: n }, () => new Array(n).fill(null));
+            const isFunc = Array.from({ length: n }, () => new Array(n).fill(false));
+
+            const setMod = (r, c, val, fn = true) => {
+                if (r >= 0 && r < n && c >= 0 && c < n) {
+                    grid[r][c] = val ? 1 : 0;
+                    if (fn) isFunc[r][c] = true;
+                }
+            };
+
+            const drawFinder = (r0, c0) => {
+                for (let r = -1; r <= 7; r++) {
+                    for (let c = -1; c <= 7; c++) {
+                        const rr = r0 + r, cc = c0 + c;
+                        if (rr < 0 || rr >= n || cc < 0 || cc >= n) continue;
+                        const inOuter = r >= 0 && r <= 6 && c >= 0 && c <= 6 && (r === 0 || r === 6 || c === 0 || c === 6);
+                        const inInner = r >= 2 && r <= 4 && c >= 2 && c <= 4;
+                        setMod(rr, cc, inOuter || inInner, true);
+                    }
+                }
+            };
+            drawFinder(0, 0);
+            drawFinder(0, n - 7);
+            drawFinder(n - 7, 0);
+
+            if (spec.align !== null) {
+                const a = spec.align;
+                for (let r = -2; r <= 2; r++) {
+                    for (let c = -2; c <= 2; c++) {
+                        setMod(a + r, a + c, Math.max(Math.abs(r), Math.abs(c)) !== 1, true);
+                    }
+                }
+            }
+
+            for (let i = 8; i < n - 8; i++) {
+                setMod(6, i, i % 2 === 0, true);
+                setMod(i, 6, i % 2 === 0, true);
+            }
+
+            setMod(n - 8, 8, 1, true);
+            for (let i = 0; i < 9; i++) {
+                if (!isFunc[8][i]) setMod(8, i, 0, true);
+                if (!isFunc[i][8]) setMod(i, 8, 0, true);
+            }
+            for (let i = 0; i < 8; i++) {
+                if (!isFunc[8][n - 1 - i]) setMod(8, n - 1 - i, 0, true);
+                if (!isFunc[n - 1 - i][8]) setMod(n - 1 - i, 8, 0, true);
+            }
+
+            const bitStream = [];
+            allCW.forEach(cw => {
+                for (let i = 7; i >= 0; i--) bitStream.push((cw >> i) & 1);
+            });
+
+            let bitIdx = 0;
+            let up = true;
+            for (let col = n - 1; col > 0; col -= 2) {
+                if (col === 6) col--;
+                for (let step = 0; step < n; step++) {
+                    const r = up ? n - 1 - step : step;
+                    for (let dx = 0; dx < 2; dx++) {
+                        const c = col - dx;
+                        if (!isFunc[r][c]) {
+                            grid[r][c] = bitIdx < bitStream.length ? bitStream[bitIdx++] : 0;
+                        }
+                    }
+                }
+                up = !up;
+            }
+
+            const maskFns = [
+                (r, c) => (r + c) % 2 === 0,
+                (r) => r % 2 === 0,
+                (_, c) => c % 3 === 0,
+                (r, c) => (r + c) % 3 === 0,
+                (r, c) => (Math.floor(r / 2) + Math.floor(c / 3)) % 2 === 0,
+                (r, c) => ((r * c) % 2) + ((r * c) % 3) === 0,
+                (r, c) => (((r * c) % 2) + ((r * c) % 3)) % 2 === 0,
+                (r, c) => (((r + c) % 2) + ((r * c) % 3)) % 2 === 0
+            ];
+
+            const getFormatBits = (maskId) => {
+                const data = (0b01 << 3) | maskId;
+                let d = data << 10;
+                const g = 0x537;
+                for (let i = 14; i >= 10; i--) {
+                    if ((d >> i) & 1) d ^= g << (i - 10);
+                }
+                return ((data << 10) | d) ^ 0x5412;
+            };
+
+            let bestMask = 0;
+            let bestScore = Infinity;
+            for (let m = 0; m < 8; m++) {
+                const candidate = grid.map((row, r) => row.map((v, c) => (isFunc[r][c] ? v : v ^ (maskFns[m](r, c) ? 1 : 0))));
+                let dark = 0;
+                let penalty = 0;
+                for (let r = 0; r < n; r++) {
+                    let run = 1;
+                    for (let c = 0; c < n; c++) {
+                        if (candidate[r][c]) dark++;
+                        if (c > 0) {
+                            if (candidate[r][c] === candidate[r][c - 1]) run++;
+                            else { if (run >= 5) penalty += 3 + (run - 5); run = 1; }
+                        }
+                    }
+                    if (run >= 5) penalty += 3 + (run - 5);
+                }
+                penalty += Math.floor(Math.abs((dark * 100) / (n * n) - 50) / 5) * 10;
+                if (penalty < bestScore) { bestScore = penalty; bestMask = m; }
+            }
+
+            const finalGrid = grid.map((row, r) => row.map((v, c) => (isFunc[r][c] ? v : v ^ (maskFns[bestMask](r, c) ? 1 : 0))));
+            const fmt = getFormatBits(bestMask);
+            for (let i = 0; i < 6; i++) {
+                finalGrid[8][i] = (fmt >> (14 - i)) & 1;
+                finalGrid[i][8] = (fmt >> i) & 1;
+            }
+            finalGrid[8][7] = (fmt >> 8) & 1;
+            finalGrid[8][8] = (fmt >> 7) & 1;
+            finalGrid[7][8] = (fmt >> 6) & 1;
+            for (let i = 0; i < 7; i++) {
+                finalGrid[n - 1 - i][8] = (fmt >> (14 - i)) & 1;
+            }
+            for (let i = 0; i < 8; i++) {
+                finalGrid[8][n - 8 + i] = (fmt >> (7 - i)) & 1;
+            }
+            return finalGrid;
+        }
+
+        function renderQrSvg(containerEl, text) {
+            if (!containerEl) return;
+            const grid = createQrMatrix(text);
+            const n = grid.length;
+            const pad = 2;
+            const vb = n + pad * 2;
+            let rects = '';
+            for (let r = 0; r < n; r++) {
+                for (let c = 0; c < n; c++) {
+                    if (grid[r][c]) {
+                        rects += `<rect x="${c + pad}" y="${r + pad}" width="1" height="1"/>`;
+                    }
+                }
+            }
+            containerEl.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${vb} ${vb}" shape-rendering="crispEdges"><rect width="${vb}" height="${vb}" fill="#ffffff"/><g fill="#070913">${rects}</g></svg>`;
+        }
+
+        // Kendi İşletme Adınla Canlı Dene Stüdyosu
+        const studioMeta = {
+            iban: {
+                badge: 'QR IBAN KARTI',
+                sub: 'Kamerayla okutun, tek dokunuşla IBAN kopyalayın',
+                chip: 'TR00 0000 •••• Tek Tık Kopyala',
+                service: 'QR IBAN Kartı (Tek Tıkla Kopyalanabilir HTML)',
+                shortTag: 'QR IBAN'
+            },
+            google: {
+                badge: 'GOOGLE YORUM KARTI',
+                sub: 'Telefonu yaklaştırın, 5 yıldızlı yorumunuzu paylaşın',
+                chip: '★★★★★ Google Haritalar',
+                service: 'Google Yorum Kartları (NFC & QR)',
+                shortTag: 'Google Yorum'
+            },
+            menu: {
+                badge: 'QR DİJİTAL MENÜ',
+                sub: 'Uygulama indirmeden saniyeler içinde menüyü inceleyin',
+                chip: '🍽️ Güncel Fiyat & Ürün Listesi',
+                service: 'QR Kodlu HTML Dijital Menü',
+                shortTag: 'QR Menu'
+            }
+        };
+
+        let activeStudioType = 'iban';
+        const studioInput = document.getElementById('studioBusinessInput');
+        const studioTypeBtns = document.querySelectorAll('.studio-type-btn');
+        const studioQrBox = document.getElementById('studioQrBox');
+        const studioOrderBtn = document.getElementById('studioOrderBtn');
+
+        function renderStudioCard() {
+            const rawName = (studioInput ? studioInput.value.trim() : '') || 'İşletmeniz';
+            const meta = studioMeta[activeStudioType] || studioMeta.iban;
+
+            document.getElementById('studioCardBadge').textContent = meta.badge;
+            document.getElementById('studioCardBiz').textContent = rawName;
+            document.getElementById('studioCardSub').textContent = meta.sub;
+            document.getElementById('studioCardChip').textContent = meta.chip;
+
+            const safeLabel = rawName.slice(0, 24);
+            const qrUrl = `https://wa.me/905336940251?text=${encodeURIComponent(safeLabel + ' - ' + meta.shortTag)}`;
+            renderQrSvg(studioQrBox, qrUrl.slice(0, 102));
+        }
+
+        studioTypeBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                activeStudioType = btn.dataset.studioType;
+                studioTypeBtns.forEach(b => b.classList.toggle('active', b === btn));
+                renderStudioCard();
+            });
+        });
+
+        if (studioInput) {
+            studioInput.addEventListener('input', renderStudioCard);
+            renderStudioCard();
+        }
+
+        if (studioOrderBtn) {
+            studioOrderBtn.addEventListener('click', () => {
+                const bizName = (studioInput ? studioInput.value.trim() : '') || '';
+                const nameInput = document.getElementById('businessName');
+                if (nameInput && bizName) {
+                    nameInput.value = bizName;
+                }
+                const meta = studioMeta[activeStudioType] || studioMeta.iban;
+                selectServiceAndScroll(meta.service);
+            });
+        }
+
+        // Sektör Etiketinden Canlı Stüdyoyu Tetikler
+        function applySectorDemo(sampleName, cardType) {
+            if (studioInput) studioInput.value = sampleName;
+            activeStudioType = cardType || 'iban';
+            studioTypeBtns.forEach(b => b.classList.toggle('active', b.dataset.studioType === activeStudioType));
+            renderStudioCard();
+            const studioSec = document.getElementById('kendin-dene');
+            if (studioSec) studioSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            showToast(`${sampleName} örneği hazırlandı`);
+        }
+
+        // Tek Tıkla Rehbere Kaydet (.vcf vCard İndirici)
+        function downloadVCard(label, phone) {
+            const vcard = [
+                'BEGIN:VCARD',
+                'VERSION:3.0',
+                `FN:${label}`,
+                'ORG:MT Digital',
+                `TEL;TYPE=CELL,VOICE:${phone}`,
+                'NOTE:QR Menu, QR IBAN Karti, Ozel Web Tasarim & NFC Cozumleri',
+                'END:VCARD'
+            ].join('\r\n');
+            const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `${label.toLowerCase().replace(/\s+/g, '-')}.vcf`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            setTimeout(() => URL.revokeObjectURL(url), 1000);
+            showToast('Rehber dosyası (.vcf) indirildi ✓');
+        }
+
+        // İletişim Bölümündeki Canlı WhatsApp QR Kodu
+        const waQrThumb = document.getElementById('waQrThumb');
+        const waQrTabs = document.querySelectorAll('.wa-qr-tab');
+
+        function renderContactWaQr(lineNumber) {
+            renderQrSvg(waQrThumb, `https://wa.me/${lineNumber}`);
+        }
+
+        waQrTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                waQrTabs.forEach(t => t.classList.toggle('active', t === tab));
+                renderContactWaQr(tab.dataset.waLine);
+            });
+        });
+
+        renderContactWaQr('905336940251');
     </script>
 </body>
 </html>
