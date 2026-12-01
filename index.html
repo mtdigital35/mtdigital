@@ -737,17 +737,22 @@
             }
         }
 
+        /* 3'lü QR IBAN Kartı Vitrini */
         .iban-showcase-grid {
             display: grid;
             grid-template-columns: 1fr;
             gap: 1.75rem;
-            max-width: 960px;
-            margin: 0 auto;
         }
 
         @media (min-width: 768px) {
             .iban-showcase-grid {
                 grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1100px) {
+            .iban-showcase-grid {
+                grid-template-columns: repeat(3, 1fr);
             }
         }
 
@@ -1753,6 +1758,7 @@
             </div>
 
             <div class="iban-showcase-grid">
+                <!-- IBAN PROJESİ 1: TOLGA DOĞAN — QR IBAN KARTI -->
                 <article class="glass-card project-card">
                     <div class="project-head">
                         <div>
@@ -1801,6 +1807,7 @@
                     </div>
                 </article>
 
+                <!-- IBAN PROJESİ 2: PERDE EVİ — QR IBAN KARTI -->
                 <article class="glass-card project-card">
                     <div class="project-head">
                         <div>
@@ -1842,6 +1849,55 @@
                             <span>Tam Ekran Önizle</span>
                         </button>
                         <a href="https://mtdigital35.github.io/perdeeviban/"
+                           target="_blank" rel="noopener noreferrer"
+                           class="btn-ext">
+                            <span>Yeni Sekmede Aç ↗</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- IBAN PROJESİ 3: HERO GYM — QR IBAN KARTI -->
+                <article class="glass-card project-card">
+                    <div class="project-head">
+                        <div>
+                            <span class="project-kicker purple">QR Kodlu HTML IBAN Kartı</span>
+                            <h3 class="project-title">Hero Gym — QR IBAN Kartı</h3>
+                        </div>
+                        <span class="status-pill"><span class="status-dot"></span>Canlı Yayın</span>
+                    </div>
+
+                    <div class="device-frame purple-border">
+                        <div class="device-topbar">
+                            <div class="traffic-dots">
+                                <span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span>
+                            </div>
+                            <span class="device-url">herogymiban/index.html</span>
+                            <span>IBAN</span>
+                        </div>
+                        <iframe src="https://mtdigital35.github.io/herogymiban/"
+                                title="Hero Gym — QR IBAN Kartı"
+                                loading="lazy"
+                                class="device-iframe">
+                        </iframe>
+                    </div>
+
+                    <p class="project-desc">
+                        Hero Gym için hazırlanan tek dokunuşla kopyalanabilir QR IBAN Kartı HTML sayfası. Üyelik ve ödeme işlemlerini hızlandıran canlı ekranı pencere içinden test edebilirsiniz.
+                    </p>
+
+                    <div class="project-actions">
+                        <button type="button"
+                                onclick="openFullPreview('https://mtdigital35.github.io/herogymiban/', 'Hero Gym — QR IBAN Kartı')"
+                                class="btn-preview purple">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <polyline points="9 21 3 21 3 15"></polyline>
+                                <line x1="21" y1="3" x2="14" y2="10"></line>
+                                <line x1="3" y1="21" x2="10" y2="14"></line>
+                            </svg>
+                            <span>Tam Ekran Önizle</span>
+                        </button>
+                        <a href="https://mtdigital35.github.io/herogymiban/"
                            target="_blank" rel="noopener noreferrer"
                            class="btn-ext">
                             <span>Yeni Sekmede Aç ↗</span>
@@ -2014,7 +2070,7 @@
     </footer>
 
     <!-- ===================================================================== -->
-    <!-- TAM EKRAN ÖNİZLEME MODALI                                        -->
+    <!-- TAM EKRAN HTML ÖNİZLEME MODALI                                        -->
     <!-- ===================================================================== -->
     <div id="previewModal" class="modal-backdrop">
         <div class="modal-window">
