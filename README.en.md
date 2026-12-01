@@ -34,15 +34,18 @@ This repository contains the official showcase, live portfolio, interactive prod
 
 ```text
 MT DIGITAL/
-├── index.html      # Complete application (HTML5 + CSS3 + Vanilla JS + SVG Logo/Favicon + QR Generator)
+├── index.html      # Complete application (HTML5 + CSS3 + Vanilla JS + TR/EN i18n Engine + SVG Logo/Favicon + QR Generator)
+├── robots.txt      # Search engine and AI crawler directive (Allow: /)
+├── llms.txt        # Bilingual summary file for AI search engines (ChatGPT, Perplexity, Gemini, etc.)
 ├── README.md       # Turkish comprehensive project documentation
 └── README.en.md    # English comprehensive project documentation (this file)
 ```
 
 ### Architectural Principles (Critical)
-* **Single-File Architecture:** Everything lives inside `index.html` (4,530 lines, ~190 KB). No external CSS frameworks (Tailwind/Bootstrap), JS libraries, CDN scripts, or build tools (Webpack/Vite/Node) are required at runtime.
-* **Zero-Effort Deployment:** Even a non-technical owner can publish the entire site by uploading `index.html` alone to GitHub Pages or any static web host.
+* **Single-File Core Architecture:** The entire UI and interactivity live inside `index.html` (5,241 lines, ~239 KB). No external CSS frameworks (Tailwind/Bootstrap), JS libraries, CDN scripts, or build tools (Webpack/Vite/Node) are required at runtime. `robots.txt` and `llms.txt` are lightweight root helper files for search and AI crawler discovery.
+* **Zero-Effort Deployment:** Even a non-technical owner can publish the site by uploading the folder (or even `index.html` alone) to GitHub Pages or any static web host.
 * **Alternating Section Rhythm:** Sections alternate cleanly between `class="section"` and `class="section section-alt"` for visual hierarchy.
+* **Default Language & Bilingual Experience:** The site always opens in **Turkish (`tr`)** by default for the primary Türkiye audience. Visitors can click **`TR | EN`** (`#langSwitcher`) in the top-right header to translate the entire site into natural English (or open `?lang=en` directly for international traffic) and switch back to Turkish losslessly.
 
 ---
 
@@ -98,35 +101,43 @@ MT DIGITAL/
   * `.iframe-loader` spinner overlays inside `.device-screen-wrap` (hidden on `load` or 6s fallback timeout).
   * `#previewModal` implements `role="dialog"`, `aria-modal="true"`, `Escape` key dismissal, backdrop click dismissal, and focus restoration (`lastFocusedElement`).
 
-### SEO & Metadata
-* Open Graph (`og:type`, `og:locale`, `og:site_name`, `og:title`, `og:description`) and Twitter Card meta tags.
-* Inline `data:image/svg+xml` Favicon matching the geometric MT Digital brand logo.
-* JSON-LD (`ProfessionalService`) structured data block.
+### SEO, Local/Global Traffic & Structured Data
+* **Local (İzmir & Türkiye) + International SEO:**
+  * Geo meta tags (`geo.region="TR-35"`, `geo.placename="İzmir, Türkiye"`) and bilingual high-intent `keywords` metadata.
+  * `robots` (`index, follow, max-image-preview:large, max-snippet:-1`) directive plus root `robots.txt`.
+  * Bilingual `llms.txt` for AI search engines.
+* **Open Graph & Favicon:** `og:locale` (`tr_TR`), `og:locale:alternate` (`en_US`), Twitter Card tags, and inline `data:image/svg+xml` Favicon matching the geometric MT Digital brand logo.
+* **Expanded JSON-LD (`@graph`):** `ProfessionalService` (İzmir, Türkiye, and Worldwide coverage + `OfferCatalog` + `Turkish`/`English` languages) and a 5-question `FAQPage` schema for Google rich results.
 
-### Pure-JS QR Encoder & Key Functions
+### Bilingual Engine (`TR | EN`) & Pure-JS Functions
+* `captureTrSnapshot()` & `setLanguage(lang)`: Captures every original Turkish string/HTML/placeholder/aria/title on startup into `trSnapshot`. Clicking `EN` applies `i18nEn` across 260+ keys, updates `<title>`, `<meta name="description">`, WhatsApp links, and dynamic widgets; clicking `TR` restores original Turkish losslessly.
+* **Default Load Language:** Always initializes in `'tr'` unless `?lang=en` is explicitly passed in the URL.
 * `createQrMatrix(text)` & `renderQrSvg(containerEl, text)`: Implements ISO/IEC 18004 Byte mode for **Versions 1–5 (ECC Level L)** completely client-side (GF(256) Reed-Solomon ECC, 8-mask penalty scoring, BCH(15,5) format bits) and renders crisp `<svg>` QR codes with a white quiet zone.
-* `openFullPreview(url, title)` / `closeFullPreview()`: Controls the full-screen project preview modal.
-* `selectServiceAndScroll(serviceValue)`, `selectPackageAndScroll(serviceValues)`, `selectAllServicesAndScroll()`: Syncs service/package/demo/studio selections directly into `#whatsappQuoteForm` checkboxes and smoothly scrolls to `#iletisim`.
-* `buildValidatedQuoteMessage()`: Shared validation and WhatsApp message formatter used by both form submission and the "Copy Message" (`#copyQuoteBtn`) action.
-* `renderNfcPreview(modeKey, animateTap)`: Drives the interactive `#nfc-demo` phone simulator.
-* `renderStudioCard()` & `applySectorDemo(sampleName, cardType)`: Drives the `#kendin-dene` live custom card studio and generates real `wa.me` QR codes.
-* `downloadVCard(label, phone)`: Generates and downloads a `.vcf` vCard contact file via `Blob`.
+* `openFullPreview(url, name, kind)` / `closeFullPreview()`: Controls the full-screen project preview modal.
+* `selectServiceAndScroll(serviceKey)`, `selectPackageAndScroll(serviceKeys)`, `selectAllServicesAndScroll()`: Syncs service/package/demo/studio selections via stable `data-service-key` (`menu`, `iban`, `web`, `google`, `instagram`) into `#whatsappQuoteForm` checkboxes and smoothly scrolls to `#iletisim`.
+* `buildValidatedQuoteMessage()`: Shared validation and language-aware WhatsApp message formatter used by both form submission and `#copyQuoteBtn`.
+* `renderNfcPreview(modeKey, animateTap)`: Drives the interactive `#nfc-demo` phone simulator in the active language.
+* `renderStudioCard()` & `applySectorDemo(sectorKey, cardType)`: Drives the `#kendin-dene` live custom card studio and generates real `wa.me` QR codes.
+* `downloadVCard(lineNum)`: Generates and downloads a localized `.vcf` vCard contact file via `Blob`.
 * `renderContactWaQr(lineNumber)`: Renders the scannable Line 1 / Line 2 WhatsApp QR code in `#iletisim`.
-* `copyText(text, successMsg)` & `showToast(text)`: Clipboard writer (`navigator.clipboard` with `execCommand` fallback) and toast feedback.
+* `copyText(text, successMsg)`, `copyPhone(lineNum)` & `showToast(text)`: Clipboard writer (`navigator.clipboard` with `execCommand` fallback) and toast feedback.
 
 ---
 
 ## 8. Guidelines for Developers & AI Agents
 
-Anyone (human or AI) modifying this repository should follow these rules:
+> **MANDATORY DOCUMENTATION RULE (FOR ALL DEVELOPERS & AI AGENTS):**
+> Whenever **any change, feature addition, refactor, or technical update** is made to this project, all relevant notes, new IDs/functions/files, and architectural decisions **MUST be documented in both `README.md` and `README.en.md`.** This ensures any human developer or AI assistant reading the repository always has complete, up-to-date context.
 
-1. **Preserve the Single-File Architecture:** Do not split CSS or JS into external files or introduce build pipelines unless explicitly requested by the owner.
+Anyone (human or AI) modifying this repository must also follow these rules:
+
+1. **Preserve the Single-File Core:** Do not split CSS or JS out of `index.html` or introduce build pipelines unless explicitly requested (`robots.txt` and `llms.txt` are standalone crawler helper files only).
 2. **Non-Destructive Changes:** Never delete existing services, live portfolio embeds, phone lines, or working interactive features unless instructed.
-3. **Keep Service Value Strings Synchronized:** The `value` attributes on `input[name="selectedServices"]` inside `#servicesCheckboxGroup` must match the exact strings passed to `selectServiceAndScroll(...)`, `selectPackageAndScroll(...)`, `nfcModes[...].serviceValue`, and `studioMeta[...].service`.
+3. **Preserve Bilingual (`TR | EN`) Coverage & Service Keys:** Tag every new visible string with `data-i18n` (or `data-i18n-html` / `data-i18n-placeholder`) and add its English translation to `i18nEn`. Always match form checkboxes using `data-service-key` (`menu`, `iban`, `web`, `google`, `instagram`). The initial language on load must remain `tr`.
 4. **Respect the QR Payload Limit:** `createQrMatrix` supports Versions 1–5 ECC-L (single block, maximum **106 UTF-8 bytes**). Keep dynamic QR URLs within ~102–106 bytes.
 5. **Maintain Alternating Section Backgrounds:** When adding or reordering `<section>` blocks, keep `section` and `section section-alt` alternating cleanly.
 6. **No Fabricated Claims & Unique IDs:** Never invent fake customer testimonials or dead external links, and ensure every HTML `id` remains unique.
-7. **Post-Edit Verification:** Validate JavaScript syntax, `JSON-LD` parsing, unique `id`s, and balanced HTML tags after any edit.
+7. **Post-Edit Verification & README Sync:** Validate JavaScript syntax, zero missing `i18nEn` keys, `JSON-LD` parsing, unique `id`s, and balanced HTML tags after any edit, then update both `README.md` and `README.en.md`.
 
 ---
 

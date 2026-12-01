@@ -34,15 +34,18 @@ Bu depo, **MT Digital**'in resmi tanıtım, canlı portföy, etkileşimli demo v
 
 ```text
 MT DIGITAL/
-├── index.html      # Tüm site (HTML5 + CSS3 + Vanilla JS + SVG Logo/Favicon + QR Üretici)
+├── index.html      # Tüm site (HTML5 + CSS3 + Vanilla JS + TR/EN Dil Motoru + SVG Logo/Favicon + QR Üretici)
+├── robots.txt      # Arama motoru ve yapay zeka botları için tarama izni (Allow: /)
+├── llms.txt        # Yapay zeka arama motorları (ChatGPT, Perplexity, Gemini vb.) için özet bilgi dosyası
 ├── README.md       # Türkçe kapsamlı proje dokümantasyonu (bu dosya)
 └── README.en.md    # İngilizce kapsamlı proje dokümantasyonu
 ```
 
 ### Mimari İlkeler (Çok Önemli)
-* **Tek Dosya İlkesi:** Sitenin tamamı `index.html` (4530 satır, ~190 KB) içindedir. Harici CSS framework'ü (Tailwind/Bootstrap), JS kütüphanesi veya build aracı (Webpack/Vite/Node) **kullanılmaz**.
-* **Taşınabilirlik:** Teknik bilgisi olmayan bir kullanıcı bile yalnızca `index.html` dosyasını GitHub Pages veya herhangi bir statik sunucuya yükleyerek siteyi eksiksiz çalıştırabilir.
+* **Tek Dosya İlkesi (Çekirdek Uygulama):** Sitenin tüm görünümü ve etkileşimi `index.html` (5241 satır, ~239 KB) içindedir. Harici CSS framework'ü (Tailwind/Bootstrap), JS kütüphanesi veya build aracı (Webpack/Vite/Node) **kullanılmaz**. `robots.txt` ve `llms.txt` yalnızca arama motoru/AI keşfi için kök dizinde yer alan yardımcı metin dosyalarıdır.
+* **Taşınabilirlik:** Teknik bilgisi olmayan bir kullanıcı bile dosyaları GitHub Pages veya herhangi bir statik sunucuya yükleyerek (yalnızca `index.html` yüklense bile site eksiksiz çalışır) sıfır ayar ile yayına alabilir.
 * **Bölüm Arka Plan Ritmi:** Sayfadaki bölümler görsel ayrım için sırayla `class="section"` ve `class="section section-alt"` şeklinde dönüşümlü ilerler.
+* **Varsayılan Dil & Çift Dilli Kullanım:** Site ilk açılışta ana hedef kitle olan Türkiye için daima **Türkçe (`tr`)** açılır. Sağ üstteki **`TR | EN`** seçicisi (`#langSwitcher`) ile tüm arayüz, kartlar, SSS, NFC/Stüdyo demoları ve WhatsApp teklif mesajı eksiksiz İngilizceye çevrilebilir (uluslararası trafik için `?lang=en` URL parametresi de desteklenir).
 
 ---
 
@@ -98,35 +101,43 @@ MT DIGITAL/
   * `iframe` yüklenme süresince `.iframe-loader` spinner katmanı (`load` olayı veya 6 sn güvenlik zaman aşımı ile kapanır).
   * `#previewModal` üzerinde `role="dialog"`, `aria-modal="true"`, `Escape` kapatma ve odak geri yükleme (`lastFocusedElement`).
 
-### SEO & Meta
-* Open Graph (`og:type`, `og:locale`, `og:site_name`, `og:title`, `og:description`) ve Twitter Card etiketleri.
-* Inline `data:image/svg+xml` Favicon (harici `.ico`/`.png` dosyası gerektirmez).
-* `application/ld+json` biçiminde `ProfessionalService` yapısal verisi.
+### SEO, Yerel/Global Trafik & Yapısal Veri
+* **Yerel (İzmir & Türkiye) + Global SEO:**
+  * `geo.region` (`TR-35`), `geo.placename` (`İzmir, Türkiye`) ve çift dilli yüksek niyetli `keywords` meta etiketleri.
+  * `robots` (`index, follow, max-image-preview:large, max-snippet:-1`) yönergesi ve kök dizindeki `robots.txt`.
+  * Yapay zeka arama motorları için çift dilli `llms.txt` özet dosyası.
+* **Open Graph & Favicon:** `og:locale` (`tr_TR`), `og:locale:alternate` (`en_US`), Twitter Card etiketleri ve harici dosya gerektirmeyen inline `data:image/svg+xml` Favicon.
+* **Genişletilmiş JSON-LD (`@graph`):** `ProfessionalService` (İzmir, Türkiye ve Worldwide hizmet alanı + `OfferCatalog` hizmet listesi + `Turkish`/`English` dilleri) ve Google aramalarında zengin sonuçlar için 5 soruluk `FAQPage` şeması.
 
-### Saf JavaScript QR Kod Üreticisi & Ana Fonksiyonlar
+### Çift Dilli Çeviri Sistemi (`TR | EN`) & Saf JS Fonksiyonları
+* `captureTrSnapshot()` & `setLanguage(lang)`: Sayfa açılışında orijinal Türkçe metinleri/HTML'leri `trSnapshot` içine yedekler. `EN` seçildiğinde `i18nEn` sözlüğünden 260+ metin/HTML/placeholder/aria alanını, `<title>` ve `<meta name="description">` etiketlerini, WhatsApp bağlantılarını ve dinamik bileşenleri İngilizceye çevirir; `TR` seçildiğinde orijinal Türkçeye birebir döner.
+* **Varsayılan Açılış:** `currentLang` daima `'tr'` başlar; yalnızca URL'de `?lang=en` parametresi varsa İngilizce açılır.
 * `createQrMatrix(text)` & `renderQrSvg(containerEl, text)`: Harici API olmadan ISO/IEC 18004 Byte modunda **Versiyon 1–5 (ECC Seviye L)** QR matrisi üretir (GF(256) Reed-Solomon hata düzeltme, maske puanlama, BCH(15,5) format bitleri) ve `<svg>` olarak çizer.
-* `openFullPreview(url, title)` / `closeFullPreview()`: Tam ekran proje önizleme modalını yönetir.
-* `selectServiceAndScroll(serviceValue)`, `selectPackageAndScroll(serviceValues)`, `selectAllServicesAndScroll()`: Hizmet kartları, paketler, NFC demo ve stüdyodan gelen seçimleri `#whatsappQuoteForm` onay kutularına senkronize eder ve `#iletisim` bölümüne kaydırır.
-* `buildValidatedQuoteMessage()`: WhatsApp gönderimi ve "Mesajı Kopyala" butonunun paylaştığı doğrulama ve mesaj biçimlendirme yardımcısı.
-* `renderNfcPreview(modeKey, animateTap)`: `#nfc-demo` ekranını günceller.
-* `renderStudioCard()` & `applySectorDemo(sampleName, cardType)`: `#kendin-dene` canlı kartını ve gerçek `wa.me` QR kodunu günceller.
-* `downloadVCard(label, phone)`: `Blob` kullanarak tarayıcı içinde `.vcf` rehber dosyası oluşturup indirir.
+* `openFullPreview(url, name, kind)` / `closeFullPreview()`: Tam ekran proje önizleme modalını yönetir.
+* `selectServiceAndScroll(serviceKey)`, `selectPackageAndScroll(serviceKeys)`, `selectAllServicesAndScroll()`: Hizmet kartları, paketler, NFC demo ve stüdyodan gelen seçimleri `data-service-key` (`menu`, `iban`, `web`, `google`, `instagram`) üzerinden `#whatsappQuoteForm` onay kutularına senkronize eder ve `#iletisim` bölümüne kaydırır.
+* `buildValidatedQuoteMessage()`: Seçili dile göre WhatsApp gönderimi ve "Mesajı Kopyala" butonunun paylaştığı doğrulama ve mesaj biçimlendirme yardımcısı.
+* `renderNfcPreview(modeKey, animateTap)`: `#nfc-demo` ekranını aktif dile göre günceller.
+* `renderStudioCard()` & `applySectorDemo(sectorKey, cardType)`: `#kendin-dene` canlı kartını ve gerçek `wa.me` QR kodunu aktif dile göre günceller.
+* `downloadVCard(lineNum)`: `Blob` kullanarak tarayıcı içinde aktif dile uygun `.vcf` rehber dosyası oluşturup indirir.
 * `renderContactWaQr(lineNumber)`: `#iletisim` bölümündeki Hat 1 / Hat 2 WhatsApp QR kodunu çizer.
-* `copyText(text, successMsg)` & `showToast(text)`: Pano kopyalama (`navigator.clipboard` + fallback) ve alt bildirim balonu.
+* `copyText(text, successMsg)`, `copyPhone(lineNum)` & `showToast(text)`: Pano kopyalama (`navigator.clipboard` + fallback) ve alt bildirim balonu.
 
 ---
 
 ## 8. Geliştiriciler ve Yapay Zeka Asistanları İçin Çalışma Kuralları
 
-Bu projede değişiklik yapacak bir geliştirici veya yapay zeka asistanı şu kurallara uymalıdır:
+> **ZORUNLU DOKÜMANTASYON KURALI (TÜM GELİŞTİRİCİLER & YAPAY ZEKALAR İÇİN):**
+> Bu projede yapılan **her değişiklikte, yeni özellik eklemesinde, düzenlemede veya teknik güncellemede**, yazılması gereken tüm notlar, yeni ID/fonksiyon/dosya adları ve önemli kararlar **hem `README.md` hem de `README.en.md` dosyalarına eksiksiz olarak yazılmalıdır.** Böylece projeyi sonradan açan başka bir insan veya yapay zeka asistanı sitenin güncel yapısını, amaçlarını ve kurallarını tek seferde eksiksiz anlayabilir.
 
-1. **Tek Dosya Yapısını Koru:** Kullanıcı aksini istemedikçe ayrı `.css`, `.js` veya build yapılandırma dosyaları oluşturmayın; tüm değişiklikleri `index.html` içinde modüler yorum blokları altında tutun.
+Bu projede değişiklik yapacak bir geliştirici veya yapay zeka asistanı ayrıca şu kurallara uymalıdır:
+
+1. **Tek Dosya Yapısını Koru:** Kullanıcı aksini istemedikçe ayrı `.css`, `.js` veya build yapılandırma dosyaları oluşturmayın; tüm uygulama kodunu `index.html` içinde modüler yorum blokları altında tutun (`robots.txt` ve `llms.txt` hariç).
 2. **Mevcut İçeriği Bozma / Eksiltme:** Mevcut hizmetleri, müşteri projelerini, telefon numaralarını veya çalışan etkileşimleri silmeden genişletme yapın.
-3. **Checkbox Değer Sözleşmesini Koru:** `#servicesCheckboxGroup` içindeki `input[name="selectedServices"]` `value` değerleri; `selectServiceAndScroll(...)`, `selectPackageAndScroll(...)`, `nfcModes[...].serviceValue` ve `studioMeta[...].service` ile **birebir aynı string** olmalıdır. Bir yerde değiştirilirse diğerlerinde de güncellenmelidir.
+3. **Çift Dil (`TR | EN`) & Anahtar Sözleşmesini Koru:** Eklenen her yeni görünür metne `data-i18n` (veya `data-i18n-html` / `data-i18n-placeholder`) ekleyin ve karşılığını `i18nEn` içine mutlaka yazın. Onay kutusu eşleştirmelerinde metin yerine `data-service-key` (`menu`, `iban`, `web`, `google`, `instagram`) kullanın. Site ilk açılışta daima `tr` başlamalıdır.
 4. **QR Kapasite Sınırına Dikkat Et:** `createQrMatrix` Versiyon 1–5 ECC-L destekler (tek blok, en fazla **106 UTF-8 byte**). Dinamik QR URL'leri 102–106 byte sınırını aşmamalıdır.
 5. **Bölüm Arka Planlarını Koru:** Yeni `<section>` eklenirken komşu bölümlerle `section` / `section section-alt` sırasının bozulmamasına dikkat edin.
 6. **Gerçekçi Veri & ID Tekilliği:** Sahte müşteri yorumları veya çalışmayan örnek linkler eklemeyin; tüm `id` özniteliklerinin benzersiz olduğundan emin olun.
-7. **Doğrulama:** Düzenleme sonrasında JS sözdizimini (`new Function` veya tarayıcı konsolu), `JSON-LD` geçerliliğini, `id` tekilliğini ve açılan/kapanan HTML etiket dengesini kontrol edin.
+7. **Doğrulama & README Güncellemesi:** Düzenleme sonrasında JS sözdizimini, `i18nEn` anahtar eksiksizliğini, `JSON-LD` geçerliliğini, `id` tekilliğini ve HTML etiket dengesini doğrulayın; ardından `README.md` + `README.en.md` dosyalarını güncelleyin.
 
 ---
 

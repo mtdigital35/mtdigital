@@ -1,0 +1,26 @@
+# MT Digital — Dijital Menü, QR IBAN Kartı, Özel Web Tasarım & NFC/QR Çözümleri
+
+> İzmir ve Türkiye başta olmak üzere dünya genelindeki işletmeler için ışık hızında QR kodlu HTML menüler, tek tıkla kopyalanabilir QR IBAN kartları, özel tasarım web siteleri ve NFC/QR Google Yorum, Instagram & WhatsApp akıllı kartları.
+
+## Hizmetler / Services (TR & EN)
+- **QR Kodlu HTML Dijital Menüler (HTML QR Digital Menus):** Uygulama indirmeden saniyeler içinde açılan, sıfır baskı maliyetli masaya özel dijital menüler.
+- **QR IBAN Kartları (One-Tap Copy QR IBAN Cards):** Kasada veya masada okutulup tek dokunuşla hatasız IBAN ve alıcı adı kopyalama sağlayan HTML ödeme kartları.
+- **Özel Web Siteleri & HTML Sayfalar (Custom Business Websites):** Ömür boyu ücretsiz statik hosting altyapısına uygun, %100 mobil uyumlu özel HTML web siteleri.
+- **Google Yorum & Puan Kartları (NFC & QR Google Review Cards):** Google Haritalar üzerinde 5 yıldız yorum ve yerel arama görünürlüğü artışı sağlayan temassız kartlar.
+- **Instagram & WhatsApp NFC Kartları (Smart Social NFC Cards):** Tek dokunuşla Instagram profili açan ve numara kaydetmeden direkt WhatsApp sohbeti başlatan akıllı kartlar.
+
+## Kapsam / Service Area
+- **Yerel Odak:** İzmir (Buca ve tüm ilçeler) ve Türkiye geneli esnaf, kafe, restoran, spor salonu, kuaför, klinik, mağaza ve tüm KOBİ'ler.
+- **Uluslararası / International:** English-ready services and bilingual web presence (`?lang=en` supported) for global businesses and hospitality brands.
+
+## Canlı Örnekler / Live Portfolio
+- Bizim Dönerci Musa Usta (QR Menü): https://murotos.github.io/bizimdonercimusaustamenu/bizim-donerci-musa-usta-menu.html
+- Enko'nun Yeri (QR Menü): https://murotos.github.io/enkomenu/enko-menu.html
+- Can Pide Buca (QR Menü): https://murotos.github.io/canpidemenu/
+- Tolga Doğan (QR IBAN Kartı): https://mtdigital35.github.io/tolgadoganiban/
+- Perde Evi (QR IBAN Kartı): https://mtdigital35.github.io/perdeeviban/
+- Hero Gym (QR IBAN Kartı): https://mtdigital35.github.io/herogymiban/
+
+## İletişim / Contact
+- Hat 1 / Line 1: +90 533 694 02 51 (https://wa.me/905336940251)
+- Hat 2 / Line 2: +90 553 983 76 25 (https://wa.me/905539837625)
