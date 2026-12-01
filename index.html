@@ -5,6 +5,39 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MT Digital | QR Menü, QR IBAN Kartı, Özel Web Tasarım & NFC/QR Kart Çözümleri</title>
     <meta name="description" content="İşletmenizi dijitale taşıyın. QR kodlu menüler, tek tıkla kopyalanabilir QR IBAN kartları, özel tasarım HTML web siteleri, Google Yorum, Instagram ve WhatsApp NFC/QR kart çözümleri.">
+    <meta name="theme-color" content="#070913">
+
+    <!-- Open Graph / Sosyal Medya Önizleme -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:site_name" content="MT Digital">
+    <meta property="og:title" content="MT Digital | QR Menü, QR IBAN Kartı & NFC Çözümleri">
+    <meta property="og:description" content="Kafe, restoran ve esnaflar için ışık hızında QR HTML menüler, tek tıkla kopyalanabilir QR IBAN kartları, özel web siteleri ve NFC/QR Google Yorum & sosyal medya kartları.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MT Digital | QR Menü, QR IBAN Kartı & NFC Çözümleri">
+    <meta name="twitter:description" content="İşletmenizi dijitale taşıyın. QR menü, QR IBAN kartı, özel web tasarımı ve NFC/QR kart çözümleri.">
+
+    <!-- Inline SVG Favicon (Ek Dosya Gerektirmez) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 100'%3E%3Crect width='120' height='100' rx='22' fill='%23070913'/%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2300f0ff'/%3E%3Cstop offset='55%25' stop-color='%236366f1'/%3E%3Cstop offset='100%25' stop-color='%23b5179e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M12 84L26 22L48 56L70 22H94' stroke='url(%23g)' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Cpath d='M23 84L32 43L48 68L64 43V84' stroke='url(%23g)' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Cpath d='M76 34H94M76 34V84H86V44H94' stroke='url(%23g)' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Crect x='99' y='18' width='9' height='9' rx='1.5' stroke='%2300f0ff' stroke-width='2.5' fill='none'/%3E%3C/svg%3E">
+
+    <!-- Yapısal Veri (JSON-LD SEO) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "MT Digital",
+      "description": "QR kodlu HTML dijital menüler, tek tıkla kopyalanabilir QR IBAN kartları, özel tasarım işletme web siteleri ve NFC/QR Google Yorum, Instagram & WhatsApp kart çözümleri.",
+      "areaServed": "TR",
+      "telephone": ["+905336940251", "+905539837625"],
+      "serviceType": [
+        "QR Kodlu Dijital Menü",
+        "QR IBAN Kartı",
+        "Özel Web Tasarım",
+        "Google Yorum NFC ve QR Kartı",
+        "Instagram ve WhatsApp NFC Kartı"
+      ]
+    }
+    </script>
 
     <style>
         /* =====================================================================
@@ -1338,6 +1371,689 @@
             border: 0;
             display: block;
         }
+
+        /* =====================================================================
+           EK İYİLEŞTİRMELER: AKTİF MENÜ, YUMUŞAK DRAWER & ERİŞİLEBİLİRLİK
+           ===================================================================== */
+        .nav-links a.active {
+            color: var(--cyan);
+        }
+
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .mobile-drawer {
+            display: block;
+            max-height: 0;
+            overflow: hidden;
+            padding: 0 1.25rem;
+            border-bottom: 0 solid var(--border-subtle);
+            opacity: 0;
+            transition: max-height 0.32s ease, padding 0.32s ease, opacity 0.25s ease;
+        }
+
+        .mobile-drawer.open {
+            max-height: 420px;
+            padding: 1rem 1.25rem 1.5rem;
+            border-bottom: 1px solid var(--border-subtle);
+            opacity: 1;
+        }
+
+        /* =====================================================================
+           HİZMET KARTI AKSİYONU & 6. KART (TÜM HİZMETLER TEK PAKETTE)
+           ===================================================================== */
+        .service-cta {
+            margin-top: 1rem;
+            padding: 0.62rem 0.9rem;
+            border-radius: 11px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: var(--text-main);
+            font-size: 0.8rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            width: 100%;
+            cursor: pointer;
+            transition: all 0.22s ease;
+        }
+
+        .service-cta:hover {
+            background: rgba(0, 240, 255, 0.12);
+            border-color: var(--border-cyan);
+            color: var(--cyan);
+            transform: translateY(-1px);
+        }
+
+        .service-card-bundle {
+            border-color: rgba(0, 240, 255, 0.36);
+            background: linear-gradient(155deg, rgba(0, 240, 255, 0.09) 0%, rgba(13, 17, 36, 0.92) 48%, rgba(157, 78, 221, 0.14) 100%);
+            box-shadow: 0 10px 30px rgba(0, 240, 255, 0.08);
+        }
+
+        .service-card-bundle .btn-primary {
+            width: 100%;
+            margin-top: 1rem;
+            padding: 0.72rem 1rem;
+            font-size: 0.84rem;
+        }
+
+        /* =====================================================================
+           IFRAME YÜKLENİYOR İSKELETİ
+           ===================================================================== */
+        .device-screen-wrap {
+            position: relative;
+            width: 100%;
+            height: calc(100% - 32px);
+            background: #070b18;
+        }
+
+        .device-screen-wrap .device-iframe {
+            height: 100%;
+            position: relative;
+            z-index: 1;
+        }
+
+        .iframe-loader {
+            position: absolute;
+            inset: 0;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            background: radial-gradient(circle at center, rgba(0, 240, 255, 0.08), #070b18 70%);
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            font-weight: 600;
+            pointer-events: none;
+            transition: opacity 0.35s ease, visibility 0.35s ease;
+        }
+
+        .iframe-loader.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .loader-spinner {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            border: 3px solid rgba(0, 240, 255, 0.16);
+            border-top-color: var(--cyan);
+            border-right-color: var(--purple);
+            animation: spinLoader 0.85s linear infinite;
+        }
+
+        @keyframes spinLoader {
+            to { transform: rotate(360deg); }
+        }
+
+        /* =====================================================================
+           ETKİLEŞİMLİ NFC & GOOGLE YORUM KART DEMOSU
+           ===================================================================== */
+        .nfc-demo-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        @media (min-width: 900px) {
+            .nfc-demo-grid {
+                grid-template-columns: 6fr 6fr;
+            }
+        }
+
+        .nfc-tabs {
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+        }
+
+        .nfc-tab-btn {
+            text-align: left;
+            padding: 1.15rem 1.25rem;
+            border-radius: 18px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-main);
+            cursor: pointer;
+            transition: all 0.25s ease;
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .nfc-tab-btn:hover {
+            border-color: rgba(0, 240, 255, 0.35);
+            transform: translateX(3px);
+        }
+
+        .nfc-tab-btn.active {
+            border-color: var(--cyan);
+            background: linear-gradient(135deg, rgba(0, 240, 255, 0.11), rgba(157, 78, 221, 0.11));
+            box-shadow: 0 10px 26px rgba(0, 240, 255, 0.12);
+        }
+
+        .nfc-tab-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            background: rgba(255, 255, 255, 0.06);
+        }
+
+        .nfc-tab-btn h3 {
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        .nfc-tab-btn p {
+            font-size: 0.84rem;
+            color: var(--text-dim);
+            line-height: 1.45;
+        }
+
+        .nfc-stage {
+            position: relative;
+            padding: 1.75rem;
+            border-radius: 26px;
+            background: radial-gradient(circle at top right, rgba(0, 240, 255, 0.12), rgba(13, 17, 36, 0.94) 60%);
+            border: 1px solid rgba(0, 240, 255, 0.25);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.25rem;
+        }
+
+        .nfc-phone-mock {
+            width: 100%;
+            max-width: 330px;
+            border-radius: 28px;
+            padding: 0.75rem;
+            background: #050710;
+            border: 2px solid rgba(255, 255, 255, 0.14);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+        }
+
+        .nfc-phone-notch {
+            width: 84px;
+            height: 16px;
+            margin: 0 auto 0.75rem;
+            border-radius: 999px;
+            background: #11172f;
+        }
+
+        .nfc-phone-screen {
+            border-radius: 20px;
+            padding: 1.25rem 1rem;
+            background: linear-gradient(180deg, #0d132b 0%, #090d1e 100%);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            text-align: center;
+            min-height: 270px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.25s ease;
+        }
+
+        .nfc-phone-screen.pulse-tap {
+            animation: tapBounce 0.45s ease;
+        }
+
+        @keyframes tapBounce {
+            0% { transform: scale(0.97); }
+            50% { transform: scale(1.02); }
+            100% { transform: scale(1); }
+        }
+
+        .nfc-signal-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            margin: 0 auto;
+            padding: 0.28rem 0.7rem;
+            border-radius: 999px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            background: rgba(16, 185, 129, 0.16);
+            border: 1px solid rgba(16, 185, 129, 0.35);
+            color: #6ee7b7;
+        }
+
+        .nfc-preview-title {
+            font-size: 1.08rem;
+            font-weight: 800;
+            margin-top: 0.75rem;
+        }
+
+        .nfc-preview-sub {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            margin-top: 0.35rem;
+        }
+
+        .nfc-stars {
+            font-size: 1.45rem;
+            letter-spacing: 0.2rem;
+            color: #fbbf24;
+            margin: 0.85rem 0 0.4rem;
+        }
+
+        .nfc-mock-pill {
+            padding: 0.65rem 0.9rem;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin: 0.85rem 0 0.4rem;
+        }
+
+        .nfc-mock-cta {
+            margin-top: 0.9rem;
+            padding: 0.7rem 1rem;
+            border-radius: 12px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: #050710;
+            background: linear-gradient(135deg, #00f0ff, #c084fc);
+            display: inline-block;
+            width: 100%;
+        }
+
+        .nfc-tap-btn {
+            padding: 0.65rem 1.15rem;
+            border-radius: 12px;
+            background: rgba(0, 240, 255, 0.12);
+            border: 1px solid rgba(0, 240, 255, 0.35);
+            color: #a5f3fc;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .nfc-tap-btn:hover {
+            background: rgba(0, 240, 255, 0.22);
+            transform: translateY(-1px);
+        }
+
+        /* =====================================================================
+           NASIL ÇALIŞIR? (4 ADIMLI SÜREÇ)
+           ===================================================================== */
+        .process-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.25rem;
+        }
+
+        @media (min-width: 640px) {
+            .process-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .process-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        .process-card {
+            position: relative;
+            padding: 1.5rem;
+        }
+
+        .process-step-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 38px;
+            height: 38px;
+            border-radius: 12px;
+            font-weight: 800;
+            font-size: 0.95rem;
+            color: #050710;
+            background: linear-gradient(135deg, #00f0ff, #c084fc);
+            margin-bottom: 1rem;
+        }
+
+        .process-card h3 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            margin-bottom: 0.45rem;
+        }
+
+        .process-card p {
+            font-size: 0.86rem;
+            color: var(--text-muted);
+        }
+
+        /* =====================================================================
+           PAKET KOMBİNASYONLARI
+           ===================================================================== */
+        .packages-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 900px) {
+            .packages-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .package-card {
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .package-card.featured {
+            border-color: rgba(0, 240, 255, 0.48);
+            background: linear-gradient(160deg, rgba(0, 240, 255, 0.09), rgba(13, 17, 36, 0.92) 55%, rgba(157, 78, 221, 0.14));
+            box-shadow: 0 14px 40px rgba(0, 240, 255, 0.12);
+        }
+
+        .package-badge {
+            display: inline-block;
+            align-self: flex-start;
+            font-size: 0.7rem;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            padding: 0.25rem 0.7rem;
+            border-radius: 999px;
+            margin-bottom: 0.85rem;
+            background: var(--cyan-dim);
+            color: var(--cyan);
+            border: 1px solid rgba(0, 240, 255, 0.32);
+        }
+
+        .package-badge.purple {
+            background: var(--purple-dim);
+            color: #d8b4fe;
+            border-color: rgba(157, 78, 221, 0.4);
+        }
+
+        .package-card h3 {
+            font-size: 1.25rem;
+            font-weight: 800;
+            margin-bottom: 0.4rem;
+        }
+
+        .package-sub {
+            font-size: 0.86rem;
+            color: var(--text-dim);
+            margin-bottom: 1.15rem;
+        }
+
+        .package-features {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+            font-size: 0.86rem;
+            color: var(--text-muted);
+            padding-top: 1rem;
+            margin-bottom: 1.4rem;
+            border-top: 1px solid var(--border-subtle);
+            flex: 1;
+        }
+
+        /* =====================================================================
+           SIKÇA SORULAN SORULAR (SSS AKORDEON)
+           ===================================================================== */
+        .faq-list {
+            max-width: 860px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+        }
+
+        .faq-item {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 18px;
+            overflow: hidden;
+            transition: border-color 0.25s ease;
+        }
+
+        .faq-item.open {
+            border-color: var(--border-cyan);
+        }
+
+        .faq-question {
+            width: 100%;
+            padding: 1.15rem 1.35rem;
+            background: transparent;
+            border: 0;
+            color: var(--text-main);
+            font-size: 0.96rem;
+            font-weight: 700;
+            text-align: left;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            cursor: pointer;
+        }
+
+        .faq-chevron {
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.05);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            color: var(--cyan);
+            transition: transform 0.25s ease;
+        }
+
+        .faq-item.open .faq-chevron {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-answer-inner {
+            padding: 0 1.35rem 1.2rem;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        /* =====================================================================
+           TELEFON KOPYALAMA, SEÇİM SAYACI, MESAJ KOPYALAMA & TOAST
+           ===================================================================== */
+        .phone-header-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .phone-header-row .phone-badge {
+            margin-bottom: 0;
+        }
+
+        .btn-copy-mini {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            padding: 0.28rem 0.65rem;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            color: var(--text-muted);
+            font-size: 0.72rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-copy-mini:hover {
+            border-color: var(--border-cyan);
+            color: var(--cyan);
+            background: rgba(0, 240, 255, 0.1);
+        }
+
+        .selected-count-pill {
+            font-size: 0.72rem;
+            font-weight: 700;
+            padding: 0.22rem 0.6rem;
+            border-radius: 999px;
+            background: rgba(157, 78, 221, 0.18);
+            border: 1px solid rgba(157, 78, 221, 0.35);
+            color: #e9d5ff;
+        }
+
+        .quote-submit-row {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0.7rem;
+        }
+
+        @media (min-width: 520px) {
+            .quote-submit-row {
+                grid-template-columns: 2fr 1fr;
+            }
+        }
+
+        .toast-notice {
+            position: fixed;
+            bottom: 1.4rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(20px);
+            z-index: 80;
+            padding: 0.75rem 1.25rem;
+            border-radius: 12px;
+            background: #0d1328;
+            border: 1px solid var(--border-cyan);
+            color: #a5f3fc;
+            font-size: 0.85rem;
+            font-weight: 700;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.65);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.25s ease, transform 0.25s ease;
+        }
+
+        .toast-notice.visible {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* =====================================================================
+           SAĞ ALT YÜZEN HIZLI AKSİYONLAR (WHATSAPP + YUKARI ÇIK)
+           ===================================================================== */
+        .floating-dock {
+            position: fixed;
+            right: 1.15rem;
+            bottom: 1.15rem;
+            z-index: 45;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 0.65rem;
+        }
+
+        .float-top-btn {
+            width: 44px;
+            height: 44px;
+            border-radius: 14px;
+            background: rgba(13, 17, 36, 0.92);
+            border: 1px solid var(--border-cyan);
+            color: var(--cyan);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.5);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: all 0.25s ease;
+        }
+
+        .float-top-btn.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .float-top-btn:hover {
+            background: rgba(0, 240, 255, 0.16);
+            transform: translateY(-2px);
+        }
+
+        .float-wa-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            padding: 0.78rem 1.05rem;
+            border-radius: 999px;
+            background: linear-gradient(135deg, #10b981, #059669);
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            color: #ffffff;
+            font-size: 0.84rem;
+            font-weight: 800;
+            box-shadow: 0 10px 28px rgba(16, 185, 129, 0.4);
+            transition: transform 0.22s ease, box-shadow 0.22s ease;
+        }
+
+        .float-wa-btn:hover {
+            transform: translateY(-2px) scale(1.03);
+            box-shadow: 0 14px 32px rgba(16, 185, 129, 0.55);
+        }
+
+        /* =====================================================================
+           KAYDIRMA ANİMASYONU (SCROLL REVEAL) & HAREKET HASSASİYETİ
+           ===================================================================== */
+        .reveal-item {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.55s ease, transform 0.55s ease;
+        }
+
+        .reveal-item.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+            *, *::before, *::after {
+                animation-duration: 0.001ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.001ms !important;
+            }
+            .reveal-item {
+                opacity: 1;
+                transform: none;
+            }
+        }
     </style>
 </head>
 <body>
@@ -1374,10 +2090,12 @@
             </a>
 
             <!-- Masaüstü Menü -->
-            <nav class="nav-links">
+            <nav class="nav-links" aria-label="Ana Menü">
                 <a href="#hizmetlerimiz">Hizmetlerimiz</a>
                 <a href="#portfolyo">QR Menüler <span class="badge-live">Canlı</span></a>
                 <a href="#iban-kartlari">QR IBAN Kartları <span class="badge-new">Yeni</span></a>
+                <a href="#paketler">Paketler</a>
+                <a href="#sss">SSS</a>
                 <a href="#iletisim">İletişim</a>
             </nav>
 
@@ -1389,7 +2107,7 @@
                     </svg>
                     <span>Teklif Al</span>
                 </a>
-                <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Menüyü Aç">
+                <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Menüyü Aç" aria-expanded="false" aria-controls="mobileDrawer">
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
                         <line x1="3" y1="6" x2="21" y2="6"></line>
                         <line x1="3" y1="12" x2="21" y2="12"></line>
@@ -1400,11 +2118,14 @@
         </div>
 
         <!-- Mobil Açılır Menü -->
-        <div id="mobileDrawer" class="mobile-drawer">
+        <div id="mobileDrawer" class="mobile-drawer" aria-hidden="true">
             <a href="#hizmetlerimiz" class="mobile-nav-link">Hizmetlerimiz</a>
-            <a href="#portfolyo" class="mobile-nav-link">Ortaklarımız & QR Menüler</a>
+            <a href="#portfolyo" class="mobile-nav-link">Ortaklarımız &amp; QR Menüler</a>
             <a href="#iban-kartlari" class="mobile-nav-link">QR IBAN Kartları</a>
-            <a href="#iletisim" class="mobile-nav-link">İletişim & Teklif Oluşturucu</a>
+            <a href="#nfc-demo" class="mobile-nav-link">NFC &amp; Google Yorum Demosu</a>
+            <a href="#paketler" class="mobile-nav-link">Paket Seçenekleri</a>
+            <a href="#sss" class="mobile-nav-link">Sıkça Sorulan Sorular</a>
+            <a href="#iletisim" class="mobile-nav-link">İletişim &amp; Teklif Oluşturucu</a>
         </div>
     </header>
 
@@ -1506,6 +2227,10 @@
                         <li>✓ Işık hızında açılan saf HTML</li>
                         <li>✓ Masaya özel QR kod entegrasyonu</li>
                     </ul>
+                    <button type="button" class="service-cta" onclick="selectServiceAndScroll('QR Kodlu HTML Dijital Menü')">
+                        <span>Bu Hizmet İçin Teklif Al</span>
+                        <span>→</span>
+                    </button>
                 </div>
 
                 <div class="glass-card service-card">
@@ -1525,6 +2250,10 @@
                         <li>✓ Yanlış IBAN yazma derdine son</li>
                         <li>✓ Tek tıkla IBAN &amp; Alıcı Adı kopyalama</li>
                     </ul>
+                    <button type="button" class="service-cta" onclick="selectServiceAndScroll('QR IBAN Kartı (Tek Tıkla Kopyalanabilir HTML)')">
+                        <span>Bu Hizmet İçin Teklif Al</span>
+                        <span>→</span>
+                    </button>
                 </div>
 
                 <div class="glass-card service-card">
@@ -1543,6 +2272,10 @@
                         <li>✓ %100 mobil &amp; tablet uyumlu</li>
                         <li>✓ Tek tıkla konum ve sipariş</li>
                     </ul>
+                    <button type="button" class="service-cta" onclick="selectServiceAndScroll('Özel Tasarım İşletme Web Sitesi')">
+                        <span>Bu Hizmet İçin Teklif Al</span>
+                        <span>→</span>
+                    </button>
                 </div>
 
                 <div class="glass-card service-card">
@@ -1559,6 +2292,10 @@
                         <li>✓ 5 yıldız yorum sayısında hızlı artış</li>
                         <li>✓ Temassız NFC + QR çift teknoloji</li>
                     </ul>
+                    <button type="button" class="service-cta" onclick="selectServiceAndScroll('Google Yorum Kartları (NFC & QR)')">
+                        <span>Bu Hizmet İçin Teklif Al</span>
+                        <span>→</span>
+                    </button>
                 </div>
 
                 <div class="glass-card service-card">
@@ -1578,6 +2315,30 @@
                         <li>✓ Anında Instagram profil yönlendirme</li>
                         <li>✓ Direkt WhatsApp sipariş &amp; randevu</li>
                     </ul>
+                    <button type="button" class="service-cta" onclick="selectServiceAndScroll('Instagram & WhatsApp NFC/QR Kartları')">
+                        <span>Bu Hizmet İçin Teklif Al</span>
+                        <span>→</span>
+                    </button>
+                </div>
+
+                <div class="glass-card service-card service-card-bundle">
+                    <span class="service-ribbon">AVANTAJLI PAKET</span>
+                    <div>
+                        <div class="service-icon cyan">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                            </svg>
+                        </div>
+                        <h3>Tüm Hizmetler Tek Pakette — Özel Fiyat Al</h3>
+                        <p>QR Menü, QR IBAN Kartı, Özel Web Sitesi, Google Yorum ve Instagram/WhatsApp NFC çözümlerini işletmenize özel toplu paket avantajıyla tek seferde kurun.</p>
+                    </div>
+                    <ul class="service-list">
+                        <li>✓ Tekli alıma göre özel paket indirimi</li>
+                        <li>✓ Tüm masa &amp; kasa QR/NFC tasarımları uyumlu</li>
+                    </ul>
+                    <button type="button" class="btn-primary" onclick="selectAllServicesAndScroll()">
+                        <span>Tüm Hizmetler İçin Fiyat Al →</span>
+                    </button>
                 </div>
             </div>
         </div>
@@ -1614,11 +2375,14 @@
                             <span class="device-url">bizim-donerci-musa-usta-menu.html</span>
                             <span>QR</span>
                         </div>
-                        <iframe src="https://murotos.github.io/bizimdonercimusaustamenu/bizim-donerci-musa-usta-menu.html"
-                                title="Bizim Dönerci Musa Usta - QR Dijital Menü"
-                                loading="lazy"
-                                class="device-iframe">
-                        </iframe>
+                        <div class="device-screen-wrap">
+                            <div class="iframe-loader"><span class="loader-spinner"></span><span>Canlı Menü Yükleniyor...</span></div>
+                            <iframe src="https://murotos.github.io/bizimdonercimusaustamenu/bizim-donerci-musa-usta-menu.html"
+                                    title="Bizim Dönerci Musa Usta - QR Dijital Menü"
+                                    loading="lazy"
+                                    class="device-iframe">
+                            </iframe>
+                        </div>
                     </div>
 
                     <p class="project-desc">
@@ -1662,11 +2426,14 @@
                             <span class="device-url">enko-menu.html</span>
                             <span>QR</span>
                         </div>
-                        <iframe src="https://murotos.github.io/enkomenu/enko-menu.html"
-                                title="Enko'nun Yeri - QR Dijital Menü"
-                                loading="lazy"
-                                class="device-iframe">
-                        </iframe>
+                        <div class="device-screen-wrap">
+                            <div class="iframe-loader"><span class="loader-spinner"></span><span>Canlı Menü Yükleniyor...</span></div>
+                            <iframe src="https://murotos.github.io/enkomenu/enko-menu.html"
+                                    title="Enko'nun Yeri - QR Dijital Menü"
+                                    loading="lazy"
+                                    class="device-iframe">
+                            </iframe>
+                        </div>
                     </div>
 
                     <p class="project-desc">
@@ -1710,11 +2477,14 @@
                             <span class="device-url">canpidemenu/index.html</span>
                             <span>QR</span>
                         </div>
-                        <iframe src="https://murotos.github.io/canpidemenu/"
-                                title="Can Pide Buca - QR Dijital Menü"
-                                loading="lazy"
-                                class="device-iframe">
-                        </iframe>
+                        <div class="device-screen-wrap">
+                            <div class="iframe-loader"><span class="loader-spinner"></span><span>Canlı Menü Yükleniyor...</span></div>
+                            <iframe src="https://murotos.github.io/canpidemenu/"
+                                    title="Can Pide Buca - QR Dijital Menü"
+                                    loading="lazy"
+                                    class="device-iframe">
+                            </iframe>
+                        </div>
                     </div>
 
                     <p class="project-desc">
@@ -1776,11 +2546,14 @@
                             <span class="device-url">tolgadoganiban/index.html</span>
                             <span>IBAN</span>
                         </div>
-                        <iframe src="https://mtdigital35.github.io/tolgadoganiban/"
-                                title="Tolga Doğan — QR IBAN Kartı"
-                                loading="lazy"
-                                class="device-iframe">
-                        </iframe>
+                        <div class="device-screen-wrap">
+                            <div class="iframe-loader"><span class="loader-spinner"></span><span>IBAN Kartı Yükleniyor...</span></div>
+                            <iframe src="https://mtdigital35.github.io/tolgadoganiban/"
+                                    title="Tolga Doğan — QR IBAN Kartı"
+                                    loading="lazy"
+                                    class="device-iframe">
+                            </iframe>
+                        </div>
                     </div>
 
                     <p class="project-desc">
@@ -1825,11 +2598,14 @@
                             <span class="device-url">perdeeviban/index.html</span>
                             <span>IBAN</span>
                         </div>
-                        <iframe src="https://mtdigital35.github.io/perdeeviban/"
-                                title="Perde Evi — QR IBAN Kartı"
-                                loading="lazy"
-                                class="device-iframe">
-                        </iframe>
+                        <div class="device-screen-wrap">
+                            <div class="iframe-loader"><span class="loader-spinner"></span><span>IBAN Kartı Yükleniyor...</span></div>
+                            <iframe src="https://mtdigital35.github.io/perdeeviban/"
+                                    title="Perde Evi — QR IBAN Kartı"
+                                    loading="lazy"
+                                    class="device-iframe">
+                            </iframe>
+                        </div>
                     </div>
 
                     <p class="project-desc">
@@ -1874,11 +2650,14 @@
                             <span class="device-url">herogymiban/index.html</span>
                             <span>IBAN</span>
                         </div>
-                        <iframe src="https://mtdigital35.github.io/herogymiban/"
-                                title="Hero Gym — QR IBAN Kartı"
-                                loading="lazy"
-                                class="device-iframe">
-                        </iframe>
+                        <div class="device-screen-wrap">
+                            <div class="iframe-loader"><span class="loader-spinner"></span><span>IBAN Kartı Yükleniyor...</span></div>
+                            <iframe src="https://mtdigital35.github.io/herogymiban/"
+                                    title="Hero Gym — QR IBAN Kartı"
+                                    loading="lazy"
+                                    class="device-iframe">
+                            </iframe>
+                        </div>
                     </div>
 
                     <p class="project-desc">
@@ -1909,6 +2688,262 @@
     </section>
 
     <!-- ===================================================================== -->
+    <!-- 5B. ETKİLEŞİMLİ NFC & GOOGLE YORUM KARTI DEMOSU                       -->
+    <!-- ===================================================================== -->
+    <section id="nfc-demo" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Temassız Deneyimi Test Edin</span>
+                <h2 class="section-title">NFC &amp; QR Akıllı Kart Simülatörü</h2>
+                <p class="section-desc">
+                    Müşterileriniz telefonunu kartınıza yaklaştırdığında veya QR kodu okuttuğunda karşısına çıkacak ekranı aşağıdan seçip canlı olarak deneyin.
+                </p>
+            </div>
+
+            <div class="nfc-demo-grid">
+                <div class="nfc-tabs" role="tablist" aria-label="NFC Kart Türleri">
+                    <button type="button" class="nfc-tab-btn active" data-nfc-mode="google" role="tab" aria-selected="true">
+                        <div class="nfc-tab-icon" style="color:#fbbf24;background:rgba(245,158,11,0.14);border:1px solid rgba(245,158,11,0.35);">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Google Yorum &amp; 5 Yıldız Kartı</h3>
+                            <p>Kasa veya masa başında saniyeler içinde müşteriyi Google Haritalar yorum penceresine yönlendirir.</p>
+                        </div>
+                    </button>
+
+                    <button type="button" class="nfc-tab-btn" data-nfc-mode="instagram" role="tab" aria-selected="false">
+                        <div class="nfc-tab-icon" style="color:#f472b6;background:rgba(236,72,153,0.14);border:1px solid rgba(236,72,153,0.35);">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Instagram Takipçi Kartı</h3>
+                            <p>Kullanıcı adı arama derdi olmadan telefon yaklaştırıldığı anda doğrudan Instagram profilinizi açar.</p>
+                        </div>
+                    </button>
+
+                    <button type="button" class="nfc-tab-btn" data-nfc-mode="whatsapp" role="tab" aria-selected="false">
+                        <div class="nfc-tab-icon" style="color:#34d399;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>WhatsApp Sipariş &amp; Randevu Kartı</h3>
+                            <p>Numara kaydettirmeden tek dokunuşla işletme WhatsApp hattınıza hazır mesajla sohbet başlatır.</p>
+                        </div>
+                    </button>
+                </div>
+
+                <div class="nfc-stage">
+                    <div class="nfc-phone-mock">
+                        <div class="nfc-phone-notch"></div>
+                        <div id="nfcPhoneScreen" class="nfc-phone-screen">
+                            <div>
+                                <div class="nfc-signal-badge"><span class="status-dot"></span> <span id="nfcSignalText">NFC / QR Algılandı</span></div>
+                                <h4 id="nfcScreenTitle" class="nfc-preview-title">Google Haritalar Yorum</h4>
+                                <p id="nfcScreenSub" class="nfc-preview-sub">İşletmeniz için doğrudan yorum ve puan ekranı açılır.</p>
+                            </div>
+                            <div id="nfcScreenMiddle" class="nfc-stars">★★★★★</div>
+                            <div>
+                                <div id="nfcScreenAction" class="nfc-mock-cta">Yorum Ekranını Aç</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="display:flex;flex-wrap:wrap;gap:0.65rem;justify-content:center;">
+                        <button type="button" id="nfcSimulateTapBtn" class="nfc-tap-btn">Kartı Telefona Yaklaştır (Test Et)</button>
+                        <button type="button" id="nfcOrderThisBtn" class="btn-secondary" style="padding:0.65rem 1.05rem;font-size:0.82rem;">Bu Kart İçin Teklif Al →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5C. NASIL ÇALIŞIR? (4 ADIMLI KURULUM SÜRECİ)                          -->
+    <!-- ===================================================================== -->
+    <section id="nasil-calisir" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Hızlı &amp; Sorunsuz Süreç</span>
+                <h2 class="section-title">İşletmeniz 4 Adımda Dijitale Hazır</h2>
+                <p class="section-desc">
+                    Karmaşık panellerle veya teknik işlerle uğraşmayın; tüm tasarım, kodlama ve QR/NFC hazırlığını sizin yerinize anahtar teslim tamamlıyoruz.
+                </p>
+            </div>
+
+            <div class="process-grid">
+                <div class="glass-card process-card">
+                    <span class="process-step-num">01</span>
+                    <h3>Bilgilerinizi Paylaşın</h3>
+                    <p>Menü listenizi, IBAN bilgilerinizi veya işletme bağlantılarınızı WhatsApp üzerinden bize iletin.</p>
+                </div>
+                <div class="glass-card process-card">
+                    <span class="process-step-num">02</span>
+                    <h3>Özel Tasarım &amp; Kodlama</h3>
+                    <p>Markanızın renk ve logosuna uygun, saf HTML hızında çalışan mobil uyumlu sayfanızı hazırlıyoruz.</p>
+                </div>
+                <div class="glass-card process-card">
+                    <span class="process-step-num">03</span>
+                    <h3>Canlı Ön İzleme &amp; Onay</h3>
+                    <p>Hazırlanan çalışmayı canlı link üzerinden telefonunuzda test ediyor, istediğiniz düzenlemeleri anında yapıyoruz.</p>
+                </div>
+                <div class="glass-card process-card">
+                    <span class="process-step-num">04</span>
+                    <h3>QR / NFC Teslim &amp; Yayın</h3>
+                    <p>Yüksek çözünürlüklü baskıya hazır QR kodlarınızı ve NFC kartlarınızı teslim edip sistemi aktif ediyoruz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5D. POPÜLER PAKET KOMBİNASYONLARI                                     -->
+    <!-- ===================================================================== -->
+    <section id="paketler" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag purple">İhtiyacınıza Göre Seçin</span>
+                <h2 class="section-title">En Çok Tercih Edilen Dijital Paketler</h2>
+                <p class="section-desc">
+                    İster tek bir hizmetle başlayın ister tüm çözümleri avantajlı pakette birleştirin. Seçtiğiniz paket otomatik olarak teklif formuna aktarılır.
+                </p>
+            </div>
+
+            <div class="packages-grid">
+                <article class="glass-card package-card">
+                    <span class="package-badge">Hızlı Başlangıç</span>
+                    <h3>Başlangıç Paketi</h3>
+                    <p class="package-sub">Tek hizmetle hemen dijitalleşmek isteyen işletmeler için ideal seçim.</p>
+                    <ul class="package-features">
+                        <li>✓ QR Kodlu HTML Menü <strong>veya</strong> QR IBAN Kartı</li>
+                        <li>✓ İşletme logosu ve renklerine özel tasarım</li>
+                        <li>✓ Baskıya hazır yüksek çözünürlüklü QR kod</li>
+                        <li>✓ %100 mobil uyumlu ışık hızında açılış</li>
+                    </ul>
+                    <button type="button" class="btn-secondary" style="width:100%;" onclick="selectPackageAndScroll(['QR Kodlu HTML Dijital Menü'])">
+                        <span>Bu Paketi Seç →</span>
+                    </button>
+                </article>
+
+                <article class="glass-card package-card featured">
+                    <span class="package-badge">En Çok Tercih Edilen</span>
+                    <h3>Esnaf Büyüme Paketi</h3>
+                    <p class="package-sub">Masa başı menü, hızlı ödeme ve Google yorum artışını bir arada sunar.</p>
+                    <ul class="package-features">
+                        <li>✓ QR Kodlu HTML Dijital Menü</li>
+                        <li>✓ Tek Tıkla Kopyalanabilir QR IBAN Kartı</li>
+                        <li>✓ Google Yorum Kartı (NFC &amp; QR)</li>
+                        <li>✓ Masa ve kasa için uyumlu QR tasarım seti</li>
+                    </ul>
+                    <button type="button" class="btn-primary" style="width:100%;" onclick="selectPackageAndScroll(['QR Kodlu HTML Dijital Menü', 'QR IBAN Kartı (Tek Tıkla Kopyalanabilir HTML)', 'Google Yorum Kartları (NFC & QR)'])">
+                        <span>Büyüme Paketini Seç →</span>
+                    </button>
+                </article>
+
+                <article class="glass-card package-card">
+                    <span class="package-badge purple">Anahtar Teslim</span>
+                    <h3>Tam Dijital Paket</h3>
+                    <p class="package-sub">Markasını her kanalda profesyonel göstermek isteyen işletmeler için eksiksiz çözüm.</p>
+                    <ul class="package-features">
+                        <li>✓ QR Menü + QR IBAN Kartı</li>
+                        <li>✓ Özel Tasarım İşletme Web Sitesi</li>
+                        <li>✓ Google Yorum + Instagram &amp; WhatsApp NFC Kartları</li>
+                        <li>✓ Toplu paket alımına özel fiyat avantajı</li>
+                    </ul>
+                    <button type="button" class="btn-secondary" style="width:100%;border-color:rgba(157,78,221,0.45);" onclick="selectAllServicesAndScroll()">
+                        <span>Tam Paketi Seç →</span>
+                    </button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5E. SIKÇA SORULAN SORULAR (SSS)                                       -->
+    <!-- ===================================================================== -->
+    <section id="sss" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Merak Edilenler</span>
+                <h2 class="section-title">Sıkça Sorulan Sorular</h2>
+                <p class="section-desc">
+                    QR menü, QR IBAN kartları ve NFC çözümlerimiz hakkında en sık sorulan soruların yanıtları.
+                </p>
+            </div>
+
+            <div class="faq-list" id="faqList">
+                <div class="faq-item open">
+                    <button type="button" class="faq-question" aria-expanded="true">
+                        <span>Müşterilerin QR menüyü veya IBAN kartını açmak için uygulama indirmesi gerekiyor mu?</span>
+                        <span class="faq-chevron">▾</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Hayır. Tüm çözümlerimiz saf HTML tabanlıdır; müşterileriniz telefon kamerasını QR koda tuttuğu veya NFC kartı yaklaştırdığı anda saniyeler içinde doğrudan telefon tarayıcısında açılır.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>Menüde fiyat veya ürün değiştiğinde güncelleme nasıl yapılıyor?</span>
+                        <span class="faq-chevron">▾</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Güncellemek istediğiniz ürün veya fiyatları WhatsApp üzerinden bize yazmanız yeterlidir. Mevcut QR kodlarınız değişmeden menünüz kısa sürede güncellenir; masadaki QR baskılarını yeniden basmanıza gerek kalmaz.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>NFC kartlar hem iPhone hem Android telefonlarda çalışır mı?</span>
+                        <span class="faq-chevron">▾</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Evet. NFC özelliği bulunan tüm güncel iPhone ve Android cihazlarda temassız çalışır. Ayrıca her kartımızın üzerinde yedek olarak yüksek kaliteli QR kod da yer aldığı için NFC kapalı veya eski telefonlarda da kamerayla okutulabilir.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>Teslimat süresi ne kadar sürer?</span>
+                        <span class="faq-chevron">▾</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            QR IBAN kartları genellikle aynı gün içinde hazırlanıp yayına alınır. QR kodlu menüler ve özel HTML web siteleri ise içerik yoğunluğuna göre çok kısa sürede canlı önizlemeye sunulur.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>Birden fazla banka IBAN'ını tek bir QR IBAN kartında toplayabilir miyiz?</span>
+                        <span class="faq-chevron">▾</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Evet. İsterseniz tek sayfada birden fazla banka hesabınızı, alıcı adınızı ve hızlı kopyala butonlarını marka renklerinize özel şekilde hazırlayabiliriz.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
     <!-- 6. İLETİŞİM & ÇOKLU SEÇİMLİ WHATSAPP TEKLİF OLUŞTURUCU                -->
     <!-- ===================================================================== -->
     <section id="iletisim" class="section section-alt">
@@ -1925,7 +2960,16 @@
                 <div class="contact-grid">
                     <div class="phone-cards">
                         <div class="phone-card">
-                            <span class="phone-badge cyan">MT Digital Hat 1</span>
+                            <div class="phone-header-row">
+                                <span class="phone-badge cyan">MT Digital Hat 1</span>
+                                <button type="button" class="btn-copy-mini" onclick="copyText('05336940251', 'Hat 1 numarası kopyalandı')">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                    </svg>
+                                    <span>Kopyala</span>
+                                </button>
+                            </div>
                             <div class="phone-number">0533 694 02 51</div>
                             <div class="phone-btns">
                                 <a href="tel:+905336940251" class="btn-call">
@@ -1945,7 +2989,16 @@
                         </div>
 
                         <div class="phone-card">
-                            <span class="phone-badge purple">MT Digital Hat 2</span>
+                            <div class="phone-header-row">
+                                <span class="phone-badge purple">MT Digital Hat 2</span>
+                                <button type="button" class="btn-copy-mini" onclick="copyText('05539837625', 'Hat 2 numarası kopyalandı')">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                    </svg>
+                                    <span>Kopyala</span>
+                                </button>
+                            </div>
                             <div class="phone-number">0553 983 76 25</div>
                             <div class="phone-btns">
                                 <a href="tel:+905539837625" class="btn-call">
@@ -1980,7 +3033,10 @@
                             <div class="form-group">
                                 <div class="form-label-row">
                                     <span class="form-label">Talep Edilen Hizmetler (Çoklu Seçim)</span>
-                                    <button type="button" id="toggleAllServicesBtn" class="btn-select-all">Tümünü Seç</button>
+                                    <div style="display:flex;align-items:center;gap:0.45rem;">
+                                        <span id="selectedServicesCount" class="selected-count-pill">1 hizmet seçili</span>
+                                        <button type="button" id="toggleAllServicesBtn" class="btn-select-all">Tümünü Seç</button>
+                                    </div>
                                 </div>
 
                                 <div class="multi-services-grid" id="servicesCheckboxGroup">
@@ -2041,12 +3097,21 @@
 
                             <div id="formError" class="form-error"></div>
 
-                            <button type="submit" class="btn-primary" style="width:100%;padding:0.95rem;">
-                                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
-                                </svg>
-                                <span>WhatsApp ile Teklif İste</span>
-                            </button>
+                            <div class="quote-submit-row">
+                                <button type="submit" class="btn-primary" style="width:100%;padding:0.95rem;">
+                                    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                                    </svg>
+                                    <span>WhatsApp ile Teklif İste</span>
+                                </button>
+                                <button type="button" id="copyQuoteBtn" class="btn-secondary" style="width:100%;padding:0.95rem;">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                    </svg>
+                                    <span>Mesajı Kopyala</span>
+                                </button>
+                            </div>
                         </form>
                     </div>
                 </div>
@@ -2072,7 +3137,7 @@
     <!-- ===================================================================== -->
     <!-- TAM EKRAN HTML ÖNİZLEME MODALI                                        -->
     <!-- ===================================================================== -->
-    <div id="previewModal" class="modal-backdrop">
+    <div id="previewModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
         <div class="modal-window">
             <div class="modal-bar">
                 <div class="modal-title-wrap">
@@ -2083,7 +3148,7 @@
                     <a id="modalExternalLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-preview" style="padding:0.45rem 0.85rem;">
                         Yeni Sekmede Aç ↗
                     </a>
-                    <button type="button" onclick="closeFullPreview()" class="btn-modal-close">
+                    <button type="button" id="modalCloseBtn" onclick="closeFullPreview()" class="btn-modal-close">
                         Kapat ✕
                     </button>
                 </div>
@@ -2095,31 +3160,100 @@
     </div>
 
     <!-- ===================================================================== -->
+    <!-- YÜZEN HIZLI AKSİYONLAR & BİLDİRİM TOAST                               -->
+    <!-- ===================================================================== -->
+    <div class="floating-dock">
+        <button type="button" id="scrollTopBtn" class="float-top-btn" aria-label="Yukarı Çık" title="Yukarı Çık">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="18 15 12 9 6 15"></polyline>
+            </svg>
+        </button>
+        <a href="https://wa.me/905336940251?text=Merhaba%20MT%20Digital,%20hizmetleriniz%20hakk%C4%B1nda%20h%C4%B1zl%C4%B1%20bilgi%20almak%20istiyorum."
+           target="_blank" rel="noopener noreferrer" class="float-wa-btn" aria-label="WhatsApp ile Hızlı İletişim">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            <span>Hızlı WhatsApp</span>
+        </a>
+    </div>
+
+    <div id="toastNotice" class="toast-notice" role="status" aria-live="polite"></div>
+
+    <!-- ===================================================================== -->
     <!-- JAVASCRIPT (MENÜ, MODAL ÖNİZLEME & ÇOKLU SEÇİMLİ WHATSAPP TEKLİF)     -->
     <!-- ===================================================================== -->
     <script>
         // Güncel yılı alt bilgiye yazdırır
         document.getElementById('currentYear').textContent = new Date().getFullYear();
 
-        // Mobil menü açma/kapama ve bağlantı seçildiğinde menüyü kapatma mantığı
+        // Bildirim (Toast) ve Pano Kopyalama Yardımcısı
+        let toastTimer = null;
+        function showToast(text) {
+            const toast = document.getElementById('toastNotice');
+            if (!toast) return;
+            toast.textContent = text;
+            toast.classList.add('visible');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.remove('visible');
+            }, 2400);
+        }
+
+        async function copyText(text, successMsg) {
+            try {
+                if (navigator.clipboard && window.isSecureContext) {
+                    await navigator.clipboard.writeText(text);
+                } else {
+                    const ta = document.createElement('textarea');
+                    ta.value = text;
+                    ta.style.position = 'fixed';
+                    ta.style.opacity = '0';
+                    document.body.appendChild(ta);
+                    ta.select();
+                    document.execCommand('copy');
+                    document.body.removeChild(ta);
+                }
+                showToast((successMsg || 'Kopyalandı') + ' ✓');
+            } catch (err) {
+                showToast('Kopyalama yapılamadı');
+            }
+        }
+
+        // Mobil menü açma/kapama, ARIA senkronizasyonu ve dışarı tıklama ile kapatma
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
         const mobileDrawer = document.getElementById('mobileDrawer');
         const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
 
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileDrawer.classList.toggle('open');
+        function setMobileMenuOpen(isOpen) {
+            mobileDrawer.classList.toggle('open', isOpen);
+            mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+            mobileDrawer.setAttribute('aria-hidden', String(!isOpen));
+        }
+
+        mobileMenuBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            setMobileMenuOpen(!mobileDrawer.classList.contains('open'));
         });
 
         mobileNavLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                mobileDrawer.classList.remove('open');
-            });
+            link.addEventListener('click', () => setMobileMenuOpen(false));
         });
 
-        // Tam ekran önizleme modalını açar ve seçilen URL'yi yükler
+        document.addEventListener('click', (e) => {
+            if (mobileDrawer.classList.contains('open') &&
+                !mobileDrawer.contains(e.target) &&
+                !mobileMenuBtn.contains(e.target)) {
+                setMobileMenuOpen(false);
+            }
+        });
+
+        // Tam ekran önizleme modalı ve odak yönetimi
+        let lastFocusedElement = null;
+
         function openFullPreview(url, title) {
             try {
                 if (!url) return;
+                lastFocusedElement = document.activeElement;
                 const modal = document.getElementById('previewModal');
                 const iframe = document.getElementById('modalIframe');
                 const titleEl = document.getElementById('modalTitle');
@@ -2131,54 +3265,96 @@
 
                 modal.classList.add('open');
                 document.body.style.overflow = 'hidden';
+                const closeBtn = document.getElementById('modalCloseBtn');
+                if (closeBtn) closeBtn.focus();
             } catch (err) {
                 console.error('Önizleme açılamadı:', err);
             }
         }
 
-        // Tam ekran önizleme modalını kapatır ve iframe kaynağını temizler
         function closeFullPreview() {
             try {
                 const modal = document.getElementById('previewModal');
+                if (!modal.classList.contains('open')) return;
                 const iframe = document.getElementById('modalIframe');
                 modal.classList.remove('open');
                 iframe.removeAttribute('src');
                 document.body.style.overflow = '';
+                if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+                    lastFocusedElement.focus();
+                }
             } catch (err) {
                 console.error('Önizleme kapatılamadı:', err);
             }
         }
 
-        // Arka plana tıklandığında modalı kapatır
         document.getElementById('previewModal').addEventListener('click', (e) => {
             if (e.target.id === 'previewModal') {
                 closeFullPreview();
             }
         });
 
-        // ESC tuşuna basıldığında modalı kapatır
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
                 closeFullPreview();
+                setMobileMenuOpen(false);
             }
         });
 
-        // Çoklu hizmet onay kutularının görsel durumunu ve "Tümünü Seç / Temizle" butonunu senkronize eder
+        // Çoklu hizmet onay kutuları, sayaç rozeti ve paket/hizmet seçimi yardımcıları
         const serviceOptions = document.querySelectorAll('.service-option');
         const toggleAllBtn = document.getElementById('toggleAllServicesBtn');
+        const selectedServicesCount = document.getElementById('selectedServicesCount');
 
         function syncOptionVisuals() {
-            let allChecked = true;
+            let checkedCount = 0;
             serviceOptions.forEach(opt => {
                 const cb = opt.querySelector('input[type="checkbox"]');
                 if (cb.checked) {
                     opt.classList.add('checked');
+                    checkedCount++;
                 } else {
                     opt.classList.remove('checked');
-                    allChecked = false;
                 }
             });
+            const allChecked = checkedCount === serviceOptions.length;
             toggleAllBtn.textContent = allChecked ? 'Temizle' : 'Tümünü Seç';
+            if (selectedServicesCount) {
+                selectedServicesCount.textContent = checkedCount > 0 ? `${checkedCount} hizmet seçili` : 'Seçim yapılmadı';
+            }
+        }
+
+        function scrollToQuoteForm() {
+            const target = document.getElementById('iletisim');
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+            setTimeout(() => {
+                const nameInput = document.getElementById('businessName');
+                if (nameInput) nameInput.focus({ preventScroll: true });
+            }, 550);
+        }
+
+        function selectPackageAndScroll(serviceValues) {
+            const checkboxes = document.querySelectorAll('input[name="selectedServices"]');
+            checkboxes.forEach(cb => {
+                cb.checked = serviceValues.includes(cb.value);
+            });
+            syncOptionVisuals();
+            scrollToQuoteForm();
+            showToast('Seçilen paket teklif formuna aktarıldı');
+        }
+
+        function selectServiceAndScroll(serviceValue) {
+            selectPackageAndScroll([serviceValue]);
+        }
+
+        function selectAllServicesAndScroll() {
+            const checkboxes = document.querySelectorAll('input[name="selectedServices"]');
+            checkboxes.forEach(cb => { cb.checked = true; });
+            syncOptionVisuals();
+            scrollToQuoteForm();
+            showToast('Tüm hizmetler özel paket olarak seçildi');
         }
 
         serviceOptions.forEach(opt => {
@@ -2195,42 +3371,50 @@
             syncOptionVisuals();
         });
 
-        // Seçilen hizmetler ve işletme bilgileriyle WhatsApp teklif mesajı oluşturur
+        syncOptionVisuals();
+
+        // Teklif mesajı oluşturma ve doğrulama (WhatsApp gönderimi + Mesajı Kopyala ortak yardımcısı)
         const quoteForm = document.getElementById('whatsappQuoteForm');
         const formError = document.getElementById('formError');
+        const copyQuoteBtn = document.getElementById('copyQuoteBtn');
+
+        function buildValidatedQuoteMessage() {
+            const businessName = document.getElementById('businessName').value.trim();
+            const extraNote = document.getElementById('extraNote').value.trim();
+            const selectedCheckboxes = document.querySelectorAll('input[name="selectedServices"]:checked');
+
+            if (!businessName) {
+                formError.textContent = 'Lütfen işletme adınızı girin.';
+                formError.classList.add('visible');
+                return null;
+            }
+
+            if (selectedCheckboxes.length === 0) {
+                formError.textContent = 'Lütfen en az bir hizmet seçin.';
+                formError.classList.add('visible');
+                return null;
+            }
+
+            formError.classList.remove('visible');
+
+            const servicesList = Array.from(selectedCheckboxes)
+                .map(cb => `• ${cb.value}`)
+                .join('\n');
+
+            let message = `Merhaba MT Digital,\n*İşletme Adı:* ${businessName}\n\n*Talep Edilen Hizmetler:*\n${servicesList}`;
+            if (extraNote) {
+                message += `\n\n*Ek Not:* ${extraNote}`;
+            }
+            message += `\n\nDetaylı bilgi ve fiyat teklifi almak istiyorum.`;
+            return message;
+        }
 
         quoteForm.addEventListener('submit', (e) => {
             e.preventDefault();
             try {
-                const businessName = document.getElementById('businessName').value.trim();
-                const extraNote = document.getElementById('extraNote').value.trim();
+                const message = buildValidatedQuoteMessage();
+                if (!message) return;
                 const targetLine = document.getElementById('targetLine').value;
-                const selectedCheckboxes = document.querySelectorAll('input[name="selectedServices"]:checked');
-
-                if (!businessName) {
-                    formError.textContent = 'Lütfen işletme adınızı girin.';
-                    formError.classList.add('visible');
-                    return;
-                }
-
-                if (selectedCheckboxes.length === 0) {
-                    formError.textContent = 'Lütfen en az bir hizmet seçin.';
-                    formError.classList.add('visible');
-                    return;
-                }
-
-                formError.classList.remove('visible');
-
-                const servicesList = Array.from(selectedCheckboxes)
-                    .map(cb => `• ${cb.value}`)
-                    .join('\n');
-
-                let message = `Merhaba MT Digital,\n*İşletme Adı:* ${businessName}\n\n*Talep Edilen Hizmetler:*\n${servicesList}`;
-                if (extraNote) {
-                    message += `\n\n*Ek Not:* ${extraNote}`;
-                }
-                message += `\n\nDetaylı bilgi ve fiyat teklifi almak istiyorum.`;
-
                 const whatsappUrl = `https://wa.me/${targetLine}?text=${encodeURIComponent(message)}`;
                 window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
             } catch (err) {
@@ -2238,6 +3422,187 @@
                 formError.classList.add('visible');
             }
         });
+
+        if (copyQuoteBtn) {
+            copyQuoteBtn.addEventListener('click', () => {
+                const message = buildValidatedQuoteMessage();
+                if (!message) return;
+                copyText(message, 'Teklif mesajı kopyalandı');
+            });
+        }
+
+        // Gömülü iframe yükleme göstergelerini yüklenme tamamlandığında gizler
+        document.querySelectorAll('.device-screen-wrap').forEach(wrap => {
+            const iframe = wrap.querySelector('iframe');
+            const loader = wrap.querySelector('.iframe-loader');
+            if (!iframe || !loader) return;
+            const hideLoader = () => loader.classList.add('hidden');
+            iframe.addEventListener('load', hideLoader);
+            setTimeout(hideLoader, 6000);
+        });
+
+        // Etkileşimli NFC & Google Yorum Demo Simülatörü
+        const nfcModes = {
+            google: {
+                signal: 'NFC / QR Algılandı — Google Haritalar',
+                title: 'Google Yorum & Puanlama',
+                sub: 'Müşteriniz 2 saniyede işletmenize 5 yıldızlı yorum bırakma ekranına ulaşır.',
+                middleHtml: '★★★★★',
+                middleClass: 'nfc-stars',
+                action: 'Google Yorum Ekranını Aç',
+                serviceValue: 'Google Yorum Kartları (NFC & QR)'
+            },
+            instagram: {
+                signal: 'NFC / QR Algılandı — Instagram',
+                title: '@isletmeniz_resmi',
+                sub: 'Kullanıcı adı yazmadan doğrudan işletmenizin Instagram profili ve gönderileri açılır.',
+                middleHtml: '📸 Tek Dokunuşla Takip Et &amp; Hikayeleri Gör',
+                middleClass: 'nfc-mock-pill',
+                action: 'Instagram Profilini Aç',
+                serviceValue: 'Instagram & WhatsApp NFC/QR Kartları'
+            },
+            whatsapp: {
+                signal: 'NFC / QR Algılandı — WhatsApp',
+                title: 'Hızlı WhatsApp Sohbeti',
+                sub: 'Numara rehbere eklenmeden direkt sipariş veya randevu mesajı penceresi açılır.',
+                middleHtml: '💬 "Merhaba, sipariş/randevu hakkında bilgi almak istiyorum."',
+                middleClass: 'nfc-mock-pill',
+                action: 'WhatsApp Sohbetini Başlat',
+                serviceValue: 'Instagram & WhatsApp NFC/QR Kartları'
+            }
+        };
+
+        let activeNfcMode = 'google';
+        const nfcTabBtns = document.querySelectorAll('.nfc-tab-btn');
+        const nfcPhoneScreen = document.getElementById('nfcPhoneScreen');
+        const nfcSimulateTapBtn = document.getElementById('nfcSimulateTapBtn');
+        const nfcOrderThisBtn = document.getElementById('nfcOrderThisBtn');
+
+        function renderNfcPreview(modeKey, animateTap) {
+            const data = nfcModes[modeKey];
+            if (!data) return;
+            activeNfcMode = modeKey;
+
+            nfcTabBtns.forEach(btn => {
+                const isActive = btn.dataset.nfcMode === modeKey;
+                btn.classList.toggle('active', isActive);
+                btn.setAttribute('aria-selected', String(isActive));
+            });
+
+            document.getElementById('nfcSignalText').textContent = data.signal;
+            document.getElementById('nfcScreenTitle').textContent = data.title;
+            document.getElementById('nfcScreenSub').textContent = data.sub;
+            const middleEl = document.getElementById('nfcScreenMiddle');
+            middleEl.className = data.middleClass;
+            middleEl.innerHTML = data.middleHtml;
+            document.getElementById('nfcScreenAction').textContent = data.action;
+
+            if (animateTap && nfcPhoneScreen) {
+                nfcPhoneScreen.classList.remove('pulse-tap');
+                void nfcPhoneScreen.offsetWidth;
+                nfcPhoneScreen.classList.add('pulse-tap');
+            }
+        }
+
+        nfcTabBtns.forEach(btn => {
+            btn.addEventListener('click', () => renderNfcPreview(btn.dataset.nfcMode, true));
+        });
+
+        if (nfcSimulateTapBtn) {
+            nfcSimulateTapBtn.addEventListener('click', () => {
+                renderNfcPreview(activeNfcMode, true);
+                showToast('Temassız NFC / QR okutma simüle edildi');
+            });
+        }
+
+        if (nfcOrderThisBtn) {
+            nfcOrderThisBtn.addEventListener('click', () => {
+                const serviceValue = nfcModes[activeNfcMode]?.serviceValue || 'Google Yorum Kartları (NFC & QR)';
+                selectServiceAndScroll(serviceValue);
+            });
+        }
+
+        // SSS Akordeon Açma / Kapama
+        const faqItems = document.querySelectorAll('.faq-item');
+        function updateFaqHeights() {
+            faqItems.forEach(item => {
+                const ans = item.querySelector('.faq-answer');
+                if (!ans) return;
+                ans.style.maxHeight = item.classList.contains('open') ? ans.scrollHeight + 'px' : '0px';
+            });
+        }
+        faqItems.forEach(item => {
+            const btn = item.querySelector('.faq-question');
+            if (!btn) return;
+            btn.addEventListener('click', () => {
+                const willOpen = !item.classList.contains('open');
+                faqItems.forEach(other => {
+                    other.classList.remove('open');
+                    const otherBtn = other.querySelector('.faq-question');
+                    if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+                });
+                if (willOpen) {
+                    item.classList.add('open');
+                    btn.setAttribute('aria-expanded', 'true');
+                }
+                updateFaqHeights();
+            });
+        });
+        updateFaqHeights();
+        window.addEventListener('resize', updateFaqHeights);
+
+        // Yukarı Çık Butonu ve Aktif Navbar Vurgusu
+        const scrollTopBtn = document.getElementById('scrollTopBtn');
+        const desktopNavLinks = document.querySelectorAll('.nav-links a[href^="#"]');
+        const trackedSections = Array.from(desktopNavLinks)
+            .map(link => document.querySelector(link.getAttribute('href')))
+            .filter(Boolean);
+
+        function handleScrollState() {
+            const scrollY = window.scrollY || window.pageYOffset;
+            if (scrollTopBtn) {
+                scrollTopBtn.classList.toggle('visible', scrollY > 420);
+            }
+
+            let activeId = '';
+            const offset = scrollY + 140;
+            trackedSections.forEach(sec => {
+                if (sec.offsetTop <= offset) {
+                    activeId = sec.id;
+                }
+            });
+
+            desktopNavLinks.forEach(link => {
+                link.classList.toggle('active', link.getAttribute('href') === `#${activeId}`);
+            });
+        }
+
+        window.addEventListener('scroll', handleScrollState, { passive: true });
+        handleScrollState();
+
+        if (scrollTopBtn) {
+            scrollTopBtn.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+
+        // Kaydırma Sırasında Kartları Yumuşakça Görünür Yapar (Scroll Reveal)
+        const revealTargets = document.querySelectorAll('.glass-card, .stat-box, .nfc-stage, .faq-item');
+        if ('IntersectionObserver' in window) {
+            const revealObserver = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('revealed');
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+
+            revealTargets.forEach(el => {
+                el.classList.add('reveal-item');
+                revealObserver.observe(el);
+            });
+        }
     </script>
 </body>
 </html>
