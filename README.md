@@ -34,7 +34,7 @@ Bu depo, **MT Digital**'in resmi tanıtım, canlı portföy, etkileşimli demo v
 
 ```text
 MT DIGITAL/
-├── index.html      # Tüm site (HTML5 + CSS3 + Vanilla JS + TR/EN Dil Motoru + SVG Logo/Favicon + QR Üretici)
+├── index.html      # Tüm site (HTML5 + CSS3 + Vanilla JS + TR/EN/DE Dil Motoru + SVG Logo/Favicon + QR Üretici)
 ├── robots.txt      # Arama motoru ve yapay zeka botları için tarama izni (Allow: /)
 ├── llms.txt        # Yapay zeka arama motorları (ChatGPT, Perplexity, Gemini vb.) için özet bilgi dosyası
 ├── README.md       # Türkçe kapsamlı proje dokümantasyonu (bu dosya)
@@ -45,7 +45,7 @@ MT DIGITAL/
 * **Tek Dosya İlkesi (Çekirdek Uygulama):** Sitenin tüm görünümü ve etkileşimi `index.html` (5241 satır, ~239 KB) içindedir. Harici CSS framework'ü (Tailwind/Bootstrap), JS kütüphanesi veya build aracı (Webpack/Vite/Node) **kullanılmaz**. `robots.txt` ve `llms.txt` yalnızca arama motoru/AI keşfi için kök dizinde yer alan yardımcı metin dosyalarıdır.
 * **Taşınabilirlik:** Teknik bilgisi olmayan bir kullanıcı bile dosyaları GitHub Pages veya herhangi bir statik sunucuya yükleyerek (yalnızca `index.html` yüklense bile site eksiksiz çalışır) sıfır ayar ile yayına alabilir.
 * **Bölüm Arka Plan Ritmi:** Sayfadaki bölümler görsel ayrım için sırayla `class="section"` ve `class="section section-alt"` şeklinde dönüşümlü ilerler.
-* **Varsayılan Dil & Çift Dilli Kullanım:** Site ilk açılışta ana hedef kitle olan Türkiye için daima **Türkçe (`tr`)** açılır. Sağ üstteki **`TR | EN`** seçicisi (`#langSwitcher`) ile tüm arayüz, kartlar, SSS, NFC/Stüdyo demoları ve WhatsApp teklif mesajı eksiksiz İngilizceye çevrilebilir (uluslararası trafik için `?lang=en` URL parametresi de desteklenir).
+* **Varsayılan Dil & Üç Dilli Seçici:** Site ilk açılışta ana hedef kitle olan Türkiye için daima **Türkçe (`tr`)** açılır. Sağ üstteki **`TR | EN | DE`** seçicisi (`#langSwitcher`) ile tüm arayüz, kartlar, SSS, NFC/Stüdyo demoları ve WhatsApp teklif mesajı eksiksiz İngilizceye çevrilebilir (her ziyaret yeni sayfada Türkçe başlar).
 
 ---
 
@@ -107,10 +107,10 @@ MT DIGITAL/
   * `robots` (`index, follow, max-image-preview:large, max-snippet:-1`) yönergesi ve kök dizindeki `robots.txt`.
   * Yapay zeka arama motorları için çift dilli `llms.txt` özet dosyası.
 * **Open Graph & Favicon:** `og:locale` (`tr_TR`), `og:locale:alternate` (`en_US`), Twitter Card etiketleri ve harici dosya gerektirmeyen inline `data:image/svg+xml` Favicon.
-* **Genişletilmiş JSON-LD (`@graph`):** `ProfessionalService` (İzmir, Türkiye ve Worldwide hizmet alanı + `OfferCatalog` hizmet listesi + `Turkish`/`English` dilleri) ve Google aramalarında zengin sonuçlar için 5 soruluk `FAQPage` şeması.
+* **Genişletilmiş JSON-LD (`@graph`):** `ProfessionalService` (İzmir, Türkiye ve Worldwide hizmet alanı + `OfferCatalog` hizmet listesi + `Turkish`/`English` ve `German` dilleri) ve Google aramalarında zengin sonuçlar için 5 soruluk `FAQPage` şeması.
 
-### Çift Dilli Çeviri Sistemi (`TR | EN`) & Saf JS Fonksiyonları
-* `captureTrSnapshot()` & `setLanguage(lang)`: Sayfa açılışında orijinal Türkçe metinleri/HTML'leri `trSnapshot` içine yedekler. `EN` seçildiğinde `i18nEn` sözlüğünden 260+ metin/HTML/placeholder/aria alanını, `<title>` ve `<meta name="description">` etiketlerini, WhatsApp bağlantılarını ve dinamik bileşenleri İngilizceye çevirir; `TR` seçildiğinde orijinal Türkçeye birebir döner.
+### Çok Dilli Çeviri Sistemi (`TR | EN | DE`) & Saf JS Fonksiyonları
+* `captureTrSnapshot()` & `setLanguage(lang)`: Sayfa açılışında orijinal Türkçe metinleri/HTML'leri `trSnapshot` içine yedekler. `EN` seçildiğinde `i18nEn` sözlüğünden 229+ İngilizce ve Almanca metin/HTML/placeholder/aria alanını, `<title>` ve `<meta name="description">` etiketlerini, WhatsApp bağlantılarını ve dinamik bileşenleri İngilizceye çevirir; `TR` seçildiğinde orijinal Türkçeye birebir döner.
 * **Varsayılan Açılış:** `currentLang` daima `'tr'` başlar; yalnızca URL'de `?lang=en` parametresi varsa İngilizce açılır.
 * `createQrMatrix(text)` & `renderQrSvg(containerEl, text)`: Harici API olmadan ISO/IEC 18004 Byte modunda **Versiyon 1–5 (ECC Seviye L)** QR matrisi üretir (GF(256) Reed-Solomon hata düzeltme, maske puanlama, BCH(15,5) format bitleri) ve `<svg>` olarak çizer.
 * `openFullPreview(url, name, kind)` / `closeFullPreview()`: Tam ekran proje önizleme modalını yönetir.
@@ -133,7 +133,7 @@ Bu projede değişiklik yapacak bir geliştirici veya yapay zeka asistanı ayrı
 
 1. **Tek Dosya Yapısını Koru:** Kullanıcı aksini istemedikçe ayrı `.css`, `.js` veya build yapılandırma dosyaları oluşturmayın; tüm uygulama kodunu `index.html` içinde modüler yorum blokları altında tutun (`robots.txt` ve `llms.txt` hariç).
 2. **Mevcut İçeriği Bozma / Eksiltme:** Mevcut hizmetleri, müşteri projelerini, telefon numaralarını veya çalışan etkileşimleri silmeden genişletme yapın.
-3. **Çift Dil (`TR | EN`) & Anahtar Sözleşmesini Koru:** Eklenen her yeni görünür metne `data-i18n` (veya `data-i18n-html` / `data-i18n-placeholder`) ekleyin ve karşılığını `i18nEn` içine mutlaka yazın. Onay kutusu eşleştirmelerinde metin yerine `data-service-key` (`menu`, `iban`, `web`, `google`, `instagram`) kullanın. Site ilk açılışta daima `tr` başlamalıdır.
+3. **Üç Dil (`TR | EN | DE`) & Anahtar Sözleşmesini Koru:** Eklenen her yeni görünür metne `data-i18n` (veya `data-i18n-html` / `data-i18n-placeholder`) ekleyin ve karşılıklarını `i18nEn` ve `i18nDe` içine mutlaka yazın. Onay kutusu eşleştirmelerinde metin yerine `data-service-key` (`menu`, `iban`, `web`, `google`, `instagram`) kullanın. Site ilk açılışta daima `tr` başlamalıdır.
 4. **QR Kapasite Sınırına Dikkat Et:** `createQrMatrix` Versiyon 1–5 ECC-L destekler (tek blok, en fazla **106 UTF-8 byte**). Dinamik QR URL'leri 102–106 byte sınırını aşmamalıdır.
 5. **Bölüm Arka Planlarını Koru:** Yeni `<section>` eklenirken komşu bölümlerle `section` / `section section-alt` sırasının bozulmamasına dikkat edin.
 6. **Gerçekçi Veri & ID Tekilliği:** Sahte müşteri yorumları veya çalışmayan örnek linkler eklemeyin; tüm `id` özniteliklerinin benzersiz olduğundan emin olun.

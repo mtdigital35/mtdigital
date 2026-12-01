@@ -46,7 +46,7 @@
             { "@type": "Country", "name": "Türkiye" },
             { "@type": "Place", "name": "Worldwide" }
           ],
-          "availableLanguage": ["Turkish", "English"],
+          "availableLanguage": ["Turkish", "English", "German"],
           "telephone": ["+905336940251", "+905539837625"],
           "serviceType": [
             "QR Kodlu Dijital Menü",
@@ -2618,6 +2618,7 @@
                 <div id="langSwitcher" class="lang-switcher" role="group" aria-label="Dil Seçimi / Language Switcher">
                     <button type="button" class="lang-btn active" data-lang="tr" aria-pressed="true">TR</button>
                     <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+                    <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
                 </div>
                 <a href="#iletisim" class="btn-primary">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -4168,6 +4169,90 @@
             }
         };
 
+        // Complete German interface translations for every localized page key.
+        const i18nDe = {
+            meta: {
+                title: 'MT Digital | Digitale QR-Menüs, QR-IBAN-Karten, Webdesign & NFC-Lösungen',
+                desc: 'Digitalisieren Sie Ihr Unternehmen: schnelle HTML-QR-Menüs, QR-IBAN-Karten mit Ein-Klick-Kopierfunktion, individuelle Websites sowie NFC/QR-Karten für Google-Bewertungen, Instagram und WhatsApp.'
+            },
+            text: {
+                'brand.sub': 'Digitale Menüs & Lösungen', 'nav.services': 'Leistungen', 'nav.packages': 'Pakete', 'nav.faq': 'FAQ', 'nav.contact': 'Kontakt', 'nav.cta': 'Angebot anfordern',
+                'mnav.services': 'Leistungen', 'mnav.menus': 'Partner & QR-Menüs', 'mnav.iban': 'QR-IBAN-Karten', 'mnav.nfc': 'NFC- & Google-Bewertungsdemo', 'mnav.studio': 'Mit Ihrem Unternehmensnamen testen', 'mnav.packages': 'Pakete', 'mnav.faq': 'Häufige Fragen', 'mnav.why': 'Warum MT Digital?', 'mnav.contact': 'Kontakt & Angebotsformular',
+                'hero.pill': 'Digitale Infrastruktur der nächsten Generation für Unternehmen', 'hero.cta1': 'Unsere Arbeit ansehen', 'hero.cta2': 'QR-IBAN-Karten ansehen', 'hero.cta3': 'Jetzt Angebot erstellen',
+                'stat1.val': '100 %', 'stat1.lbl': 'Schnelles, mobiloptimiertes HTML', 'stat2.val': '1 Klick', 'stat2.lbl': 'QR-IBAN kopieren', 'stat3.val': '5 Sterne', 'stat3.lbl': 'Mehr Google-Bewertungen', 'stat4.val': '24/7', 'stat4.lbl': 'Technischer Support rund um die Uhr',
+                'srv.tag': 'Unsere Leistungen', 'srv.title': 'Digitale Lösungen, die Ihr Unternehmen stärken', 'srv.desc': 'Wir entwickeln moderne, kontaktlose digitale Lösungen, damit Ihre Kunden mühelos mit Ihrem Unternehmen interagieren können.', 'srv.btn': 'Angebot für diese Leistung anfordern',
+                'srv1.title': 'Digitale QR-Menüs', 'srv1.desc': 'Moderne, bebilderte und kategorisierte QR-Menüs, die sich ohne App-Download in Sekunden öffnen.', 'srv1.li1': '✓ Blitzschnelles HTML', 'srv1.li2': '✓ Individuelle QR-Codes für Tische',
+                'srv2.ribbon': 'NEUE LEISTUNG', 'srv2.title': 'QR-IBAN-Karten', 'srv2.desc': 'Beim Scannen des QR-Codes öffnet sich Ihre individuelle HTML-Seite. IBAN und Empfängername lassen sich mit einem Fingertipp fehlerfrei kopieren.', 'srv2.li1': '✓ Keine falsch abgetippten IBANs mehr', 'srv2.li2': '✓ IBAN und Empfängername mit einem Klick kopieren',
+                'srv3.ribbon': 'INDIVIDUELLES DESIGN', 'srv3.title': 'Individuelle Websites & HTML-Seiten', 'srv3.desc': 'Wir erstellen markengerechte, mobiloptimierte Websites, die bei Google gefunden werden und Bestellungen sowie Anfragen erleichtern.', 'srv3.li1': '✓ Für Smartphone und Tablet optimiert', 'srv3.li2': '✓ Wegbeschreibung und Bestellung mit einem Klick',
+                'srv4.title': 'Google-Bewertungskarten', 'srv4.desc': 'Durch Antippen der Karte oder Scannen des QR-Codes gelangen Kunden direkt zu Ihrer Bewertungsseite auf Google Maps.', 'srv4.li1': '✓ Mehr 5-Sterne-Bewertungen', 'srv4.li2': '✓ Kontaktlose NFC- und QR-Technologie',
+                'srv5.title': 'Instagram- & WhatsApp-NFC-Karten', 'srv5.desc': 'Smarte Karten, die neue Instagram-Follower gewinnen und WhatsApp-Chats ohne gespeicherte Telefonnummer starten.', 'srv5.li1': '✓ Direkt zum Instagram-Profil', 'srv5.li2': '✓ WhatsApp-Bestellungen und Terminbuchungen',
+                'srv6.ribbon': 'BESTES ANGEBOT', 'srv6.title': 'Alle Leistungen im Paket – zum Vorteilspreis', 'srv6.btn': 'Paketpreis anfragen →',
+                'sector.title': 'Für diese Branchen (anklicken und Vorschau ansehen)', 'sector.cafe': 'Restaurants & Cafés', 'sector.kebab': 'Döner & Pide', 'sector.salon': 'Friseursalons & Barbiere', 'sector.carwash': 'Autowäsche & Pflege', 'sector.gym': 'Fitnessstudios', 'sector.boutique': 'Boutiquen & Einzelhandel', 'sector.clinic': 'Kliniken & Apotheken', 'sector.bakery': 'Bäckereien & Konditoreien',
+                'clients.label': 'Unternehmen mit unseren Lösungen:', 'port.tag': 'Live-Kundenprojekte', 'port.title': 'Partner & Live-Beispiele (QR-Menüs)', 'port.kicker': 'Digitales HTML-QR-Menü', 'status.live': 'Live', 'loader.menu': 'Live-Menü wird geladen …', 'loader.iban': 'IBAN-Karte wird geladen …', 'btn.fullPreview': 'Vollbildvorschau', 'btn.newTab': 'In neuem Tab öffnen ↗',
+                'iban.tag': 'Überweisung mit einem Klick', 'iban.title': 'QR-IBAN-Karten & digitale Zahlungslösungen', 'iban.kicker': 'QR-IBAN-Karte aus HTML',
+                'nfc.tag': 'Kontaktloses Erlebnis testen', 'nfc.title': 'NFC- & QR-Kartensimulator', 'nfc.tapBtn': 'Telefonkontakt simulieren (Test)', 'nfc.orderBtn': 'Angebot für diese Karte anfordern →',
+                'studio.tag': 'Live-Kartenvorschau', 'studio.title': 'Sofort mit Ihrem Unternehmensnamen testen', 'studio.inputLabel': 'Unternehmens- / Markenname', 'studio.typeLabel': 'Kartentyp für die Vorschau', 'studio.type1': 'QR-IBAN-Karte', 'studio.type2': 'Google-Bewertung', 'studio.type3': 'QR-Menü', 'studio.orderBtn': 'Angebot mit diesem Namen anfordern →',
+                'proc.tag': 'Schnell und unkompliziert', 'proc.title': 'In 4 Schritten zur digitalen Präsenz', 'proc1.title': 'Details senden', 'proc2.title': 'Individuelles Design & Umsetzung', 'proc3.title': 'Live-Vorschau & Freigabe', 'proc4.title': 'QR-/NFC-Übergabe & Start',
+                'pkg.tag': 'Das passende Paket wählen', 'pkg.title': 'Beliebte Digitalpakete', 'pkg1.badge': 'Schnellstart', 'pkg1.title': 'Starter-Paket', 'pkg1.btn': 'Starter wählen →', 'pkg2.badge': 'Am beliebtesten', 'pkg2.title': 'Wachstumspaket', 'pkg2.btn': 'Wachstumspaket wählen →', 'pkg3.badge': 'Rundum-Lösung', 'pkg3.title': 'Komplettpaket Digital', 'pkg3.btn': 'Komplettpaket wählen →',
+                'faq.tag': 'Häufige Fragen', 'faq.title': 'Häufig gestellte Fragen', 'why.title': 'Warum MT Digital? Ihr Mehrwert', 'cnt.tag': 'Kontakt', 'cnt.title': 'Digitalisieren wir Ihr Unternehmen', 'cnt.copy': 'Kopieren', 'cnt.call': 'Jetzt anrufen', 'cnt.vcard': 'In Kontakten speichern (.vcf)', 'cnt.qrTitle': 'Mit dem Smartphone scannen und per WhatsApp schreiben', 'cnt.qr1': 'QR für Leitung 1', 'cnt.qr2': 'QR für Leitung 2',
+                'form.title': 'WhatsApp-Angebotsformular', 'form.bizLabel': 'Unternehmensname', 'form.srvLabel': 'Gewünschte Leistungen (Mehrfachauswahl)', 'form.submit': 'Angebot per WhatsApp anfordern', 'form.copyBtn': 'Nachricht kopieren', 'footer.rights': 'Alle Rechte vorbehalten.', 'modal.close': 'Schließen ✕', 'float.wa': 'Schnell per WhatsApp',
+                'srv6.desc': 'QR-Menü, QR-IBAN-Karte, individuelle Website, Google-Bewertungen sowie Instagram- und WhatsApp-NFC-Lösungen gemeinsam im Paket einrichten und von einem exklusiven Paketpreis profitieren.',
+                'srv6.li1': '✓ Preisvorteil gegenüber einzelnen Leistungen', 'srv6.li2': '✓ Einheitliches QR-/NFC-Design für Tische und Kasse',
+                'port.desc': 'Scrollen Sie direkt in den Live-Vorschauen der HTML-QR-Menüs. Öffnen Sie sie im Vollbild oder in einem neuen Browser-Tab.',
+                'port1.desc': 'Individuelles HTML-QR-Menü für Bizim Dönerci Musa Usta. Scrollen Sie im Live-Fenster durch die Speisekarte.',
+                'port2.desc': 'Individuelles HTML-QR-Menü für Enko’nun Yeri. Testen Sie das Live-Menü direkt in der Vorschau.',
+                'port3.desc': 'Individuelles HTML-QR-Menü für Can Pide Buca. Entdecken Sie Pide- und Grillgerichte direkt im Vorschaufenster.',
+                'iban.desc': 'Kunden scannen den QR-Code am Tisch oder an der Kasse, öffnen Ihre HTML-Zahlungsseite und kopieren IBAN sowie Empfängername fehlerfrei.',
+                'iban1.title': 'Tolga Doğan — QR-IBAN-Karte', 'iban1.desc': 'HTML-QR-IBAN-Karte für Tolga Doğan mit Kopierfunktion per Fingertipp. Testen Sie IBAN und Empfängername direkt im Live-Fenster.',
+                'iban2.title': 'Perde Evi — QR-IBAN-Karte', 'iban2.desc': 'Individuelle QR-IBAN-Karte für Perde Evi. Testen Sie die Live-Zahlungsseite für schnelle und fehlerfreie Überweisungen.',
+                'iban3.title': 'Hero Gym — QR-IBAN-Karte', 'iban3.desc': 'QR-IBAN-Karte für Hero Gym mit Kopierfunktion per Fingertipp. Die Live-Seite erleichtert Mitgliedsbeiträge und Zahlungen an der Kasse.',
+                'nfc.desc': 'Wählen Sie unten einen Kartentyp und sehen Sie, was Ihre Kunden auf dem Smartphone sehen, wenn sie die NFC-Karte antippen oder den QR-Code scannen.',
+                'nfc.tab1.title': 'Google-Bewertung & 5-Sterne-Karte', 'nfc.tab1.desc': 'Leitet Kunden in Sekunden direkt zur Bewertungsseite auf Google Maps – am Tisch oder an der Kasse.',
+                'nfc.tab2.title': 'Instagram-Follower-Karte', 'nfc.tab2.desc': 'Öffnet beim Antippen sofort Ihr Instagram-Profil – ohne Benutzernamen einzugeben oder zu suchen.',
+                'nfc.tab3.title': 'WhatsApp-Bestell- & Terminkarte', 'nfc.tab3.desc': 'Startet mit einem Fingertipp einen WhatsApp-Chat mit vorausgefüllter Nachricht, ohne dass die Telefonnummer gespeichert werden muss.',
+                'studio.desc': 'Geben Sie Ihren Unternehmensnamen ein und wählen Sie einen Kartentyp. Sehen Sie auf dem Smartphone eine Vorschau Ihrer gebrandeten QR-Karte mit echtem, scannbarem QR-Code.',
+                'studio.hint': 'Übernehmen Sie die Vorschau mit einem Klick in das Angebotsformular. Ihr Unternehmensname wird automatisch eingetragen.',
+                'proc.desc': 'Wir kümmern uns um Design, Programmierung und QR-/NFC-Einrichtung – ohne komplizierte Dashboards oder technischen Aufwand für Sie.',
+                'proc1.desc': 'Senden Sie uns Ihre Speisekarte, IBAN-Daten oder Unternehmenslinks per WhatsApp.',
+                'proc2.desc': 'Wir erstellen eine mobiloptimierte HTML-Seite mit Ihren Markenfarben und Ihrem Logo.',
+                'proc3.desc': 'Testen Sie Ihren Live-Link direkt auf dem Smartphone und teilen Sie uns Änderungswünsche gleich mit.',
+                'proc4.desc': 'Wir liefern hochauflösende, druckfertige QR-Codes und NFC-Karten und schalten Ihre Lösung frei.',
+                'pkg.desc': 'Starten Sie mit einer einzelnen Lösung oder kombinieren Sie mehrere im Paket. Das gewählte Paket wird im Angebotsformular vorausgewählt.',
+                'pkg1.sub': 'Ideal für Unternehmen, die mit einer zentralen digitalen Lösung starten möchten.', 'pkg1.li1': '✓ HTML-QR-Menü oder QR-IBAN-Karte', 'pkg1.li2': '✓ Individuelle Farben und Logo', 'pkg1.li3': '✓ Hochauflösender, druckfertiger QR-Code', 'pkg1.li4': '✓ Mobiloptimiert und sofort verfügbar',
+                'pkg2.sub': 'Kombiniert Tischmenüs, schnelle IBAN-Zahlungen und mehr Google-Bewertungen.', 'pkg2.li1': '✓ Digitales HTML-QR-Menü', 'pkg2.li2': '✓ QR-IBAN-Karte mit Kopierfunktion', 'pkg2.li3': '✓ Google-Bewertungskarte (NFC & QR)', 'pkg2.li4': '✓ Einheitliche QR-Codes für Tische und Kasse',
+                'pkg3.sub': 'Alles, was ein modernes Unternehmen für einen überzeugenden Auftritt an jedem Kundenkontaktpunkt braucht.', 'pkg3.li1': '✓ QR-Menü + QR-IBAN-Karte', 'pkg3.li2': '✓ Individuelle Unternehmenswebsite', 'pkg3.li3': '✓ Google-Bewertung sowie Instagram- und WhatsApp-NFC-Karten', 'pkg3.li4': '✓ Exklusiver Paketpreis',
+                'faq.desc': 'Klare Antworten auf häufige Fragen zu QR-Menüs, QR-IBAN-Karten und NFC-Lösungen.',
+                'faq1.q': 'Müssen Kunden eine App herunterladen, um das QR-Menü oder die IBAN-Karte zu öffnen?', 'faq1.a': 'Nein. Alle unsere Lösungen basieren auf HTML. Sobald Kunden den QR-Code mit der Smartphone-Kamera scannen oder eine NFC-Karte antippen, öffnet sich die Seite in Sekunden direkt im mobilen Browser.',
+                'faq2.q': 'Wie werden Änderungen an Preisen oder Speisen im Menü umgesetzt?', 'faq2.a': 'Senden Sie uns die neuen Produkte oder Preise einfach per WhatsApp. Ihr Menü wird zeitnah aktualisiert, während Ihre QR-Codes unverändert bleiben. Tischaufsteller müssen nicht neu gedruckt werden.',
+                'faq3.q': 'Funktionieren NFC-Karten mit iPhone und Android?', 'faq3.a': 'Ja. Sie funktionieren kontaktlos mit aktuellen iPhones und Android-Smartphones mit NFC. Zusätzlich hat jede Karte einen kontrastreichen QR-Code als Alternative für ältere Smartphones.',
+                'faq4.q': 'Wie schnell erfolgt die Bereitstellung?', 'faq4.a': 'QR-IBAN-Karten sind in der Regel noch am selben Tag fertig und online. QR-Menüs und individuelle HTML-Websites werden je nach Umfang schnell als Live-Vorschau bereitgestellt.',
+                'faq5.q': 'Können mehrere Bank-IBANs auf einer QR-IBAN-Karte angezeigt werden?', 'faq5.a': 'Ja. Auf einer einzelnen, an Ihre Markenfarben angepassten Seite können mehrere Bankkonten, Empfängernamen und Kopierfunktionen mit einem Fingertipp angezeigt werden.',
+                'why.tag': 'Mehrwert & Einsparungen', 'why.desc': 'Mehr als eine moderne Website oder smarte Karte: eine digitale Investition, die laufende Druck- und Hostingkosten senkt, Vertrauen stärkt und Ihre Online-Sichtbarkeit verbessert.',
+                'why1.tag': 'Druckkosten sparen', 'why1.title': 'Keine neuen Menüdrucke bei Preisänderungen', 'why1.desc': 'Lassen Sie nicht bei jeder Preisänderung Hunderte Papiermenüs neu drucken. Behalten Sie Ihre QR-Codes und aktualisieren Sie das Menü in wenigen Minuten.',
+                'why2.tag': 'Keine Servermiete', 'why2.title': 'Dauerhaft kostenloses Hosting', 'why2.desc': 'Vermeiden Sie teure monatliche oder jährliche Server- und Hostingkosten. Unsere HTML-Lösung hält Website und QR-Menü zuverlässig online.',
+                'why3.tag': 'Premiumqualität', 'why3.title': 'Individuelles Webdesign in Topqualität', 'why3.desc': 'Heben Sie sich mit einer individuellen, schnell ladenden und mobiloptimierten Website für Ihre Marke von langsamen Standardvorlagen ab.',
+                'why4.tag': 'Bessere Platzierung auf Maps', 'why4.title': 'Mehr und bessere Google-Bewertungen', 'why4.desc': 'Zufriedene Kunden geben über NFC-/QR-Bewertungskarten in Sekunden eine 5-Sterne-Bewertung ab. Das verbessert Ihre Sichtbarkeit auf Google Maps.',
+                'why5.tag': 'Mehr Reichweite', 'why5.title': 'Mehr Instagram-Follower und Reichweite', 'why5.desc': 'Kunden öffnen Ihr Instagram-Profil mit einem Fingertipp. So gewinnen Sie organisch mehr Follower, Likes und Story-Aufrufe.',
+                'why6.tag': 'Fehlerfrei bezahlen', 'why6.title': 'Schnelle und sichere Überweisungen', 'why6.desc': 'Kunden kopieren IBAN und Empfängername über Ihre QR-IBAN-Karte mit einem Fingertipp. Das verkürzt Wartezeiten und verhindert Tippfehler.',
+                'why7.tag': 'Direkt erreichbar', 'why7.title': 'Kunden erreichen Sie ganz einfach', 'why7.desc': 'WhatsApp-Chat ohne Nummernspeicherung, Anruf mit einem Fingertipp und Wegbeschreibung erleichtern neue Anfragen und Bestellungen.',
+                'why8.tag': 'Markenauftritt', 'why8.title': 'Vertrauen vom ersten Eindruck an', 'why8.desc': 'Moderne QR-Menüs, IBAN-Karten mit Kopierfunktion und kontaktlose NFC-Karten vermitteln Besuchern sofort Professionalität und Zuverlässigkeit.',
+                'sav.tag': 'Smarte Infrastruktur statt laufender Kosten', 'sav.title': 'Einmal einrichten, jahrelang sparen', 'sav.desc': 'Ersetzen Sie wiederkehrende Druckkosten, monatliche Website-Mieten und verpasste Bewertungs- oder Followerchancen durch eine dauerhafte digitale Lösung.', 'sav.btn': 'Paketangebot erstellen →',
+                'cnt.desc': 'Rufen Sie uns für QR-Menüs, QR-IBAN-Karten, individuelle HTML-Websites oder NFC-Karten direkt an. Oder erstellen Sie unten über die Mehrfachauswahl eine passende WhatsApp-Anfrage.', 'cnt.line1': 'MT Digital Leitung 1', 'cnt.line2': 'MT Digital Leitung 2', 'cnt.qrDesc': 'Am Computer? Scannen Sie den QR-Code mit der Smartphone-Kamera, um sofort einen WhatsApp-Chat zu starten.',
+                'form.desc': 'Wählen Sie einzelne Leistungen oder ein Komplettpaket und fordern Sie schnell ein Angebot per WhatsApp an.', 'cb.menuTitle': 'Digitales HTML-QR-Menü', 'cb.menuSub': 'Schnelles Menü für Ihre Tische', 'cb.ibanTitle': 'QR-IBAN-Karte', 'cb.ibanSub': 'IBAN und Namen mit einem Klick kopieren', 'cb.webTitle': 'Individuelle Website', 'cb.webSub': 'Mobiloptimierte HTML-Website', 'cb.googleTitle': 'Google-Bewertungskarte', 'cb.googleSub': 'Mehr 5-Sterne-Bewertungen', 'cb.instaTitle': 'Instagram- & WhatsApp-Karte', 'cb.instaSub': 'Kontaktloser Direktlink',
+                'form.noteLabel': 'Zusätzliche Anmerkung / Anzahl Tische oder Karten (optional)', 'form.lineLabel': 'Kontaktleitung auswählen', 'form.opt1': 'Leitung 1 — 0533 694 02 51', 'form.opt2': 'Leitung 2 — 0553 983 76 25', 'footer.tag': 'QR-Menüs, QR-IBAN-Karten, individuelle HTML-Websites & NFC-Kartenlösungen'
+            },
+            html: {
+                'nav.menus': 'QR-Menüs <span class="badge-live">Live</span>', 'nav.iban': 'QR-IBAN-Karten <span class="badge-new">Neu</span>',
+                'hero.title': 'Digitale Lösungen der nächsten Generation <br><span class="text-gradient">Digitale Menüs &amp; kontaktlose Services</span>',
+                'hero.desc': 'Für Cafés, Restaurants und lokale Unternehmen weltweit verbessern wir den Kundenservice mit blitzschnellen <strong>HTML-QR-Menüs</strong>, <strong>QR-IBAN-Karten</strong> zum Kopieren mit einem Fingertipp, individuell gestalteten <strong>Unternehmenswebsites</strong> sowie <strong>NFC-/QR-Karten für Google-Bewertungen, Instagram und WhatsApp</strong>.',
+                'pkg1.li1': '✓ HTML-QR-Menü <strong>oder</strong> QR-IBAN-Karte',
+                'sav.bad': '<strong style="color:#fda4af;">✕ Herkömmliche Lösung</strong>• Menüs bei jeder Preisänderung neu drucken<br>• Jährliche Hosting- und Wartungskosten<br>• IBANs vorlesen und Überweisungsfehler riskieren<br>• Kunden schwer um Bewertungen oder Follows bitten',
+                'sav.good': '<strong style="color:#6ee7b7;">✓ Mit MT Digital</strong>• Keine Druckkosten, sofortige Aktualisierungen<br>• Dauerhaft kostenloses statisches Hosting<br>• QR-IBAN fehlerfrei mit einem Klick kopieren<br>• Mehr 5-Sterne-Bewertungen und Instagram-Reichweite'
+            },
+            placeholder: { 'studio.inputPlaceholder': 'z. B. Stern Bistro / Elite Salon', 'form.bizPh': 'z. B. Stern Bistro / Goldener Döner', 'form.notePh': 'z. B. 15 QR-Menüs für Tische + 3 QR-IBAN-Karten' },
+            aria: { 'nav.menuAria': 'Menü öffnen', 'float.topAria': 'Nach oben' }, title: { 'float.topAria': 'Nach oben' }
+        };
+
         function captureTrSnapshot() {
             document.querySelectorAll('[data-i18n]').forEach(el => {
                 trSnapshot.text.set(el.dataset.i18n, el.textContent);
@@ -4245,6 +4330,7 @@
                 quoteClosing: 'I would like to receive details and pricing.'
             }
         };
+        uiStrings.de = { ...uiStrings.en, selectAll: 'Alle auswählen', clearAll: 'Leeren', selectedCount: n => n ? `${n} ausgewählt` : 'Keine Auswahl', copiedFallback: 'Kopiert', copyFailed: 'Kopieren fehlgeschlagen', phoneCopied: n => `Nummer der Leitung ${n} kopiert`, pkgTransferred: 'Paket zum Angebotsformular hinzugefügt', allSelected: 'Alle Leistungen als Paket ausgewählt', errBizName: 'Bitte geben Sie Ihren Unternehmensnamen ein.', errNoService: 'Bitte wählen Sie mindestens eine Leistung aus.', errQuote: 'Der Angebotslink konnte nicht erstellt werden.', quoteCopied: 'Angebotsnachricht kopiert', nfcToast: 'Kontaktloses NFC-/QR-Scannen simuliert', sectorToast: name => `Vorschau für ${name} bereit`, vcardToast: 'Kontaktdatei (.vcf) heruntergeladen ✓', modalMenuSuffix: 'Digitales QR-Menü', modalIbanSuffix: 'QR-IBAN-Karte', studioDefaultName: 'Muster Café & Bistro', studioFallbackName: 'Ihr Unternehmen', waQuickText: 'Hallo MT Digital, ich hätte gerne kurze Informationen zu Ihren Leistungen.', waLineText: 'Hallo MT Digital, ich hätte gerne Informationen zu QR-Menüs, QR-IBAN-Karten und digitalen Lösungen.', quoteHello: 'Hallo MT Digital,', quoteBiz: '*Unternehmensname:*', quoteServices: '*Gewünschte Leistungen:*', quoteNote: '*Zusätzliche Anmerkung:*', quoteClosing: 'Ich hätte gerne weitere Informationen und ein Angebot.' };
 
         const checkboxServiceLabels = {
             tr: {
@@ -4262,6 +4348,7 @@
                 instagram: 'Instagram & WhatsApp NFC/QR Cards'
             }
         };
+        checkboxServiceLabels.de = { menu: 'Digitales HTML-QR-Menü', iban: 'QR-IBAN-Karte (IBAN per Fingertipp kopieren)', web: 'Individuelle Unternehmenswebsite', google: 'Google-Bewertungskarten (NFC & QR)', instagram: 'Instagram- & WhatsApp-NFC/QR-Karten' };
 
         // Güncel yılı alt bilgiye yazdırır
         document.getElementById('currentYear').textContent = new Date().getFullYear();
@@ -4590,6 +4677,11 @@
                     serviceKey: 'instagram'
                 }
             }
+        };
+        nfcModesByLang.de = {
+            google: { signal: 'NFC / QR erkannt — Google Maps', title: 'Google-Bewertung & Sterne', sub: 'Kunden gelangen in Sekunden direkt zu Ihrer Google-Bewertung.', middleHtml: '★★★★★', middleClass: 'nfc-stars', action: 'Google-Bewertung öffnen', serviceKey: 'google' },
+            instagram: { signal: 'NFC / QR erkannt — Instagram', title: '@ihre_marke', sub: 'Öffnet sofort Ihr Instagram-Profil – ohne Suche oder Eingabe.', middleHtml: '📸 Folgen & Stories ansehen – mit einem Fingertipp', middleClass: 'nfc-mock-pill', action: 'Instagram-Profil öffnen', serviceKey: 'instagram' },
+            whatsapp: { signal: 'NFC / QR erkannt — WhatsApp', title: 'WhatsApp-Chat sofort starten', sub: 'Startet einen Chat mit vorausgefüllter Nachricht, ohne die Nummer zu speichern.', middleHtml: '💬 „Hallo, ich möchte bestellen / einen Termin buchen.“', middleClass: 'nfc-mock-pill', action: 'WhatsApp-Chat starten', serviceKey: 'instagram' }
         };
 
         let activeNfcMode = 'google';
@@ -4996,6 +5088,11 @@
                 }
             }
         };
+        studioMetaByLang.de = {
+            iban: { badge: 'QR-IBAN-KARTE', sub: 'Scannen und IBAN mit einem Fingertipp kopieren', chip: 'TR00 0000 •••• Mit einem Klick kopieren', serviceKey: 'iban', shortTag: 'QR-IBAN' },
+            google: { badge: 'GOOGLE-BEWERTUNGSKARTE', sub: 'Smartphone antippen und 5-Sterne-Bewertung teilen', chip: '★★★★★ Google Maps', serviceKey: 'google', shortTag: 'Google-Bewertung' },
+            menu: { badge: 'DIGITALES QR-MENÜ', sub: 'Menü in Sekunden ansehen – ohne App-Download', chip: '🍽️ Aktuelle Preise & Speisekarte', serviceKey: 'menu', shortTag: 'QR-Menü' }
+        };
 
         const sectorSamplesByLang = {
             tr: {
@@ -5019,6 +5116,7 @@
                 bakery: 'Artisan Bakery & Café'
             }
         };
+        sectorSamplesByLang.de = { cafe: 'Muster Café & Bistro', kebab: 'Döner & Grillhaus', salon: 'Stil Friseur & Barber', carwash: 'Glanz Autopflege', gym: 'FitLife Fitnessstudio', boutique: 'Moda Boutique', clinic: 'Care Klinik & Apotheke', bakery: 'Konditorei & Bäckerei' };
 
         let activeStudioType = 'iban';
         const studioInput = document.getElementById('studioBusinessInput');
@@ -5084,11 +5182,15 @@
             const isOne = lineNum === 1;
             const label = currentLang === 'en'
                 ? (isOne ? 'MT Digital Line 1' : 'MT Digital Line 2')
-                : (isOne ? 'MT Digital Hat 1' : 'MT Digital Hat 2');
+                : currentLang === 'de'
+                    ? (isOne ? 'MT Digital Leitung 1' : 'MT Digital Leitung 2')
+                    : (isOne ? 'MT Digital Hat 1' : 'MT Digital Hat 2');
             const phone = isOne ? '+905336940251' : '+905539837625';
             const note = currentLang === 'en'
                 ? 'Digital QR Menus, QR IBAN Cards, Custom Web Design & NFC Solutions'
-                : 'QR Menu, QR IBAN Karti, Ozel Web Tasarim & NFC Cozumleri';
+                : currentLang === 'de'
+                    ? 'Digitale QR-Menüs, QR-IBAN-Karten, individuelles Webdesign & NFC-Lösungen'
+                    : 'QR Menu, QR IBAN Karti, Ozel Web Tasarim & NFC Cozumleri';
             const vcard = [
                 'BEGIN:VCARD',
                 'VERSION:3.0',
@@ -5133,10 +5235,11 @@
         const langButtons = document.querySelectorAll('.lang-btn');
 
         function setLanguage(lang) {
-            const targetLang = lang === 'en' ? 'en' : 'tr';
+            const targetLang = ['en', 'de'].includes(lang) ? lang : 'tr';
             const prevLang = currentLang;
             currentLang = targetLang;
             document.documentElement.lang = targetLang;
+            const translations = targetLang === 'de' ? i18nDe : (targetLang === 'en' ? i18nEn : null);
 
             langButtons.forEach(btn => {
                 const isActive = btn.dataset.lang === targetLang;
@@ -5144,29 +5247,29 @@
                 btn.setAttribute('aria-pressed', String(isActive));
             });
 
-            if (targetLang === 'en') {
-                document.title = i18nEn.meta.title;
+            if (translations) {
+                document.title = translations.meta.title;
                 const descMeta = document.querySelector('meta[name="description"]');
-                if (descMeta) descMeta.setAttribute('content', i18nEn.meta.desc);
+                if (descMeta) descMeta.setAttribute('content', translations.meta.desc);
 
                 document.querySelectorAll('[data-i18n]').forEach(el => {
-                    const val = i18nEn.text[el.dataset.i18n];
+                    const val = translations.text[el.dataset.i18n];
                     if (val !== undefined) el.textContent = val;
                 });
                 document.querySelectorAll('[data-i18n-html]').forEach(el => {
-                    const val = i18nEn.html[el.dataset.i18nHtml];
+                    const val = translations.html[el.dataset.i18nHtml];
                     if (val !== undefined) el.innerHTML = val;
                 });
                 document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
-                    const val = i18nEn.placeholder[el.dataset.i18nPlaceholder];
+                    const val = translations.placeholder[el.dataset.i18nPlaceholder];
                     if (val !== undefined) el.setAttribute('placeholder', val);
                 });
                 document.querySelectorAll('[data-i18n-aria]').forEach(el => {
-                    const val = i18nEn.aria[el.dataset.i18nAria];
+                    const val = translations.aria[el.dataset.i18nAria];
                     if (val !== undefined) el.setAttribute('aria-label', val);
                 });
                 document.querySelectorAll('[data-i18n-title]').forEach(el => {
-                    const val = i18nEn.title[el.dataset.i18nTitle];
+                    const val = translations.title[el.dataset.i18nTitle];
                     if (val !== undefined) el.setAttribute('title', val);
                 });
             } else {
@@ -5231,11 +5334,7 @@
             });
         });
 
-        // Varsayılan dil daima TR; yalnızca URL'de ?lang=en varsa İngilizce başlar
-        const urlParams = new URLSearchParams(window.location.search);
-        if (urlParams.get('lang') === 'en') {
-            setLanguage('en');
-        }
+        // Site her ziyarette Türkiye'deki ana kitle için Türkçe açılır.
     </script>
 </body>
 </html>

@@ -34,7 +34,7 @@ This repository contains the official showcase, live portfolio, interactive prod
 
 ```text
 MT DIGITAL/
-├── index.html      # Complete application (HTML5 + CSS3 + Vanilla JS + TR/EN i18n Engine + SVG Logo/Favicon + QR Generator)
+├── index.html      # Complete application (HTML5 + CSS3 + Vanilla JS + TR/EN/DE i18n Engine + SVG Logo/Favicon + QR Generator)
 ├── robots.txt      # Search engine and AI crawler directive (Allow: /)
 ├── llms.txt        # Bilingual summary file for AI search engines (ChatGPT, Perplexity, Gemini, etc.)
 ├── README.md       # Turkish comprehensive project documentation
@@ -45,7 +45,7 @@ MT DIGITAL/
 * **Single-File Core Architecture:** The entire UI and interactivity live inside `index.html` (5,241 lines, ~239 KB). No external CSS frameworks (Tailwind/Bootstrap), JS libraries, CDN scripts, or build tools (Webpack/Vite/Node) are required at runtime. `robots.txt` and `llms.txt` are lightweight root helper files for search and AI crawler discovery.
 * **Zero-Effort Deployment:** Even a non-technical owner can publish the site by uploading the folder (or even `index.html` alone) to GitHub Pages or any static web host.
 * **Alternating Section Rhythm:** Sections alternate cleanly between `class="section"` and `class="section section-alt"` for visual hierarchy.
-* **Default Language & Bilingual Experience:** The site always opens in **Turkish (`tr`)** by default for the primary Türkiye audience. Visitors can click **`TR | EN`** (`#langSwitcher`) in the top-right header to translate the entire site into natural English (or open `?lang=en` directly for international traffic) and switch back to Turkish losslessly.
+* **Default Language & Language Selector:** The site always opens in **Turkish (`tr`)** by default for the primary Türkiye audience. Visitors can click **`TR | EN | DE`** (`#langSwitcher`) in the top-right header to translate the entire site into natural English (and each fresh page load starts in Turkish) and switch back to Turkish losslessly.
 
 ---
 
@@ -107,11 +107,11 @@ MT DIGITAL/
   * `robots` (`index, follow, max-image-preview:large, max-snippet:-1`) directive plus root `robots.txt`.
   * Bilingual `llms.txt` for AI search engines.
 * **Open Graph & Favicon:** `og:locale` (`tr_TR`), `og:locale:alternate` (`en_US`), Twitter Card tags, and inline `data:image/svg+xml` Favicon matching the geometric MT Digital brand logo.
-* **Expanded JSON-LD (`@graph`):** `ProfessionalService` (İzmir, Türkiye, and Worldwide coverage + `OfferCatalog` + `Turkish`/`English` languages) and a 5-question `FAQPage` schema for Google rich results.
+* **Expanded JSON-LD (`@graph`):** `ProfessionalService` (İzmir, Türkiye, and Worldwide coverage + `OfferCatalog` + `Turkish`, `English`, and `German` languages) and a 5-question `FAQPage` schema for Google rich results.
 
-### Bilingual Engine (`TR | EN`) & Pure-JS Functions
+### Multilingual Engine (`TR | EN | DE`) & Pure-JS Functions
 * `captureTrSnapshot()` & `setLanguage(lang)`: Captures every original Turkish string/HTML/placeholder/aria/title on startup into `trSnapshot`. Clicking `EN` applies `i18nEn` across 260+ keys, updates `<title>`, `<meta name="description">`, WhatsApp links, and dynamic widgets; clicking `TR` restores original Turkish losslessly.
-* **Default Load Language:** Always initializes in `'tr'` unless `?lang=en` is explicitly passed in the URL.
+* **Default Load Language:** Always initializes in `'tr'` after a visitor changes it to EN or DE; fresh page loads always start in Turkish. The German dictionary covers all localized text, HTML, placeholders, accessibility labels, dynamic previews, and WhatsApp messages.
 * `createQrMatrix(text)` & `renderQrSvg(containerEl, text)`: Implements ISO/IEC 18004 Byte mode for **Versions 1–5 (ECC Level L)** completely client-side (GF(256) Reed-Solomon ECC, 8-mask penalty scoring, BCH(15,5) format bits) and renders crisp `<svg>` QR codes with a white quiet zone.
 * `openFullPreview(url, name, kind)` / `closeFullPreview()`: Controls the full-screen project preview modal.
 * `selectServiceAndScroll(serviceKey)`, `selectPackageAndScroll(serviceKeys)`, `selectAllServicesAndScroll()`: Syncs service/package/demo/studio selections via stable `data-service-key` (`menu`, `iban`, `web`, `google`, `instagram`) into `#whatsappQuoteForm` checkboxes and smoothly scrolls to `#iletisim`.
@@ -133,7 +133,7 @@ Anyone (human or AI) modifying this repository must also follow these rules:
 
 1. **Preserve the Single-File Core:** Do not split CSS or JS out of `index.html` or introduce build pipelines unless explicitly requested (`robots.txt` and `llms.txt` are standalone crawler helper files only).
 2. **Non-Destructive Changes:** Never delete existing services, live portfolio embeds, phone lines, or working interactive features unless instructed.
-3. **Preserve Bilingual (`TR | EN`) Coverage & Service Keys:** Tag every new visible string with `data-i18n` (or `data-i18n-html` / `data-i18n-placeholder`) and add its English translation to `i18nEn`. Always match form checkboxes using `data-service-key` (`menu`, `iban`, `web`, `google`, `instagram`). The initial language on load must remain `tr`.
+3. **Preserve Multilingual (`TR | EN | DE`) Coverage & Service Keys:** Tag every new visible string with `data-i18n` (or `data-i18n-html` / `data-i18n-placeholder`) and add its English and German translations to `i18nEn` and `i18nDe`. Always match form checkboxes using `data-service-key` (`menu`, `iban`, `web`, `google`, `instagram`). The initial language on load must remain `tr`.
 4. **Respect the QR Payload Limit:** `createQrMatrix` supports Versions 1–5 ECC-L (single block, maximum **106 UTF-8 bytes**). Keep dynamic QR URLs within ~102–106 bytes.
 5. **Maintain Alternating Section Backgrounds:** When adding or reordering `<section>` blocks, keep `section` and `section section-alt` alternating cleanly.
 6. **No Fabricated Claims & Unique IDs:** Never invent fake customer testimonials or dead external links, and ensure every HTML `id` remains unique.
