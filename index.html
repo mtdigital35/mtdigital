@@ -1394,7 +1394,7 @@
         }
 
         .mobile-drawer.open {
-            max-height: 420px;
+            max-height: 580px;
             padding: 1rem 1.25rem 1.5rem;
             border-bottom: 1px solid var(--border-subtle);
             opacity: 1;
@@ -2317,6 +2317,129 @@
             border-color: rgba(16, 185, 129, 0.45);
             color: #6ee7b7;
         }
+
+        /* =====================================================================
+           NEDEN BİZ? (KAZANÇLAR & TASARRUF BÖLÜMÜ)
+           ===================================================================== */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.25rem;
+        }
+
+        @media (min-width: 640px) {
+            .benefits-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .benefits-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        .benefit-card {
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+            padding: 1.45rem;
+        }
+
+        .benefit-tag {
+            display: inline-flex;
+            align-self: flex-start;
+            padding: 0.22rem 0.65rem;
+            border-radius: 999px;
+            font-size: 0.68rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            background: rgba(0, 240, 255, 0.12);
+            border: 1px solid rgba(0, 240, 255, 0.3);
+            color: var(--cyan);
+        }
+
+        .benefit-tag.emerald {
+            background: rgba(16, 185, 129, 0.14);
+            border-color: rgba(16, 185, 129, 0.34);
+            color: #6ee7b7;
+        }
+
+        .benefit-tag.purple {
+            background: rgba(157, 78, 221, 0.16);
+            border-color: rgba(157, 78, 221, 0.38);
+            color: #d8b4fe;
+        }
+
+        .benefit-tag.amber {
+            background: rgba(245, 158, 11, 0.15);
+            border-color: rgba(245, 158, 11, 0.36);
+            color: #fcd34d;
+        }
+
+        .benefit-card h3 {
+            font-size: 1.04rem;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .benefit-card p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            line-height: 1.55;
+        }
+
+        .savings-banner {
+            margin-top: 2rem;
+            padding: 1.75rem;
+            border-radius: 22px;
+            background: linear-gradient(135deg, rgba(0, 240, 255, 0.09) 0%, rgba(13, 17, 36, 0.94) 55%, rgba(157, 78, 221, 0.14) 100%);
+            border: 1px solid rgba(0, 240, 255, 0.35);
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            align-items: center;
+        }
+
+        @media (min-width: 900px) {
+            .savings-banner {
+                grid-template-columns: 7fr 5fr;
+                padding: 2rem 2.25rem;
+            }
+        }
+
+        .savings-compare {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0.85rem;
+        }
+
+        @media (min-width: 560px) {
+            .savings-compare {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .compare-box {
+            padding: 1rem 1.15rem;
+            border-radius: 16px;
+            background: rgba(7, 9, 19, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.82rem;
+            color: var(--text-muted);
+        }
+
+        .compare-box.good {
+            border-color: rgba(16, 185, 129, 0.42);
+            background: rgba(16, 185, 129, 0.08);
+        }
+
+        .compare-box strong {
+            display: block;
+            margin-bottom: 0.45rem;
+            font-size: 0.86rem;
+        }
     </style>
 </head>
 <body>
@@ -2389,6 +2512,7 @@
             <a href="#kendin-dene" class="mobile-nav-link">Kendi İşletme Adınla Dene</a>
             <a href="#paketler" class="mobile-nav-link">Paket Seçenekleri</a>
             <a href="#sss" class="mobile-nav-link">Sıkça Sorulan Sorular</a>
+            <a href="#neden-biz" class="mobile-nav-link">Neden MT Digital?</a>
             <a href="#iletisim" class="mobile-nav-link">İletişim &amp; Teklif Oluşturucu</a>
         </div>
     </header>
@@ -3287,9 +3411,104 @@
     </section>
 
     <!-- ===================================================================== -->
+    <!-- 5F. NEDEN BİZİ TERCİH ETMELİSİNİZ? (KAZANÇLAR & TASARRUF)             -->
+    <!-- ===================================================================== -->
+    <section id="neden-biz" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Kazanç &amp; Tasarruf Rehberi</span>
+                <h2 class="section-title">Neden MT Digital? İşletmenize Ne Kazandırır?</h2>
+                <p class="section-desc">
+                    Sadece şık bir sayfa veya kart değil; maliyetlerinizi düşüren, müşteri güvenini artıran ve işletmenizi internette sürekli görünür kılan gerçek bir dijital yatırım sunuyoruz.
+                </p>
+            </div>
+
+            <div class="benefits-grid">
+                <article class="glass-card benefit-card">
+                    <span class="benefit-tag emerald">Baskı Tasarrufu</span>
+                    <h3>Menü Basma Masrafına Son</h3>
+                    <p>Her fiyat veya ürün değişiminde matbaada yüzlerce kağıt menüyü yeniden bastırmak zorunda kalmazsınız. QR kodunuz aynı kalır, menünüz dakikalar içinde güncellenir.</p>
+                </article>
+
+                <article class="glass-card benefit-card">
+                    <span class="benefit-tag">Sıfır Sunucu Kirası</span>
+                    <h3>Ömür Boyu Ücretsiz Hosting</h3>
+                    <p>Aylık veya yıllık yüksek hosting ve sunucu faturaları ödemezsiniz. Saf HTML altyapımız sayesinde web siteniz ve QR menünüz kesintisiz şekilde internette yayında kalır.</p>
+                </article>
+
+                <article class="glass-card benefit-card">
+                    <span class="benefit-tag purple">Premium Kalite</span>
+                    <h3>A Kalite Özel Web Tasarım</h3>
+                    <p>Hazır şablonlar yerine işletmenizin kimliğine özel kodlanmış, telefonda ışık hızında açılan modern ve prestijli bir dijital vitrine sahip olursunuz.</p>
+                </article>
+
+                <article class="glass-card benefit-card">
+                    <span class="benefit-tag amber">Harita Sıralaması</span>
+                    <h3>Google Puan &amp; Yorum Artışı</h3>
+                    <p>Google Yorum NFC/QR kartlarıyla memnun müşteriler saniyeler içinde 5 yıldız bırakır; Google Haritalar'da bulunurluğunuz ve rakiplerinize karşı güveniniz hızla artar.</p>
+                </article>
+
+                <article class="glass-card benefit-card">
+                    <span class="benefit-tag purple">Sosyal Büyüme</span>
+                    <h3>Instagram Takipçi &amp; Etkileşim</h3>
+                    <p>Müşterileriniz kullanıcı adınızı aramakla uğraşmadan tek dokunuşla Instagram profilinize ulaşır; takipçi, beğeni ve hikaye görüntülenmeniz organik olarak yükselir.</p>
+                </article>
+
+                <article class="glass-card benefit-card">
+                    <span class="benefit-tag emerald">Hatasız Tahsilat</span>
+                    <h3>Kolay &amp; Hızlı Para Gönderimi</h3>
+                    <p>QR IBAN kartınızla müşterileriniz IBAN numarasını ve alıcı adını tek dokunuşla hatasız kopyalar; kasada bekleme ve yanlış havale sorunları tamamen ortadan kalkar.</p>
+                </article>
+
+                <article class="glass-card benefit-card">
+                    <span class="benefit-tag">Anında İletişim</span>
+                    <h3>Müşteriler Size Kolay Ulaşır</h3>
+                    <p>Numara kaydetme zahmeti olmadan tek tıkla WhatsApp mesajı, telefon araması ve yol tarifi sayesinde yeni müşteriler size zahmetsizce ulaşır ve sipariş verir.</p>
+                </article>
+
+                <article class="glass-card benefit-card">
+                    <span class="benefit-tag amber">Marka İmajı</span>
+                    <h3>İlk İzlenimde Güven &amp; Prestij</h3>
+                    <p>Masada modern QR menü, kasada tek tık QR IBAN ve temassız NFC kart gören müşteride işletmenize karşı anında profesyonel, düzenli ve güvenilir bir izlenim oluşur.</p>
+                </article>
+            </div>
+
+            <div class="savings-banner">
+                <div>
+                    <span class="section-tag" style="margin-bottom:0.4rem;">Klasik Yöntem Yerine Akıllı Altyapı</span>
+                    <h3 style="font-size:1.35rem;font-weight:800;margin-bottom:0.5rem;">Tek Seferde Kurun, Yıllarca Tasarruf Edin</h3>
+                    <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:1.1rem;">
+                        Sürekli yenilenen matbaa giderleri, aylık site kiraları ve kaçırılan yorum/takipçi fırsatları yerine işletmenize kalıcı bir dijital sistem kurun.
+                    </p>
+                    <button type="button" class="btn-primary" onclick="selectAllServicesAndScroll()">
+                        <span>Avantajlı Teklif Oluştur →</span>
+                    </button>
+                </div>
+
+                <div class="savings-compare">
+                    <div class="compare-box">
+                        <strong style="color:#fda4af;">✕ Klasik Yöntem</strong>
+                        • Her zamda tekrar menü baskı masrafı<br>
+                        • Yıllık hosting &amp; bakım ücretleri<br>
+                        • Kasada tek tek IBAN okuma &amp; yazım hatası<br>
+                        • Müşteriden yorum/takip isteme zorluğu
+                    </div>
+                    <div class="compare-box good">
+                        <strong style="color:#6ee7b7;">✓ MT Digital ile</strong>
+                        • Sıfır baskı maliyeti, anında güncelleme<br>
+                        • Ömür boyu ücretsiz hosting altyapısı<br>
+                        • Tek dokunuşla hatasız QR IBAN kopyalama<br>
+                        • 5 yıldız Google yorum &amp; Instagram artışı
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
     <!-- 6. İLETİŞİM & ÇOKLU SEÇİMLİ WHATSAPP TEKLİF OLUŞTURUCU                -->
     <!-- ===================================================================== -->
-    <section id="iletisim" class="section">
+    <section id="iletisim" class="section section-alt">
         <div class="container">
             <div class="contact-wrapper">
                 <div class="section-header" style="margin-bottom: 2.25rem;">
@@ -3948,7 +4167,7 @@
         }
 
         // Kaydırma Sırasında Kartları Yumuşakça Görünür Yapar (Scroll Reveal)
-        const revealTargets = document.querySelectorAll('.glass-card, .stat-box, .nfc-stage, .faq-item, .sector-strip, .wa-qr-card');
+        const revealTargets = document.querySelectorAll('.glass-card, .stat-box, .nfc-stage, .faq-item, .sector-strip, .wa-qr-card, .savings-banner');
         if ('IntersectionObserver' in window) {
             const revealObserver = new IntersectionObserver((entries, obs) => {
                 entries.forEach(entry => {
