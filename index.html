@@ -8,7 +8,7 @@
 
     <style>
         /* =====================================================================
-           TEMEL DEĞİŞKENLER & SIFIRLAMA (HARİCİ CDN BAĞIMLILIĞI YOK)
+           TEMEL DEĞİŞKENLER & SIFIRLAMA
            ===================================================================== */
         :root {
             --bg-dark: #070913;
@@ -52,8 +52,8 @@
             display: flex;
             flex-direction: column;
             background-image:
-                radial-gradient(circle at 15% 18%, rgba(0, 240, 255, 0.08) 0%, transparent 40%),
-                radial-gradient(circle at 85% 58%, rgba(157, 78, 221, 0.1) 0%, transparent 45%),
+                radial-gradient(circle at 15% 18%, rgba(0, 240, 255, 0.09) 0%, transparent 40%),
+                radial-gradient(circle at 85% 58%, rgba(157, 78, 221, 0.12) 0%, transparent 45%),
                 linear-gradient(to right, rgba(0, 240, 255, 0.03) 1px, transparent 1px),
                 linear-gradient(to bottom, rgba(157, 78, 221, 0.03) 1px, transparent 1px);
             background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
@@ -77,8 +77,65 @@
 
         .text-gradient {
             background: linear-gradient(135deg, #00f0ff 0%, #7b61ff 50%, #c77dff 100%);
+            background-size: 200% 200%;
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
+            animation: gradientFlow 6s ease infinite;
+        }
+
+        /* =====================================================================
+           ANİMASYONLAR (KEYFRAMES)
+           ===================================================================== */
+        @keyframes pulseGlow {
+            0%, 100% {
+                transform: scale(1);
+                opacity: 1;
+                box-shadow: 0 0 0 0 rgba(0, 240, 255, 0.7);
+            }
+            50% {
+                transform: scale(1.25);
+                opacity: 0.85;
+                box-shadow: 0 0 0 7px rgba(0, 240, 255, 0);
+            }
+        }
+
+        @keyframes pulseEmerald {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7);
+            }
+            50% {
+                transform: scale(1.25);
+                box-shadow: 0 0 0 6px rgba(52, 211, 153, 0);
+            }
+        }
+
+        @keyframes floatOrb {
+            0%, 100% {
+                transform: translate(0, 0) scale(1);
+            }
+            33% {
+                transform: translate(24px, -18px) scale(1.06);
+            }
+            66% {
+                transform: translate(-18px, 14px) scale(0.96);
+            }
+        }
+
+        @keyframes gradientFlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes shimmerSweep {
+            0% { transform: translateX(-140%) skewX(-22deg); }
+            45%, 100% { transform: translateX(260%) skewX(-22deg); }
+        }
+
+        @keyframes logoPulse {
+            0%, 100% { opacity: 0.55; transform: scale(0.96); }
+            50% { opacity: 0.95; transform: scale(1.06); }
         }
 
         /* =====================================================================
@@ -89,9 +146,9 @@
             top: 0;
             z-index: 40;
             width: 100%;
-            background: rgba(7, 9, 19, 0.88);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
+            background: rgba(7, 9, 19, 0.86);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
             border-bottom: 1px solid var(--border-subtle);
         }
 
@@ -107,6 +164,11 @@
             display: flex;
             align-items: center;
             gap: 0.75rem;
+            transition: transform 0.25s ease;
+        }
+
+        .brand:hover {
+            transform: translateY(-1px);
         }
 
         .brand-logo-wrap {
@@ -121,9 +183,10 @@
         .brand-glow {
             position: absolute;
             inset: 0;
-            background: linear-gradient(45deg, rgba(0, 240, 255, 0.25), rgba(157, 78, 221, 0.25));
+            background: linear-gradient(45deg, rgba(0, 240, 255, 0.35), rgba(157, 78, 221, 0.35));
             border-radius: 12px;
-            filter: blur(8px);
+            filter: blur(9px);
+            animation: logoPulse 4s ease-in-out infinite;
         }
 
         .brand-title {
@@ -156,14 +219,32 @@
         }
 
         .nav-links a {
+            position: relative;
             transition: color 0.25s ease;
             display: inline-flex;
             align-items: center;
             gap: 0.4rem;
+            padding: 0.35rem 0;
+        }
+
+        .nav-links a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 0;
+            height: 2px;
+            border-radius: 2px;
+            background: linear-gradient(90deg, var(--cyan), var(--purple));
+            transition: width 0.28s ease;
         }
 
         .nav-links a:hover {
             color: var(--cyan);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
         }
 
         .badge-live {
@@ -192,26 +273,48 @@
             gap: 0.75rem;
         }
 
+        /* PARLAYAN & ANİMASYONLU ANA BUTON (TEKLİF AL) */
         .btn-primary {
+            position: relative;
+            overflow: hidden;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 0.5rem;
-            padding: 0.7rem 1.25rem;
-            border-radius: 12px;
-            font-weight: 700;
-            font-size: 0.9rem;
+            gap: 0.55rem;
+            padding: 0.75rem 1.4rem;
+            border-radius: 13px;
+            font-weight: 800;
+            font-size: 0.92rem;
+            letter-spacing: 0.01em;
             color: #050710;
-            background: linear-gradient(135deg, #00f0ff 0%, #9d4edd 100%);
-            box-shadow: 0 4px 20px rgba(0, 240, 255, 0.28);
-            border: none;
+            background: linear-gradient(135deg, #00f0ff 0%, #7b61ff 50%, #c084fc 100%);
+            background-size: 200% 200%;
+            animation: gradientFlow 4s ease infinite;
+            box-shadow: 0 0 22px rgba(0, 240, 255, 0.32), 0 4px 16px rgba(157, 78, 221, 0.35);
+            border: 1px solid rgba(255, 255, 255, 0.35);
             cursor: pointer;
             transition: transform 0.25s ease, box-shadow 0.25s ease;
         }
 
+        .btn-primary::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 45%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+            animation: shimmerSweep 3.8s infinite;
+            pointer-events: none;
+        }
+
         .btn-primary:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 26px rgba(157, 78, 221, 0.5);
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 0 30px rgba(0, 240, 255, 0.55), 0 8px 26px rgba(157, 78, 221, 0.6);
+        }
+
+        .btn-primary:active {
+            transform: translateY(0) scale(0.99);
         }
 
         .btn-secondary {
@@ -219,20 +322,22 @@
             align-items: center;
             justify-content: center;
             gap: 0.5rem;
-            padding: 0.7rem 1.25rem;
-            border-radius: 12px;
+            padding: 0.75rem 1.35rem;
+            border-radius: 13px;
             font-weight: 600;
-            font-size: 0.9rem;
+            font-size: 0.92rem;
             color: var(--text-main);
             background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.14);
+            border: 1px solid rgba(255, 255, 255, 0.15);
             cursor: pointer;
             transition: all 0.25s ease;
         }
 
         .btn-secondary:hover {
-            background: rgba(255, 255, 255, 0.1);
-            border-color: var(--border-purple);
+            transform: translateY(-2px);
+            background: rgba(0, 240, 255, 0.09);
+            border-color: var(--border-cyan);
+            box-shadow: 0 6px 20px rgba(0, 240, 255, 0.15);
         }
 
         .mobile-menu-btn {
@@ -246,6 +351,12 @@
             border: 1px solid var(--border-subtle);
             color: var(--text-main);
             cursor: pointer;
+            transition: border-color 0.2s ease, background 0.2s ease;
+        }
+
+        .mobile-menu-btn:hover {
+            border-color: var(--border-cyan);
+            background: rgba(0, 240, 255, 0.08);
         }
 
         .mobile-drawer {
@@ -266,10 +377,11 @@
             color: var(--text-muted);
             font-weight: 500;
             margin-bottom: 0.4rem;
+            transition: all 0.2s ease;
         }
 
         .mobile-drawer a:hover {
-            background: rgba(255, 255, 255, 0.05);
+            background: rgba(0, 240, 255, 0.08);
             color: var(--cyan);
         }
 
@@ -296,38 +408,41 @@
             position: absolute;
             top: -80px;
             left: 15%;
-            width: 280px;
-            height: 280px;
-            background: rgba(0, 240, 255, 0.14);
+            width: 300px;
+            height: 300px;
+            background: rgba(0, 240, 255, 0.16);
             border-radius: 50%;
             filter: blur(110px);
             pointer-events: none;
+            animation: floatOrb 11s ease-in-out infinite;
         }
 
         .hero-orb-2 {
             position: absolute;
             top: 90px;
             right: 15%;
-            width: 300px;
-            height: 300px;
-            background: rgba(157, 78, 221, 0.18);
+            width: 320px;
+            height: 320px;
+            background: rgba(157, 78, 221, 0.2);
             border-radius: 50%;
             filter: blur(120px);
             pointer-events: none;
+            animation: floatOrb 14s ease-in-out infinite reverse;
         }
 
         .hero-pill {
             display: inline-flex;
             align-items: center;
-            gap: 0.55rem;
-            padding: 0.45rem 1rem;
+            gap: 0.6rem;
+            padding: 0.45rem 1.05rem;
             border-radius: 999px;
             background: rgba(0, 240, 255, 0.1);
-            border: 1px solid rgba(0, 240, 255, 0.3);
+            border: 1px solid rgba(0, 240, 255, 0.32);
             color: #67e8f9;
             font-size: 0.8rem;
             font-weight: 600;
             margin-bottom: 1.5rem;
+            box-shadow: 0 0 20px rgba(0, 240, 255, 0.12);
         }
 
         .pulse-dot {
@@ -335,7 +450,7 @@
             height: 8px;
             border-radius: 50%;
             background: var(--cyan);
-            box-shadow: 0 0 10px var(--cyan);
+            animation: pulseGlow 2s infinite;
         }
 
         .hero h1 {
@@ -386,10 +501,16 @@
         }
 
         .stat-box {
-            padding: 0.85rem;
+            padding: 0.95rem;
             border-radius: 14px;
-            background: rgba(255, 255, 255, 0.02);
-            border: 1px solid rgba(255, 255, 255, 0.05);
+            background: rgba(255, 255, 255, 0.025);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            transition: transform 0.25s ease, border-color 0.25s ease;
+        }
+
+        .stat-box:hover {
+            transform: translateY(-3px);
+            border-color: rgba(0, 240, 255, 0.28);
         }
 
         .stat-value {
@@ -474,9 +595,9 @@
         }
 
         .glass-card:hover {
-            transform: translateY(-4px);
+            transform: translateY(-5px);
             border-color: var(--border-cyan);
-            box-shadow: 0 12px 32px rgba(0, 240, 255, 0.12);
+            box-shadow: 0 14px 36px rgba(0, 240, 255, 0.14);
         }
 
         /* =====================================================================
@@ -529,6 +650,11 @@
             align-items: center;
             justify-content: center;
             margin-bottom: 1.2rem;
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover .service-icon {
+            transform: scale(1.08) rotate(-3deg);
         }
 
         .service-icon.cyan {
@@ -611,13 +737,18 @@
             }
         }
 
-        /* Tekli veya merkezlenmiş IBAN Kartı vitrini için uyumlu ızgara */
         .iban-showcase-grid {
             display: grid;
             grid-template-columns: 1fr;
             gap: 1.75rem;
-            max-width: 460px;
+            max-width: 960px;
             margin: 0 auto;
+        }
+
+        @media (min-width: 768px) {
+            .iban-showcase-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
         }
 
         .project-card {
@@ -656,8 +787,8 @@
             flex-shrink: 0;
             display: inline-flex;
             align-items: center;
-            gap: 0.4rem;
-            padding: 0.3rem 0.65rem;
+            gap: 0.45rem;
+            padding: 0.3rem 0.7rem;
             border-radius: 8px;
             background: rgba(16, 185, 129, 0.14);
             border: 1px solid rgba(16, 185, 129, 0.35);
@@ -667,10 +798,11 @@
         }
 
         .status-dot {
-            width: 6px;
-            height: 6px;
+            width: 7px;
+            height: 7px;
             border-radius: 50%;
             background: #34d399;
+            animation: pulseEmerald 2.2s infinite;
         }
 
         .device-frame {
@@ -681,10 +813,19 @@
             height: 450px;
             margin-bottom: 1rem;
             box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6);
+            transition: border-color 0.3s ease;
+        }
+
+        .project-card:hover .device-frame {
+            border-color: rgba(0, 240, 255, 0.45);
         }
 
         .device-frame.purple-border {
             border-color: rgba(157, 78, 221, 0.35);
+        }
+
+        .project-card:hover .device-frame.purple-border {
+            border-color: rgba(157, 78, 221, 0.6);
         }
 
         .device-topbar {
@@ -751,7 +892,7 @@
         }
 
         .btn-preview {
-            padding: 0.7rem 0.9rem;
+            padding: 0.72rem 0.9rem;
             border-radius: 12px;
             background: rgba(0, 240, 255, 0.14);
             border: 1px solid rgba(0, 240, 255, 0.38);
@@ -767,7 +908,8 @@
         }
 
         .btn-preview:hover {
-            background: rgba(0, 240, 255, 0.24);
+            background: rgba(0, 240, 255, 0.25);
+            transform: translateY(-1px);
         }
 
         .btn-preview.purple {
@@ -778,10 +920,11 @@
 
         .btn-preview.purple:hover {
             background: rgba(157, 78, 221, 0.28);
+            transform: translateY(-1px);
         }
 
         .btn-ext {
-            padding: 0.7rem 0.9rem;
+            padding: 0.72rem 0.9rem;
             border-radius: 12px;
             background: rgba(255, 255, 255, 0.05);
             border: 1px solid rgba(255, 255, 255, 0.14);
@@ -797,6 +940,7 @@
 
         .btn-ext:hover {
             background: rgba(255, 255, 255, 0.11);
+            transform: translateY(-1px);
         }
 
         /* =====================================================================
@@ -840,11 +984,12 @@
             border: 1px solid var(--border-subtle);
             border-radius: 18px;
             padding: 1.4rem;
-            transition: border-color 0.25s ease;
+            transition: border-color 0.25s ease, transform 0.25s ease;
         }
 
         .phone-card:hover {
             border-color: var(--border-cyan);
+            transform: translateY(-2px);
         }
 
         .phone-badge {
@@ -882,7 +1027,7 @@
         }
 
         .btn-call {
-            padding: 0.7rem;
+            padding: 0.72rem;
             border-radius: 12px;
             background: rgba(255, 255, 255, 0.06);
             border: 1px solid rgba(255, 255, 255, 0.14);
@@ -893,33 +1038,35 @@
             align-items: center;
             justify-content: center;
             gap: 0.45rem;
-            transition: background 0.2s ease;
+            transition: all 0.2s ease;
         }
 
         .btn-call:hover {
-            background: rgba(255, 255, 255, 0.12);
+            background: rgba(255, 255, 255, 0.13);
+            transform: translateY(-1px);
         }
 
         .btn-wa {
-            padding: 0.7rem;
+            padding: 0.72rem;
             border-radius: 12px;
             background: rgba(16, 185, 129, 0.18);
-            border: 1px solid rgba(16, 185, 129, 0.4);
+            border: 1px solid rgba(16, 185, 129, 0.42);
             color: #6ee7b7;
             font-size: 0.85rem;
-            font-weight: 600;
+            font-weight: 700;
             display: flex;
             align-items: center;
             justify-content: center;
             gap: 0.45rem;
-            transition: background 0.2s ease;
+            transition: all 0.2s ease;
         }
 
         .btn-wa:hover {
-            background: rgba(16, 185, 129, 0.28);
+            background: rgba(16, 185, 129, 0.3);
+            box-shadow: 0 4px 16px rgba(16, 185, 129, 0.25);
+            transform: translateY(-1px);
         }
 
-        /* Teklif Formu */
         .quote-box {
             background: rgba(7, 9, 19, 0.95);
             border: 1px solid rgba(0, 240, 255, 0.25);
@@ -993,14 +1140,14 @@
             color: var(--text-main);
             font-size: 0.9rem;
             outline: none;
-            transition: border-color 0.2s ease;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
         }
 
         .form-input:focus, .form-select:focus {
             border-color: var(--cyan);
+            box-shadow: 0 0 0 3px rgba(0, 240, 255, 0.12);
         }
 
-        /* Çoklu Hizmet Seçim Kartları */
         .multi-services-grid {
             display: grid;
             grid-template-columns: 1fr;
@@ -1231,7 +1378,12 @@
 
             <!-- Sağ Aksiyonlar -->
             <div class="nav-actions">
-                <a href="#iletisim" class="btn-primary">Teklif Al</a>
+                <a href="#iletisim" class="btn-primary">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                    </svg>
+                    <span>Teklif Al</span>
+                </a>
                 <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Menüyü Aç">
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
                         <line x1="3" y1="6" x2="21" y2="6"></line>
@@ -1273,9 +1425,28 @@
             </p>
 
             <div class="hero-cta-group">
-                <a href="#portfolyo" class="btn-primary">Çalışmalarımızı İncele</a>
-                <a href="#iban-kartlari" class="btn-secondary">QR IBAN Kartı Örneği</a>
-                <a href="#iletisim" class="btn-secondary">Hemen Teklif Oluştur</a>
+                <a href="#portfolyo" class="btn-primary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                        <path d="M14 14h3v3h-3zM18 18h3v3h-3z"></path>
+                    </svg>
+                    <span>Çalışmalarımızı İncele</span>
+                </a>
+                <a href="#iban-kartlari" class="btn-secondary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                        <line x1="2" y1="10" x2="22" y2="10"></line>
+                    </svg>
+                    <span>QR IBAN Kartı Örnekleri</span>
+                </a>
+                <a href="#iletisim" class="btn-secondary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                    </svg>
+                    <span>Hemen Teklif Oluştur</span>
+                </a>
             </div>
 
             <div class="stats-grid">
@@ -1313,7 +1484,6 @@
             </div>
 
             <div class="services-grid">
-                <!-- Hizmet 1: QR Kodlu Dijital Menüler -->
                 <div class="glass-card service-card">
                     <div>
                         <div class="service-icon cyan">
@@ -1333,7 +1503,6 @@
                     </ul>
                 </div>
 
-                <!-- Hizmet 2: QR IBAN Kartları (YENİ) -->
                 <div class="glass-card service-card">
                     <span class="service-ribbon">YENİ HİZMET</span>
                     <div>
@@ -1349,11 +1518,10 @@
                     </div>
                     <ul class="service-list">
                         <li>✓ Yanlış IBAN yazma derdine son</li>
-                        <li>✓ Tek tıkla IBAN & Alıcı Adı kopyalama</li>
+                        <li>✓ Tek tıkla IBAN &amp; Alıcı Adı kopyalama</li>
                     </ul>
                 </div>
 
-                <!-- Hizmet 3: Özel Web Siteleri -->
                 <div class="glass-card service-card">
                     <span class="service-ribbon">ÖZEL TASARIM</span>
                     <div>
@@ -1363,16 +1531,15 @@
                                 <polyline points="8 6 2 12 8 18"></polyline>
                             </svg>
                         </div>
-                        <h3>Özel Web Siteleri & HTML Sayfalar</h3>
+                        <h3>Özel Web Siteleri &amp; HTML Sayfalar</h3>
                         <p>İşletmenizin kurumsal kimliğine özel, mobil uyumlu, Google'da kolay bulunan ve doğrudan sipariş/iletişim odaklı web siteleri kodluyoruz.</p>
                     </div>
                     <ul class="service-list">
-                        <li>✓ %100 mobil & tablet uyumlu</li>
+                        <li>✓ %100 mobil &amp; tablet uyumlu</li>
                         <li>✓ Tek tıkla konum ve sipariş</li>
                     </ul>
                 </div>
 
-                <!-- Hizmet 4: Google Yorum Kartları -->
                 <div class="glass-card service-card">
                     <div>
                         <div class="service-icon amber">
@@ -1380,7 +1547,7 @@
                                 <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
                             </svg>
                         </div>
-                        <h3>Google Yorum & Puan Kartları</h3>
+                        <h3>Google Yorum &amp; Puan Kartları</h3>
                         <p>Müşterileriniz telefonunu karta yaklaştırdığı veya QR okuttuğu an doğrudan işletmenizin Google Haritalar yorum ekranına yönlenir.</p>
                     </div>
                     <ul class="service-list">
@@ -1389,7 +1556,6 @@
                     </ul>
                 </div>
 
-                <!-- Hizmet 5: Instagram & WhatsApp NFC Kartları -->
                 <div class="glass-card service-card">
                     <div>
                         <div class="service-icon emerald">
@@ -1400,12 +1566,12 @@
                                 <line x1="12" y1="20" x2="12.01" y2="20"></line>
                             </svg>
                         </div>
-                        <h3>Instagram & WhatsApp NFC Kartları</h3>
+                        <h3>Instagram &amp; WhatsApp NFC Kartları</h3>
                         <p>Tek dokunuşla Instagram sayfanıza takipçi kazandıran ve numara kaydetme derdi olmadan direkt WhatsApp sohbeti başlatan akıllı kartlar.</p>
                     </div>
                     <ul class="service-list">
                         <li>✓ Anında Instagram profil yönlendirme</li>
-                        <li>✓ Direkt WhatsApp sipariş & randevu</li>
+                        <li>✓ Direkt WhatsApp sipariş &amp; randevu</li>
                     </ul>
                 </div>
             </div>
@@ -1419,14 +1585,13 @@
         <div class="container">
             <div class="section-header left">
                 <span class="section-tag purple">Canlı Müşteri Projelerimiz</span>
-                <h2 class="section-title">Ortaklarımız & Örnek Çalışmalarımız (QR Menüler)</h2>
+                <h2 class="section-title">Ortaklarımız &amp; Örnek Çalışmalarımız (QR Menüler)</h2>
                 <p class="section-desc">
                     İşletmeler için hazırladığımız canlı HTML QR menü sistemlerini aşağıdan doğrudan kaydırarak inceleyebilir, tam ekran önizleyebilir veya yeni sekmede açabilirsiniz.
                 </p>
             </div>
 
             <div class="portfolio-grid">
-                <!-- PROJE 1: BİZİM DÖNERCİ MUSA USTA -->
                 <article class="glass-card project-card">
                     <div class="project-head">
                         <div>
@@ -1459,17 +1624,22 @@
                         <button type="button"
                                 onclick="openFullPreview('https://murotos.github.io/bizimdonercimusaustamenu/bizim-donerci-musa-usta-menu.html', 'Bizim Dönerci Musa Usta - QR Dijital Menü')"
                                 class="btn-preview">
-                            Tam Ekran Önizle
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <polyline points="9 21 3 21 3 15"></polyline>
+                                <line x1="21" y1="3" x2="14" y2="10"></line>
+                                <line x1="3" y1="21" x2="10" y2="14"></line>
+                            </svg>
+                            <span>Tam Ekran Önizle</span>
                         </button>
                         <a href="https://murotos.github.io/bizimdonercimusaustamenu/bizim-donerci-musa-usta-menu.html"
                            target="_blank" rel="noopener noreferrer"
                            class="btn-ext">
-                            Yeni Sekmede Aç ↗
+                            <span>Yeni Sekmede Aç ↗</span>
                         </a>
                     </div>
                 </article>
 
-                <!-- PROJE 2: ENKO'NUN YERİ -->
                 <article class="glass-card project-card">
                     <div class="project-head">
                         <div>
@@ -1502,17 +1672,22 @@
                         <button type="button"
                                 onclick="openFullPreview('https://murotos.github.io/enkomenu/enko-menu.html', 'Enko\'nun Yeri - QR Dijital Menü')"
                                 class="btn-preview purple">
-                            Tam Ekran Önizle
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <polyline points="9 21 3 21 3 15"></polyline>
+                                <line x1="21" y1="3" x2="14" y2="10"></line>
+                                <line x1="3" y1="21" x2="10" y2="14"></line>
+                            </svg>
+                            <span>Tam Ekran Önizle</span>
                         </button>
                         <a href="https://murotos.github.io/enkomenu/enko-menu.html"
                            target="_blank" rel="noopener noreferrer"
                            class="btn-ext">
-                            Yeni Sekmede Aç ↗
+                            <span>Yeni Sekmede Aç ↗</span>
                         </a>
                     </div>
                 </article>
 
-                <!-- PROJE 3: CAN PİDE BUCA -->
                 <article class="glass-card project-card">
                     <div class="project-head">
                         <div>
@@ -1545,12 +1720,18 @@
                         <button type="button"
                                 onclick="openFullPreview('https://murotos.github.io/canpidemenu/', 'Can Pide Buca - QR Dijital Menü')"
                                 class="btn-preview">
-                            Tam Ekran Önizle
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <polyline points="9 21 3 21 3 15"></polyline>
+                                <line x1="21" y1="3" x2="14" y2="10"></line>
+                                <line x1="3" y1="21" x2="10" y2="14"></line>
+                            </svg>
+                            <span>Tam Ekran Önizle</span>
                         </button>
                         <a href="https://murotos.github.io/canpidemenu/"
                            target="_blank" rel="noopener noreferrer"
                            class="btn-ext">
-                            Yeni Sekmede Aç ↗
+                            <span>Yeni Sekmede Aç ↗</span>
                         </a>
                     </div>
                 </article>
@@ -1559,20 +1740,19 @@
     </section>
 
     <!-- ===================================================================== -->
-    <!-- 5. QR IBAN KARTLARI & DİJİTAL ÖDEME ÇÖZÜMLERİ (CANLI GÖMÜLÜ ÖRNEK)     -->
+    <!-- 5. QR IBAN KARTLARI & DİJİTAL ÖDEME ÇÖZÜMLERİ (CANLI GÖMÜLÜ ÖRNEKLER)  -->
     <!-- ===================================================================== -->
     <section id="iban-kartlari" class="section">
         <div class="container">
             <div class="section-header">
                 <span class="section-tag purple">Tek Dokunuşla Kolay Havale / EFT</span>
-                <h2 class="section-title">QR IBAN Kartları & Dijital Ödeme Çözümleri</h2>
+                <h2 class="section-title">QR IBAN Kartları &amp; Dijital Ödeme Çözümleri</h2>
                 <p class="section-desc">
                     Müşterileriniz masadaki veya kasadaki QR kodu telefon kamerasıyla tarattığında özel HTML ödeme sayfanız anında açılır; IBAN numaralarınız ve alıcı isimleriniz tek dokunuşla hatasız kopyalanır.
                 </p>
             </div>
 
             <div class="iban-showcase-grid">
-                <!-- IBAN PROJESİ 1: TOLGA DOĞAN — QR IBAN KARTI -->
                 <article class="glass-card project-card">
                     <div class="project-head">
                         <div>
@@ -1605,12 +1785,66 @@
                         <button type="button"
                                 onclick="openFullPreview('https://mtdigital35.github.io/tolgadoganiban/', 'Tolga Doğan — QR IBAN Kartı')"
                                 class="btn-preview purple">
-                            Tam Ekran Önizle
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <polyline points="9 21 3 21 3 15"></polyline>
+                                <line x1="21" y1="3" x2="14" y2="10"></line>
+                                <line x1="3" y1="21" x2="10" y2="14"></line>
+                            </svg>
+                            <span>Tam Ekran Önizle</span>
                         </button>
                         <a href="https://mtdigital35.github.io/tolgadoganiban/"
                            target="_blank" rel="noopener noreferrer"
                            class="btn-ext">
-                            Yeni Sekmede Aç ↗
+                            <span>Yeni Sekmede Aç ↗</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="glass-card project-card">
+                    <div class="project-head">
+                        <div>
+                            <span class="project-kicker">QR Kodlu HTML IBAN Kartı</span>
+                            <h3 class="project-title">Perde Evi — QR IBAN Kartı</h3>
+                        </div>
+                        <span class="status-pill"><span class="status-dot"></span>Canlı Yayın</span>
+                    </div>
+
+                    <div class="device-frame">
+                        <div class="device-topbar">
+                            <div class="traffic-dots">
+                                <span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span>
+                            </div>
+                            <span class="device-url">perdeeviban/index.html</span>
+                            <span>IBAN</span>
+                        </div>
+                        <iframe src="https://mtdigital35.github.io/perdeeviban/"
+                                title="Perde Evi — QR IBAN Kartı"
+                                loading="lazy"
+                                class="device-iframe">
+                        </iframe>
+                    </div>
+
+                    <p class="project-desc">
+                        Perde Evi için özel olarak hazırlanan QR Kodlu HTML IBAN Kartı. Müşterilerin saniyeler içinde hatasız havale/EFT yapmasını sağlayan canlı ödeme ekranını test edebilirsiniz.
+                    </p>
+
+                    <div class="project-actions">
+                        <button type="button"
+                                onclick="openFullPreview('https://mtdigital35.github.io/perdeeviban/', 'Perde Evi — QR IBAN Kartı')"
+                                class="btn-preview">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <polyline points="9 21 3 21 3 15"></polyline>
+                                <line x1="21" y1="3" x2="14" y2="10"></line>
+                                <line x1="3" y1="21" x2="10" y2="14"></line>
+                            </svg>
+                            <span>Tam Ekran Önizle</span>
+                        </button>
+                        <a href="https://mtdigital35.github.io/perdeeviban/"
+                           target="_blank" rel="noopener noreferrer"
+                           class="btn-ext">
+                            <span>Yeni Sekmede Aç ↗</span>
                         </a>
                     </div>
                 </article>
@@ -1628,21 +1862,28 @@
                     <span class="section-tag">Bize Ulaşın</span>
                     <h2 class="section-title">İşletmenizi Hemen Dijitale Taşıyalım</h2>
                     <p class="section-desc">
-                        QR menü, QR IBAN kartı, özel HTML web sitesi veya Google Yorum, Instagram & WhatsApp NFC kartları için doğrudan bizi arayabilir ya da aşağıdaki çoklu seçimli teklif oluşturucudan WhatsApp mesajı hazırlayabilirsiniz.
+                        QR menü, QR IBAN kartı, özel HTML web sitesi veya Google Yorum, Instagram &amp; WhatsApp NFC kartları için doğrudan bizi arayabilir ya da aşağıdaki çoklu seçimli teklif oluşturucudan WhatsApp mesajı hazırlayabilirsiniz.
                     </p>
                 </div>
 
                 <div class="contact-grid">
-                    <!-- Sol Kolon: Telefon Hatları -->
                     <div class="phone-cards">
                         <div class="phone-card">
                             <span class="phone-badge cyan">MT Digital Hat 1</span>
                             <div class="phone-number">0533 694 02 51</div>
                             <div class="phone-btns">
-                                <a href="tel:+905336940251" class="btn-call">Hemen Ara</a>
+                                <a href="tel:+905336940251" class="btn-call">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                    </svg>
+                                    <span>Hemen Ara</span>
+                                </a>
                                 <a href="https://wa.me/905336940251?text=Merhaba%20MT%20Digital,%20QR%20men%C3%BC,%20QR%20IBAN%20kart%C4%B1%20ve%20dijital%20%C3%A7%C3%B6z%C3%BCmler%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
                                    target="_blank" rel="noopener noreferrer" class="btn-wa">
-                                    WhatsApp
+                                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                                    </svg>
+                                    <span>WhatsApp</span>
                                 </a>
                             </div>
                         </div>
@@ -1651,16 +1892,23 @@
                             <span class="phone-badge purple">MT Digital Hat 2</span>
                             <div class="phone-number">0553 983 76 25</div>
                             <div class="phone-btns">
-                                <a href="tel:+905539837625" class="btn-call">Hemen Ara</a>
+                                <a href="tel:+905539837625" class="btn-call">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                    </svg>
+                                    <span>Hemen Ara</span>
+                                </a>
                                 <a href="https://wa.me/905539837625?text=Merhaba%20MT%20Digital,%20QR%20men%C3%BC,%20QR%20IBAN%20kart%C4%B1%20ve%20dijital%20%C3%A7%C3%B6z%C3%BCmler%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
                                    target="_blank" rel="noopener noreferrer" class="btn-wa">
-                                    WhatsApp
+                                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                                    </svg>
+                                    <span>WhatsApp</span>
                                 </a>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Sağ Kolon: Çoklu Seçimli WhatsApp Teklif Oluşturucu -->
                     <div class="quote-box">
                         <div class="quote-header">
                             <h3>WhatsApp Teklif Oluşturucu</h3>
@@ -1692,7 +1940,7 @@
                                         <input type="checkbox" name="selectedServices" value="QR IBAN Kartı (Tek Tıkla Kopyalanabilir HTML)">
                                         <span class="service-option-text">
                                             QR IBAN Kartı
-                                            <span class="service-option-sub">Tek tıkla IBAN & isim kopyalama</span>
+                                            <span class="service-option-sub">Tek tıkla IBAN &amp; isim kopyalama</span>
                                         </span>
                                     </label>
 
@@ -1715,7 +1963,7 @@
                                     <label class="service-option">
                                         <input type="checkbox" name="selectedServices" value="Instagram & WhatsApp NFC/QR Kartları">
                                         <span class="service-option-text">
-                                            Instagram & WhatsApp Kartı
+                                            Instagram &amp; WhatsApp Kartı
                                             <span class="service-option-sub">Temassız hızlı bağlantı</span>
                                         </span>
                                     </label>
@@ -1738,7 +1986,10 @@
                             <div id="formError" class="form-error"></div>
 
                             <button type="submit" class="btn-primary" style="width:100%;padding:0.95rem;">
-                                WhatsApp ile Teklif İste
+                                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                                </svg>
+                                <span>WhatsApp ile Teklif İste</span>
                             </button>
                         </form>
                     </div>
@@ -1754,7 +2005,7 @@
         <div class="container footer-inner">
             <div style="font-size:0.85rem;color:var(--text-dim);">
                 <strong style="color:var(--text-main);"><span style="color:var(--cyan);">MT</span> DIGITAL</strong>
-                &nbsp;|&nbsp; QR Menü, QR IBAN Kartı, Özel HTML Web & NFC Kart Çözümleri
+                &nbsp;|&nbsp; QR Menü, QR IBAN Kartı, Özel HTML Web &amp; NFC Kart Çözümleri
             </div>
             <div style="font-size:0.8rem;color:var(--text-dim);">
                 &copy; <span id="currentYear"></span> MT Digital. Tüm hakları saklıdır.
@@ -1763,7 +2014,7 @@
     </footer>
 
     <!-- ===================================================================== -->
-    <!-- TAM EKRAN HTML ÖNİZLEME MODALI                                        -->
+    <!-- TAM EKRAN ÖNİZLEME MODALI                                        -->
     <!-- ===================================================================== -->
     <div id="previewModal" class="modal-backdrop">
         <div class="modal-window">
@@ -1791,10 +2042,10 @@
     <!-- JAVASCRIPT (MENÜ, MODAL ÖNİZLEME & ÇOKLU SEÇİMLİ WHATSAPP TEKLİF)     -->
     <!-- ===================================================================== -->
     <script>
-        // Güncel Yıl
+        // Güncel yılı alt bilgiye yazdırır
         document.getElementById('currentYear').textContent = new Date().getFullYear();
 
-        // Mobil Menü Aç / Kapa
+        // Mobil menü açma/kapama ve bağlantı seçildiğinde menüyü kapatma mantığı
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
         const mobileDrawer = document.getElementById('mobileDrawer');
         const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
@@ -1809,43 +2060,54 @@
             });
         });
 
-        // Tam Ekran Önizleme Modalı
+        // Tam ekran önizleme modalını açar ve seçilen URL'yi yükler
         function openFullPreview(url, title) {
-            if (!url) return;
-            const modal = document.getElementById('previewModal');
-            const iframe = document.getElementById('modalIframe');
-            const titleEl = document.getElementById('modalTitle');
-            const extLink = document.getElementById('modalExternalLink');
+            try {
+                if (!url) return;
+                const modal = document.getElementById('previewModal');
+                const iframe = document.getElementById('modalIframe');
+                const titleEl = document.getElementById('modalTitle');
+                const extLink = document.getElementById('modalExternalLink');
 
-            titleEl.textContent = title;
-            iframe.setAttribute('src', url);
-            extLink.setAttribute('href', url);
+                titleEl.textContent = title;
+                iframe.setAttribute('src', url);
+                extLink.setAttribute('href', url);
 
-            modal.classList.add('open');
-            document.body.style.overflow = 'hidden';
+                modal.classList.add('open');
+                document.body.style.overflow = 'hidden';
+            } catch (err) {
+                console.error('Önizleme açılamadı:', err);
+            }
         }
 
+        // Tam ekran önizleme modalını kapatır ve iframe kaynağını temizler
         function closeFullPreview() {
-            const modal = document.getElementById('previewModal');
-            const iframe = document.getElementById('modalIframe');
-            modal.classList.remove('open');
-            iframe.removeAttribute('src');
-            document.body.style.overflow = '';
+            try {
+                const modal = document.getElementById('previewModal');
+                const iframe = document.getElementById('modalIframe');
+                modal.classList.remove('open');
+                iframe.removeAttribute('src');
+                document.body.style.overflow = '';
+            } catch (err) {
+                console.error('Önizleme kapatılamadı:', err);
+            }
         }
 
+        // Arka plana tıklandığında modalı kapatır
         document.getElementById('previewModal').addEventListener('click', (e) => {
             if (e.target.id === 'previewModal') {
                 closeFullPreview();
             }
         });
 
+        // ESC tuşuna basıldığında modalı kapatır
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
                 closeFullPreview();
             }
         });
 
-        // Çoklu Hizmet Seçim Kartları & Tümünü Seç Butonu
+        // Çoklu hizmet onay kutularının görsel durumunu ve "Tümünü Seç / Temizle" butonunu senkronize eder
         const serviceOptions = document.querySelectorAll('.service-option');
         const toggleAllBtn = document.getElementById('toggleAllServicesBtn');
 
@@ -1877,43 +2139,48 @@
             syncOptionVisuals();
         });
 
-        // WhatsApp Teklif Formu Gönderimi
+        // Seçilen hizmetler ve işletme bilgileriyle WhatsApp teklif mesajı oluşturur
         const quoteForm = document.getElementById('whatsappQuoteForm');
         const formError = document.getElementById('formError');
 
         quoteForm.addEventListener('submit', (e) => {
             e.preventDefault();
-            const businessName = document.getElementById('businessName').value.trim();
-            const extraNote = document.getElementById('extraNote').value.trim();
-            const targetLine = document.getElementById('targetLine').value;
-            const selectedCheckboxes = document.querySelectorAll('input[name="selectedServices"]:checked');
+            try {
+                const businessName = document.getElementById('businessName').value.trim();
+                const extraNote = document.getElementById('extraNote').value.trim();
+                const targetLine = document.getElementById('targetLine').value;
+                const selectedCheckboxes = document.querySelectorAll('input[name="selectedServices"]:checked');
 
-            if (!businessName) {
-                formError.textContent = 'Lütfen işletme adınızı girin.';
+                if (!businessName) {
+                    formError.textContent = 'Lütfen işletme adınızı girin.';
+                    formError.classList.add('visible');
+                    return;
+                }
+
+                if (selectedCheckboxes.length === 0) {
+                    formError.textContent = 'Lütfen en az bir hizmet seçin.';
+                    formError.classList.add('visible');
+                    return;
+                }
+
+                formError.classList.remove('visible');
+
+                const servicesList = Array.from(selectedCheckboxes)
+                    .map(cb => `• ${cb.value}`)
+                    .join('\n');
+
+                let message = `Merhaba MT Digital,\n*İşletme Adı:* ${businessName}\n\n*Talep Edilen Hizmetler:*\n${servicesList}`;
+                if (extraNote) {
+                    message += `\n\n*Ek Not:* ${extraNote}`;
+                }
+                message += `\n\nDetaylı bilgi ve fiyat teklifi almak istiyorum.`;
+
+                const whatsappUrl = `https://wa.me/${targetLine}?text=${encodeURIComponent(message)}`;
+                window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+            } catch (err) {
+                formError.textContent = 'Teklif bağlantısı oluşturulurken bir sorun oluştu.';
                 formError.classList.add('visible');
-                return;
             }
-
-            if (selectedCheckboxes.length === 0) {
-                formError.textContent = 'Lütfen en az bir hizmet seçin.';
-                formError.classList.add('visible');
-                return;
-            }
-
-            formError.classList.remove('visible');
-
-            const servicesList = Array.from(selectedCheckboxes)
-                .map(cb => `• ${cb.value}`)
-                .join('\n');
-
-            let message = `Merhaba MT Digital,\n*İşletme Adı:* ${businessName}\n\n*Talep Edilen Hizmetler:*\n${servicesList}`;
-            if (extraNote) {
-                message += `\n\n*Ek Not:* ${extraNote}`;
-            }
-            message += `\n\nDetaylı bilgi ve fiyat teklifi almak istiyorum.`;
-
-            const whatsappUrl = `https://wa.me/${targetLine}?text=${encodeURIComponent(message)}`;
-            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
         });
     </script>
 </body>
