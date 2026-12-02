@@ -47,7 +47,7 @@
             { "@type": "Place", "name": "Worldwide" }
           ],
           "availableLanguage": ["Turkish", "English", "German"],
-          "telephone": ["+905336940251", "+905539837625"],
+          "telephone": "+905336940251",
           "serviceType": [
             "QR Kodlu Dijital Menü",
             "Digital QR Menu",
@@ -3681,8 +3681,8 @@
                     <div class="phone-cards">
                         <div class="phone-card">
                             <div class="phone-header-row">
-                                <span class="phone-badge cyan" data-i18n="cnt.line1">MT Digital Hat 1</span>
-                                <button type="button" class="btn-copy-mini" onclick="copyPhone(1)">
+                                <span class="phone-badge cyan" data-i18n="cnt.line1">MT Digital</span>
+                                <button type="button" class="btn-copy-mini" onclick="copyPhone()">
                                     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                                         <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
                                         <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
@@ -3706,39 +3706,7 @@
                                     <span>WhatsApp</span>
                                 </a>
                             </div>
-                            <button type="button" class="btn-vcard" onclick="downloadVCard(1)">
-                                <span data-i18n="cnt.vcard">Rehbere Kaydet (.vcf)</span>
-                            </button>
-                        </div>
-
-                        <div class="phone-card">
-                            <div class="phone-header-row">
-                                <span class="phone-badge purple" data-i18n="cnt.line2">MT Digital Hat 2</span>
-                                <button type="button" class="btn-copy-mini" onclick="copyPhone(2)">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                                    </svg>
-                                    <span data-i18n="cnt.copy">Kopyala</span>
-                                </button>
-                            </div>
-                            <div class="phone-number">0553 983 76 25</div>
-                            <div class="phone-btns">
-                                <a href="tel:+905539837625" class="btn-call">
-                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-                                    </svg>
-                                    <span data-i18n="cnt.call">Hemen Ara</span>
-                                </a>
-                                <a id="waHat2Link" href="https://wa.me/905539837625?text=Merhaba%20MT%20Digital,%20QR%20men%C3%BC,%20QR%20IBAN%20kart%C4%B1%20ve%20dijital%20%C3%A7%C3%B6z%C3%BCmler%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
-                                   target="_blank" rel="noopener noreferrer" class="btn-wa">
-                                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
-                                    </svg>
-                                    <span>WhatsApp</span>
-                                </a>
-                            </div>
-                            <button type="button" class="btn-vcard" onclick="downloadVCard(2)">
+                            <button type="button" class="btn-vcard" onclick="downloadVCard()">
                                 <span data-i18n="cnt.vcard">Rehbere Kaydet (.vcf)</span>
                             </button>
                         </div>
@@ -3748,10 +3716,7 @@
                             <div>
                                 <div style="font-size:0.88rem;font-weight:800;color:var(--text-main);" data-i18n="cnt.qrTitle">Telefondan Okut, WhatsApp'tan Yaz</div>
                                 <div style="font-size:0.76rem;color:var(--text-dim);margin-top:0.2rem;" data-i18n="cnt.qrDesc">Bilgisayardan bakıyorsanız kameranızı QR koda tutarak doğrudan sohbet başlatabilirsiniz.</div>
-                                <div class="wa-qr-switch">
-                                    <button type="button" class="wa-qr-tab active" data-wa-line="905336940251" data-i18n="cnt.qr1">Hat 1 QR</button>
-                                    <button type="button" class="wa-qr-tab" data-wa-line="905539837625" data-i18n="cnt.qr2">Hat 2 QR</button>
-                                </div>
+                                <div class="wa-qr-switch"><span class="phone-badge cyan" data-i18n="cnt.line1">MT Digital</span></div>
                             </div>
                         </div>
                     </div>
@@ -3826,11 +3791,6 @@
                             </div>
 
                             <div class="form-group">
-                                <label for="targetLine" class="form-label" style="margin-bottom:0.4rem;" data-i18n="form.lineLabel">İletişim Hattı Seçin</label>
-                                <select id="targetLine" class="form-select">
-                                    <option value="905336940251" data-i18n="form.opt1">Hat 1 — 0533 694 02 51</option>
-                                    <option value="905539837625" data-i18n="form.opt2">Hat 2 — 0553 983 76 25</option>
-                                </select>
                             </div>
 
                             <div id="formError" class="form-error"></div>
@@ -4141,15 +4101,12 @@
                 'cnt.tag': 'Get in Touch',
                 'cnt.title': 'Let\'s Take Your Business Digital Today',
                 'cnt.desc': 'Call us directly for QR menus, QR IBAN cards, custom HTML websites, or NFC cards, or use the multi-select quote builder below to send a tailored WhatsApp message.',
-                'cnt.line1': 'MT Digital Line 1',
-                'cnt.line2': 'MT Digital Line 2',
+                'cnt.line1': 'MT Digital',
                 'cnt.copy': 'Copy',
                 'cnt.call': 'Call Now',
                 'cnt.vcard': 'Save to Contacts (.vcf)',
                 'cnt.qrTitle': 'Scan on Phone, Chat on WhatsApp',
                 'cnt.qrDesc': 'Browsing on desktop? Point your phone camera at the QR code to start a WhatsApp chat instantly.',
-                'cnt.qr1': 'Line 1 QR',
-                'cnt.qr2': 'Line 2 QR',
                 'form.title': 'WhatsApp Quote Builder',
                 'form.desc': 'Select individual services or a full bundle to request a fast quote on WhatsApp.',
                 'form.bizLabel': 'Business Name',
@@ -4165,9 +4122,6 @@
                 'cb.instaTitle': 'Instagram & WhatsApp Card',
                 'cb.instaSub': 'Contactless instant link',
                 'form.noteLabel': 'Extra Note / Table or Card Quantity (Optional)',
-                'form.lineLabel': 'Select Contact Line',
-                'form.opt1': 'Line 1 — 0533 694 02 51',
-                'form.opt2': 'Line 2 — 0553 983 76 25',
                 'form.submit': 'Request Quote on WhatsApp',
                 'form.copyBtn': 'Copy Message',
                 'footer.tag': 'QR Menus, QR IBAN Cards, Custom HTML Web & NFC Card Solutions',
@@ -4223,7 +4177,7 @@
                 'studio.tag': 'Live-Kartenvorschau', 'studio.title': 'Sofort mit Ihrem Unternehmensnamen testen', 'studio.inputLabel': 'Unternehmens- / Markenname', 'studio.typeLabel': 'Kartentyp für die Vorschau', 'studio.type1': 'QR-IBAN-Karte', 'studio.type2': 'Google-Bewertung', 'studio.type3': 'QR-Menü', 'studio.orderBtn': 'Angebot mit diesem Namen anfordern →',
                 'proc.tag': 'Schnell und unkompliziert', 'proc.title': 'In 4 Schritten zur digitalen Präsenz', 'proc1.title': 'Details senden', 'proc2.title': 'Individuelles Design & Umsetzung', 'proc3.title': 'Live-Vorschau & Freigabe', 'proc4.title': 'QR-/NFC-Übergabe & Start',
                 'pkg.tag': 'Das passende Paket wählen', 'pkg.title': 'Beliebte Digitalpakete', 'pkg1.badge': 'Schnellstart', 'pkg1.title': 'Starter-Paket', 'pkg1.btn': 'Starter wählen →', 'pkg2.badge': 'Am beliebtesten', 'pkg2.title': 'Wachstumspaket', 'pkg2.btn': 'Wachstumspaket wählen →', 'pkg3.badge': 'Rundum-Lösung', 'pkg3.title': 'Komplettpaket Digital', 'pkg3.btn': 'Komplettpaket wählen →',
-                'faq.tag': 'Häufige Fragen', 'faq.title': 'Häufig gestellte Fragen', 'why.title': 'Warum MT Digital? Ihr Mehrwert', 'cnt.tag': 'Kontakt', 'cnt.title': 'Digitalisieren wir Ihr Unternehmen', 'cnt.copy': 'Kopieren', 'cnt.call': 'Jetzt anrufen', 'cnt.vcard': 'In Kontakten speichern (.vcf)', 'cnt.qrTitle': 'Mit dem Smartphone scannen und per WhatsApp schreiben', 'cnt.qr1': 'QR für Leitung 1', 'cnt.qr2': 'QR für Leitung 2',
+                'faq.tag': 'Häufige Fragen', 'faq.title': 'Häufig gestellte Fragen', 'why.title': 'Warum MT Digital? Ihr Mehrwert', 'cnt.tag': 'Kontakt', 'cnt.title': 'Digitalisieren wir Ihr Unternehmen', 'cnt.copy': 'Kopieren', 'cnt.call': 'Jetzt anrufen', 'cnt.vcard': 'In Kontakten speichern (.vcf)', 'cnt.qrTitle': 'Mit dem Smartphone scannen und per WhatsApp schreiben',
                 'form.title': 'WhatsApp-Angebotsformular', 'form.bizLabel': 'Unternehmensname', 'form.srvLabel': 'Gewünschte Leistungen (Mehrfachauswahl)', 'form.submit': 'Angebot per WhatsApp anfordern', 'form.copyBtn': 'Nachricht kopieren', 'footer.rights': 'Alle Rechte vorbehalten.', 'modal.close': 'Schließen ✕', 'float.wa': 'Schnell per WhatsApp',
                 'srv6.desc': 'QR-Menü, QR-IBAN-Karte, individuelle Website, Google-Bewertungen sowie Instagram- und WhatsApp-NFC-Lösungen gemeinsam im Paket einrichten und von einem exklusiven Paketpreis profitieren.',
                 'srv6.li1': '✓ Preisvorteil gegenüber einzelnen Leistungen', 'srv6.li2': '✓ Einheitliches QR-/NFC-Design für Tische und Kasse',
@@ -4270,9 +4224,9 @@
                 'why7.tag': 'Direkt erreichbar', 'why7.title': 'Kunden erreichen Sie ganz einfach', 'why7.desc': 'WhatsApp-Chat ohne Nummernspeicherung, Anruf mit einem Fingertipp und Wegbeschreibung erleichtern neue Anfragen und Bestellungen.',
                 'why8.tag': 'Markenauftritt', 'why8.title': 'Vertrauen vom ersten Eindruck an', 'why8.desc': 'Moderne QR-Menüs, IBAN-Karten mit Kopierfunktion und kontaktlose NFC-Karten vermitteln Besuchern sofort Professionalität und Zuverlässigkeit.',
                 'sav.tag': 'Smarte Infrastruktur statt laufender Kosten', 'sav.title': 'Einmal einrichten, jahrelang sparen', 'sav.desc': 'Ersetzen Sie wiederkehrende Druckkosten, monatliche Website-Mieten und verpasste Bewertungs- oder Followerchancen durch eine dauerhafte digitale Lösung.', 'sav.btn': 'Paketangebot erstellen →',
-                'cnt.desc': 'Rufen Sie uns für QR-Menüs, QR-IBAN-Karten, individuelle HTML-Websites oder NFC-Karten direkt an. Oder erstellen Sie unten über die Mehrfachauswahl eine passende WhatsApp-Anfrage.', 'cnt.line1': 'MT Digital Leitung 1', 'cnt.line2': 'MT Digital Leitung 2', 'cnt.qrDesc': 'Am Computer? Scannen Sie den QR-Code mit der Smartphone-Kamera, um sofort einen WhatsApp-Chat zu starten.',
+                'cnt.desc': 'Rufen Sie uns für QR-Menüs, QR-IBAN-Karten, individuelle HTML-Websites oder NFC-Karten direkt an. Oder erstellen Sie unten über die Mehrfachauswahl eine passende WhatsApp-Anfrage.', 'cnt.line1': 'MT Digital', 'cnt.qrDesc': 'Am Computer? Scannen Sie den QR-Code mit der Smartphone-Kamera, um sofort einen WhatsApp-Chat zu starten.',
                 'form.desc': 'Wählen Sie einzelne Leistungen oder ein Komplettpaket und fordern Sie schnell ein Angebot per WhatsApp an.', 'cb.menuTitle': 'Digitales HTML-QR-Menü', 'cb.menuSub': 'Schnelles Menü für Ihre Tische', 'cb.ibanTitle': 'QR-IBAN-Karte', 'cb.ibanSub': 'IBAN und Namen mit einem Klick kopieren', 'cb.webTitle': 'Individuelle Website', 'cb.webSub': 'Mobiloptimierte HTML-Website', 'cb.googleTitle': 'Google-Bewertungskarte', 'cb.googleSub': 'Mehr 5-Sterne-Bewertungen', 'cb.instaTitle': 'Instagram- & WhatsApp-Karte', 'cb.instaSub': 'Kontaktloser Direktlink',
-                'form.noteLabel': 'Zusätzliche Anmerkung / Anzahl Tische oder Karten (optional)', 'form.lineLabel': 'Kontaktleitung auswählen', 'form.opt1': 'Leitung 1 — 0533 694 02 51', 'form.opt2': 'Leitung 2 — 0553 983 76 25', 'footer.tag': 'QR-Menüs, QR-IBAN-Karten, individuelle HTML-Websites & NFC-Kartenlösungen'
+                'form.noteLabel': 'Zusätzliche Anmerkung / Anzahl Tische oder Karten (optional)', 'footer.tag': 'QR-Menüs, QR-IBAN-Karten, individuelle HTML-Websites & NFC-Kartenlösungen'
             },
             html: {
                 'nav.menus': 'QR-Menüs <span class="badge-live">Live</span>', 'nav.iban': 'QR-IBAN-Karten <span class="badge-new">Neu</span>',
@@ -4312,7 +4266,7 @@
                 selectedCount: (n) => n > 0 ? `${n} hizmet seçili` : 'Seçim yapılmadı',
                 copiedFallback: 'Kopyalandı',
                 copyFailed: 'Kopyalama yapılamadı',
-                phoneCopied: (n) => `Hat ${n} numarası kopyalandı`,
+                phoneCopied: () => 'MT Digital numarası kopyalandı',
                 pkgTransferred: 'Seçilen paket teklif formuna aktarıldı',
                 allSelected: 'Tüm hizmetler özel paket olarak seçildi',
                 errBizName: 'Lütfen işletme adınızı girin.',
@@ -4340,7 +4294,7 @@
                 selectedCount: (n) => n > 0 ? `${n} selected` : 'None selected',
                 copiedFallback: 'Copied',
                 copyFailed: 'Copy failed',
-                phoneCopied: (n) => `Line ${n} number copied`,
+                phoneCopied: () => 'MT Digital number copied',
                 pkgTransferred: 'Selected package applied to quote form',
                 allSelected: 'All services selected as a bundle',
                 errBizName: 'Please enter your business name.',
@@ -4363,7 +4317,7 @@
                 quoteClosing: 'I would like to receive details and pricing.'
             }
         };
-        uiStrings.de = { ...uiStrings.en, selectAll: 'Alle auswählen', clearAll: 'Leeren', selectedCount: n => n ? `${n} ausgewählt` : 'Keine Auswahl', copiedFallback: 'Kopiert', copyFailed: 'Kopieren fehlgeschlagen', phoneCopied: n => `Nummer der Leitung ${n} kopiert`, pkgTransferred: 'Paket zum Angebotsformular hinzugefügt', allSelected: 'Alle Leistungen als Paket ausgewählt', errBizName: 'Bitte geben Sie Ihren Unternehmensnamen ein.', errNoService: 'Bitte wählen Sie mindestens eine Leistung aus.', errQuote: 'Der Angebotslink konnte nicht erstellt werden.', quoteCopied: 'Angebotsnachricht kopiert', nfcToast: 'Kontaktloses NFC-/QR-Scannen simuliert', sectorToast: name => `Vorschau für ${name} bereit`, vcardToast: 'Kontaktdatei (.vcf) heruntergeladen ✓', modalMenuSuffix: 'Digitales QR-Menü', modalIbanSuffix: 'QR-IBAN-Karte', studioDefaultName: 'Muster Café & Bistro', studioFallbackName: 'Ihr Unternehmen', waQuickText: 'Hallo MT Digital, ich hätte gerne kurze Informationen zu Ihren Leistungen.', waLineText: 'Hallo MT Digital, ich hätte gerne Informationen zu QR-Menüs, QR-IBAN-Karten und digitalen Lösungen.', quoteHello: 'Hallo MT Digital,', quoteBiz: '*Unternehmensname:*', quoteServices: '*Gewünschte Leistungen:*', quoteNote: '*Zusätzliche Anmerkung:*', quoteClosing: 'Ich hätte gerne weitere Informationen und ein Angebot.' };
+        uiStrings.de = { ...uiStrings.en, selectAll: 'Alle auswählen', clearAll: 'Leeren', selectedCount: n => n ? `${n} ausgewählt` : 'Keine Auswahl', copiedFallback: 'Kopiert', copyFailed: 'Kopieren fehlgeschlagen', phoneCopied: () => 'MT Digital Nummer kopiert', pkgTransferred: 'Paket zum Angebotsformular hinzugefügt', allSelected: 'Alle Leistungen als Paket ausgewählt', errBizName: 'Bitte geben Sie Ihren Unternehmensnamen ein.', errNoService: 'Bitte wählen Sie mindestens eine Leistung aus.', errQuote: 'Der Angebotslink konnte nicht erstellt werden.', quoteCopied: 'Angebotsnachricht kopiert', nfcToast: 'Kontaktloses NFC-/QR-Scannen simuliert', sectorToast: name => `Vorschau für ${name} bereit`, vcardToast: 'Kontaktdatei (.vcf) heruntergeladen ✓', modalMenuSuffix: 'Digitales QR-Menü', modalIbanSuffix: 'QR-IBAN-Karte', studioDefaultName: 'Muster Café & Bistro', studioFallbackName: 'Ihr Unternehmen', waQuickText: 'Hallo MT Digital, ich hätte gerne kurze Informationen zu Ihren Leistungen.', waLineText: 'Hallo MT Digital, ich hätte gerne Informationen zu QR-Menüs, QR-IBAN-Karten und digitalen Lösungen.', quoteHello: 'Hallo MT Digital,', quoteBiz: '*Unternehmensname:*', quoteServices: '*Gewünschte Leistungen:*', quoteNote: '*Zusätzliche Anmerkung:*', quoteClosing: 'Ich hätte gerne weitere Informationen und ein Angebot.' };
 
         const checkboxServiceLabels = {
             tr: {
@@ -4419,9 +4373,8 @@
             }
         }
 
-        function copyPhone(lineNum) {
-            const num = lineNum === 1 ? '05336940251' : '05539837625';
-            copyText(num, uiStrings[currentLang].phoneCopied(lineNum));
+        function copyPhone() {
+            copyText('05336940251', uiStrings[currentLang].phoneCopied(1));
         }
 
         // Mobil menü açma/kapama, ARIA senkronizasyonu ve dışarı tıklama ile kapatma
@@ -4623,7 +4576,7 @@
             try {
                 const message = buildValidatedQuoteMessage();
                 if (!message) return;
-                const targetLine = document.getElementById('targetLine').value;
+                const targetLine = '905336940251';
                 const whatsappUrl = `https://wa.me/${targetLine}?text=${encodeURIComponent(message)}`;
                 window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
             } catch (err) {
@@ -5211,14 +5164,9 @@
         }
 
         // Tek Tıkla Rehbere Kaydet (.vcf vCard İndirici)
-        function downloadVCard(lineNum) {
-            const isOne = lineNum === 1;
-            const label = currentLang === 'en'
-                ? (isOne ? 'MT Digital Line 1' : 'MT Digital Line 2')
-                : currentLang === 'de'
-                    ? (isOne ? 'MT Digital Leitung 1' : 'MT Digital Leitung 2')
-                    : (isOne ? 'MT Digital Hat 1' : 'MT Digital Hat 2');
-            const phone = isOne ? '+905336940251' : '+905539837625';
+        function downloadVCard() {
+            const label = 'MT Digital';
+            const phone = '+905336940251';
             const note = currentLang === 'en'
                 ? 'Digital QR Menus, QR IBAN Cards, Custom Web Design & NFC Solutions'
                 : currentLang === 'de'
@@ -5237,7 +5185,7 @@
             const url = URL.createObjectURL(blob);
             const a = document.createElement('a');
             a.href = url;
-            a.download = `mt-digital-line-${lineNum}.vcf`;
+            a.download = 'mt-digital.vcf';
             document.body.appendChild(a);
             a.click();
             document.body.removeChild(a);
@@ -5247,20 +5195,11 @@
 
         // İletişim Bölümündeki Canlı WhatsApp QR Kodu
         const waQrThumb = document.getElementById('waQrThumb');
-        const waQrTabs = document.querySelectorAll('.wa-qr-tab');
-
-        function renderContactWaQr(lineNumber) {
-            renderQrSvg(waQrThumb, `https://wa.me/${lineNumber}`);
+        function renderContactWaQr() {
+            renderQrSvg(waQrThumb, 'https://wa.me/905336940251');
         }
 
-        waQrTabs.forEach(tab => {
-            tab.addEventListener('click', () => {
-                waQrTabs.forEach(t => t.classList.toggle('active', t === tab));
-                renderContactWaQr(tab.dataset.waLine);
-            });
-        });
-
-        renderContactWaQr('905336940251');
+        renderContactWaQr();
 
         // =====================================================================
         // DİL DEĞİŞTİRME MOTORU (TR VARSAYILAN / EN TAM ÇEVİRİ)
@@ -5347,10 +5286,8 @@
             const lineText = encodeURIComponent(uiStrings[targetLang].waLineText);
             const quickText = encodeURIComponent(uiStrings[targetLang].waQuickText);
             const h1 = document.getElementById('waHat1Link');
-            const h2 = document.getElementById('waHat2Link');
             const fw = document.getElementById('floatWaLink');
             if (h1) h1.href = `https://wa.me/905336940251?text=${lineText}`;
-            if (h2) h2.href = `https://wa.me/905539837625?text=${lineText}`;
             if (fw) fw.href = `https://wa.me/905336940251?text=${quickText}`;
 
             // Dinamik bileşenleri yeniden senkronize et

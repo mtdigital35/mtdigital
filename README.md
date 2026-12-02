@@ -64,7 +64,7 @@ MT DIGITAL/
 | 8 | `#paketler` | `section` | *Başlangıç Paketi*, *Esnaf Büyüme Paketi* ve *Tam Dijital Paket* kartları (tıklanınca teklif formunu otomatik doldurur) |
 | 9 | `#sss` | `section section-alt` | 5 soruluk açılır-kapanır Sıkça Sorulan Sorular akordeonu |
 | 10 | `#neden-biz` | `section` | 8 kazanç/tasarruf kartı ve *Klasik Yöntem vs. MT Digital* karşılaştırma bandı |
-| 11 | `#iletisim` | `section section-alt` | 2 telefon kartı (Ara, WhatsApp, Kopyala, `.vcf` Rehbere Kaydet), canlı WhatsApp QR kodu (`Hat 1` / `Hat 2`) ve çoklu seçimli WhatsApp Teklif Oluşturucu |
+| 11 | `#iletisim` | `section section-alt` | MT Digital tek telefon kartı (Ara, WhatsApp, Kopyala, `.vcf` Rehbere Kaydet), sabit WhatsApp QR kodu ve çoklu seçimli WhatsApp Teklif Oluşturucu |
 | Alt | `footer.footer` + Modal + Dock | Sabit/Katman | Telif hakkı alt bilgisi, tam ekran önizleme modalı (`#previewModal`), yüzen hızlı aksiyonlar (`.floating-dock`) ve bildirim (`#toastNotice`) |
 
 ---
@@ -89,8 +89,7 @@ MT DIGITAL/
 
 ## 6. İletişim Hatları
 
-* **MT Digital Hat 1:** `0533 694 02 51` (`+905336940251` / `https://wa.me/905336940251`)
-* **MT Digital Hat 2:** `0553 983 76 25` (`+905539837625` / `https://wa.me/905539837625`)
+* **MT Digital:** `0533 694 02 51` (`+905336940251` / `https://wa.me/905336940251`)
 
 ---
 
@@ -122,8 +121,8 @@ MT DIGITAL/
 * `buildValidatedQuoteMessage()`: Seçili dile göre WhatsApp gönderimi ve "Mesajı Kopyala" butonunun paylaştığı doğrulama ve mesaj biçimlendirme yardımcısı.
 * `renderNfcPreview(modeKey, animateTap)`: `#nfc-demo` ekranını aktif dile göre günceller.
 * `renderStudioCard()` & `applySectorDemo(sectorKey, cardType)`: `#kendin-dene` canlı kartını ve gerçek `wa.me` QR kodunu aktif dile göre günceller.
-* `downloadVCard(lineNum)`: `Blob` kullanarak tarayıcı içinde aktif dile uygun `.vcf` rehber dosyası oluşturup indirir.
-* `renderContactWaQr(lineNumber)`: `#iletisim` bölümündeki Hat 1 / Hat 2 WhatsApp QR kodunu çizer.
+* `downloadVCard()`: `Blob` kullanarak MT Digital için `.vcf` rehber dosyası oluşturup indirir.
+* `renderContactWaQr()`: `#iletisim` bölümündeki MT Digital WhatsApp QR kodunu çizer.
 * `copyText(text, successMsg)`, `copyPhone(lineNum)` & `showToast(text)`: Pano kopyalama (`navigator.clipboard` + fallback) ve alt bildirim balonu.
 
 ---

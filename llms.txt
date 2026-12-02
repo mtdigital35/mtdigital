@@ -26,5 +26,4 @@
 - Studio Neo (QR IBAN Kartı): https://mtdigital35.github.io/studioneoiban/
 
 ## İletişim / Contact
-- Hat 1 / Line 1: +90 533 694 02 51 (https://wa.me/905336940251)
-- Hat 2 / Line 2: +90 553 983 76 25 (https://wa.me/905539837625)
+- MT Digital: +90 533 694 02 51 (https://wa.me/905336940251)

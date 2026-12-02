@@ -64,7 +64,7 @@ MT DIGITAL/
 | 8 | `#paketler` | `section` | 3 popular bundle tiers (*Başlangıç*, *Esnaf Büyüme*, *Tam Dijital*) that auto-populate the quote form |
 | 9 | `#sss` | `section section-alt` | 5-item accessible FAQ accordion |
 | 10 | `#neden-biz` | `section` | 8 business value/savings cards + *Classic Method vs. MT Digital* comparison banner |
-| 11 | `#iletisim` | `section section-alt` | 2 phone cards (Call, WhatsApp, Copy, `.vcf` Save Contact), switchable live WhatsApp QR card (`Hat 1` / `Hat 2`), and multi-select WhatsApp quote builder |
+| 11 | `#iletisim` | `section section-alt` | One MT Digital phone card (Call, WhatsApp, Copy, `.vcf` Save Contact), fixed WhatsApp QR card, and multi-select WhatsApp quote builder |
 | Bottom | `footer.footer` + Modal + Dock | Footer / Overlays | Copyright footer, full-screen preview modal (`#previewModal`), floating quick dock (`.floating-dock`), and toast notifications (`#toastNotice`) |
 
 ---
@@ -89,8 +89,7 @@ MT DIGITAL/
 
 ## 6. Contact Lines
 
-* **MT Digital Line 1:** `0533 694 02 51` (`+905336940251` / `https://wa.me/905336940251`)
-* **MT Digital Line 2:** `0553 983 76 25` (`+905539837625` / `https://wa.me/905539837625`)
+* **MT Digital:** `0533 694 02 51` (`+905336940251` / `https://wa.me/905336940251`)
 
 ---
 
@@ -122,8 +121,8 @@ MT DIGITAL/
 * `buildValidatedQuoteMessage()`: Shared validation and language-aware WhatsApp message formatter used by both form submission and `#copyQuoteBtn`.
 * `renderNfcPreview(modeKey, animateTap)`: Drives the interactive `#nfc-demo` phone simulator in the active language.
 * `renderStudioCard()` & `applySectorDemo(sectorKey, cardType)`: Drives the `#kendin-dene` live custom card studio and generates real `wa.me` QR codes.
-* `downloadVCard(lineNum)`: Generates and downloads a localized `.vcf` vCard contact file via `Blob`.
-* `renderContactWaQr(lineNumber)`: Renders the scannable Line 1 / Line 2 WhatsApp QR code in `#iletisim`.
+* `downloadVCard()`: Generates and downloads the MT Digital `.vcf` contact file via `Blob`.
+* `renderContactWaQr()`: Renders the scannable MT Digital WhatsApp QR code in `#iletisim`.
 * `copyText(text, successMsg)`, `copyPhone(lineNum)` & `showToast(text)`: Clipboard writer (`navigator.clipboard` with `execCommand` fallback) and toast feedback.
 
 ---
