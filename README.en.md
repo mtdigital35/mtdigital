@@ -57,7 +57,7 @@ MT DIGITAL/
 | 1 | `section.hero` | `hero` | Hero headline, 3 primary CTAs, and 4 highlight stats (`%100`, `Tek Tık`, `5 Yıldız`, `7/24`) |
 | 2 | `#hizmetlerimiz` | `section` | 6 service cards (5 core services + `Tüm Hizmetler Tek Pakette — Özel Fiyat Al`), interactive sector strip (`.sector-strip`), and 6 live client jump chips |
 | 3 | `#portfolyo` | `section section-alt` | 3 live embedded QR Menu `iframe` previews with loading spinners, full-screen modal trigger, and external link |
-| 4 | `#iban-kartlari` | `section` | 3 live embedded QR IBAN `iframe` previews with loading spinners, full-screen modal trigger, and external link |
+| 4 | `#iban-kartlari` | `section` | 7 live embedded QR IBAN `iframe` previews with loading spinners, full-screen modal trigger, and external link |
 | 5 | `#nfc-demo` | `section section-alt` | Interactive NFC/QR smart card simulator (Google Review, Instagram, WhatsApp) |
 | 6 | `#kendin-dene` | `section` | Live custom card preview studio where visitors type their business name and preview a card with a real scannable SVG QR code |
 | 7 | `#nasil-calisir` | `section section-alt` | 4-step turnkey delivery workflow |
@@ -80,6 +80,10 @@ MT DIGITAL/
 1. **Tolga Doğan — QR IBAN Kartı:** `https://mtdigital35.github.io/tolgadoganiban/`
 2. **Perde Evi — QR IBAN Kartı:** `https://mtdigital35.github.io/perdeeviban/`
 3. **Hero Gym — QR IBAN Kartı:** `https://mtdigital35.github.io/herogymiban/`
+4. **Ata Midye — QR IBAN Card:** `https://mtdigital35.github.io/atamidyeiban/`
+5. **Sineklik Cam Balkon Dünyası — QR IBAN Card:** `https://mtdigital35.github.io/sineklikcambalkondunyasiiban/`
+6. **Emir Aktar Baharat — QR IBAN Card:** `https://mtdigital35.github.io/emiraktarbaharatiban/`
+7. **Studio Neo — QR IBAN Card:** `https://mtdigital35.github.io/studioneoiban/`
 
 ---
 

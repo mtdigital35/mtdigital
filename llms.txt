@@ -20,6 +20,10 @@
 - Tolga Doğan (QR IBAN Kartı): https://mtdigital35.github.io/tolgadoganiban/
 - Perde Evi (QR IBAN Kartı): https://mtdigital35.github.io/perdeeviban/
 - Hero Gym (QR IBAN Kartı): https://mtdigital35.github.io/herogymiban/
+- Ata Midye (QR IBAN Kartı): https://mtdigital35.github.io/atamidyeiban/
+- Sineklik Cam Balkon Dünyası (QR IBAN Kartı): https://mtdigital35.github.io/sineklikcambalkondunyasiiban/
+- Emir Aktar Baharat (QR IBAN Kartı): https://mtdigital35.github.io/emiraktarbaharatiban/
+- Studio Neo (QR IBAN Kartı): https://mtdigital35.github.io/studioneoiban/
 
 ## İletişim / Contact
 - Hat 1 / Line 1: +90 533 694 02 51 (https://wa.me/905336940251)
