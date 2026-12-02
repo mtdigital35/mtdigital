@@ -53,10 +53,11 @@ MT DIGITAL/
 
 | Sıra | Bölüm ID / Sınıfı | Sınıf | Açıklama |
 | :--- | :--- | :--- | :--- |
-| Üst | `header.navbar` | Sticky Header | SVG logo, masaüstü menü (`6` link), `Teklif Al` CTA ve `#mobileDrawer` mobil çekmece |
+| Üst | `header.navbar` | Sticky Header | SVG logo, masaüstü menü (`7` link), `Teklif Al` CTA ve `#mobileDrawer` mobil çekmece |
 | 1 | `section.hero` | `hero` | Ana başlık, 3 ana CTA butonu ve 4 istatistik kutusu (`%100`, `Tek Tık`, `5 Yıldız`, `7/24`) |
 | 2 | `#hizmetlerimiz` | `section` | 6 hizmet kartı (5 bireysel + `Tüm Hizmetler Tek Pakette — Özel Fiyat Al`), sektöre özel hızlı önizleme şeridi (`.sector-strip`) ve 6 canlı müşteri çipi |
 | 3 | `#portfolyo` | `section section-alt` | 3 adet canlı gömülü QR Menü `iframe` vitrini, yükleniyor göstergesi, tam ekran modal & yeni sekme butonları |
+| 3A | `#qr-afisler` | `section` | QR kodlu dijital afiş örnekleri; Can Pide Buca afiş görseli HTML içine optimize biçimde gömülüdür |
 | 4 | `#iban-kartlari` | `section` | 7 adet canlı gömülü QR IBAN Kartı `iframe` vitrini, yükleniyor göstergesi, tam ekran modal & yeni sekme butonları |
 | 5 | `#nfc-demo` | `section section-alt` | Google Yorum, Instagram ve WhatsApp kartları için etkileşimli telefon ekranı simülatörü |
 | 6 | `#kendin-dene` | `section` | Kullanıcının kendi işletme adını yazıp QR IBAN, Google Yorum veya QR Menü kartını gerçek QR koduyla anında gördüğü canlı stüdyo |
@@ -75,6 +76,9 @@ MT DIGITAL/
 1. **Bizim Dönerci Musa Usta:** `https://murotos.github.io/bizimdonercimusaustamenu/bizim-donerci-musa-usta-menu.html`
 2. **Enko'nun Yeri:** `https://murotos.github.io/enkomenu/enko-menu.html`
 3. **Can Pide Buca:** `https://murotos.github.io/canpidemenu/`
+
+### QR Kodlu Dijital Afişler (`#qr-afisler`)
+1. **Can Pide Buca — QR Menü Afişi:** Optimize görsel doğrudan HTML içine gömülüdür.
 
 ### QR IBAN Kartları (`#iban-kartlari`)
 1. **Tolga Doğan — QR IBAN Kartı:** `https://mtdigital35.github.io/tolgadoganiban/`

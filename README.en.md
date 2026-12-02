@@ -53,10 +53,11 @@ MT DIGITAL/
 
 | Order | Selector / ID | Class | Purpose |
 | :--- | :--- | :--- | :--- |
-| Top | `header.navbar` | Sticky Header | Geometric SVG logo, desktop nav (`6` links), `Teklif Al` CTA, and `#mobileDrawer` mobile menu |
+| Top | `header.navbar` | Sticky Header | Geometric SVG logo, desktop nav (`7` links), `Teklif Al` CTA, and `#mobileDrawer` mobile menu |
 | 1 | `section.hero` | `hero` | Hero headline, 3 primary CTAs, and 4 highlight stats (`%100`, `Tek Tık`, `5 Yıldız`, `7/24`) |
 | 2 | `#hizmetlerimiz` | `section` | 6 service cards (5 core services + `Tüm Hizmetler Tek Pakette — Özel Fiyat Al`), interactive sector strip (`.sector-strip`), and 6 live client jump chips |
 | 3 | `#portfolyo` | `section section-alt` | 3 live embedded QR Menu `iframe` previews with loading spinners, full-screen modal trigger, and external link |
+| 3A | `#qr-afisler` | `section` | QR-coded digital poster showcase featuring the optimized Can Pide Buca image embedded in `index.html` |
 | 4 | `#iban-kartlari` | `section` | 7 live embedded QR IBAN `iframe` previews with loading spinners, full-screen modal trigger, and external link |
 | 5 | `#nfc-demo` | `section section-alt` | Interactive NFC/QR smart card simulator (Google Review, Instagram, WhatsApp) |
 | 6 | `#kendin-dene` | `section` | Live custom card preview studio where visitors type their business name and preview a card with a real scannable SVG QR code |
@@ -75,6 +76,9 @@ MT DIGITAL/
 1. **Bizim Dönerci Musa Usta:** `https://murotos.github.io/bizimdonercimusaustamenu/bizim-donerci-musa-usta-menu.html`
 2. **Enko'nun Yeri:** `https://murotos.github.io/enkomenu/enko-menu.html`
 3. **Can Pide Buca:** `https://murotos.github.io/canpidemenu/`
+
+### QR-Coded Digital Posters (`#qr-afisler`)
+1. **Can Pide Buca — QR Menu Poster:** Optimized image embedded directly in the HTML.
 
 ### QR IBAN Cards (`#iban-kartlari`)
 1. **Tolga Doğan — QR IBAN Kartı:** `https://mtdigital35.github.io/tolgadoganiban/`

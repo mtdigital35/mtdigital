@@ -17,6 +17,7 @@
 - Bizim Dönerci Musa Usta (QR Menü): https://murotos.github.io/bizimdonercimusaustamenu/bizim-donerci-musa-usta-menu.html
 - Enko'nun Yeri (QR Menü): https://murotos.github.io/enkomenu/enko-menu.html
 - Can Pide Buca (QR Menü): https://murotos.github.io/canpidemenu/
+- Can Pide Buca (QR Kodlu Dijital Menü Afişi, görsel index.html içine gömülü)
 - Tolga Doğan (QR IBAN Kartı): https://mtdigital35.github.io/tolgadoganiban/
 - Perde Evi (QR IBAN Kartı): https://mtdigital35.github.io/perdeeviban/
 - Hero Gym (QR IBAN Kartı): https://mtdigital35.github.io/herogymiban/
