@@ -58,7 +58,7 @@ MT DIGITAL/
 | 2 | `#hizmetlerimiz` | `section` | 6 hizmet kartı (5 bireysel + `Tüm Hizmetler Tek Pakette — Özel Fiyat Al`), sektöre özel hızlı önizleme şeridi (`.sector-strip`) ve 6 canlı müşteri çipi |
 | 3 | `#portfolyo` | `section section-alt` | 3 adet canlı gömülü QR Menü `iframe` vitrini, yükleniyor göstergesi, tam ekran modal & yeni sekme butonları |
 | 3A | `#qr-afisler` | `section` | QR kodlu dijital afiş örnekleri; Can Pide Buca afiş görseli HTML içine optimize biçimde gömülüdür |
-| 4 | `#iban-kartlari` | `section` | 7 adet canlı gömülü QR IBAN Kartı `iframe` vitrini, yükleniyor göstergesi, tam ekran modal & yeni sekme butonları |
+| 4 | `#iban-kartlari` | `section` | 11 adet canlı gömülü QR IBAN Kartı `iframe` vitrini, yükleniyor göstergesi, tam ekran modal & yeni sekme butonları |
 | 5 | `#nfc-demo` | `section section-alt` | Google Yorum, Instagram ve WhatsApp kartları için etkileşimli telefon ekranı simülatörü |
 | 6 | `#kendin-dene` | `section` | Kullanıcının kendi işletme adını yazıp QR IBAN, Google Yorum veya QR Menü kartını gerçek QR koduyla anında gördüğü canlı stüdyo |
 | 7 | `#nasil-calisir` | `section section-alt` | 4 adımlı anahtar teslim kurulum süreci |
@@ -88,6 +88,10 @@ MT DIGITAL/
 5. **Sineklik Cam Balkon Dünyası — QR IBAN Kartı:** `https://mtdigital35.github.io/sineklikcambalkondunyasiiban/`
 6. **Emir Aktar Baharat — QR IBAN Kartı:** `https://mtdigital35.github.io/emiraktarbaharatiban/`
 7. **Studio Neo — QR IBAN Kartı:** `https://mtdigital35.github.io/studioneoiban/`
+8. **BATIEGE Dayanıklı Tüketim — QR IBAN Kartı:** `https://mtdigital35.github.io/batiegedayaniklituketimiban/`
+9. **Mehmet Koçero Hair Club — QR IBAN Kartı:** `https://mtdigital35.github.io/mehmetkocerohairclubiban/`
+10. **Didem Nails — QR IBAN Kartı:** `https://mtdigital35.github.io/didemnailsiban/`
+11. **Özmen Bazaar — QR IBAN Kartı:** `https://mtdigital35.github.io/ozmenbazaariban/`
 
 ---
 

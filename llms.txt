@@ -25,6 +25,10 @@
 - Sineklik Cam Balkon Dünyası (QR IBAN Kartı): https://mtdigital35.github.io/sineklikcambalkondunyasiiban/
 - Emir Aktar Baharat (QR IBAN Kartı): https://mtdigital35.github.io/emiraktarbaharatiban/
 - Studio Neo (QR IBAN Kartı): https://mtdigital35.github.io/studioneoiban/
+- BATIEGE Dayanıklı Tüketim (QR IBAN Kartı): https://mtdigital35.github.io/batiegedayaniklituketimiban/
+- Mehmet Koçero Hair Club (QR IBAN Kartı): https://mtdigital35.github.io/mehmetkocerohairclubiban/
+- Didem Nails (QR IBAN Kartı): https://mtdigital35.github.io/didemnailsiban/
+- Özmen Bazaar (QR IBAN Kartı): https://mtdigital35.github.io/ozmenbazaariban/
 
 ## İletişim / Contact
 - MT Digital: +90 533 694 02 51 (https://wa.me/905336940251)
