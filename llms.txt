@@ -8,6 +8,7 @@
 - **Özel Web Siteleri & HTML Sayfalar (Custom Business Websites):** Ömür boyu ücretsiz statik hosting altyapısına uygun, %100 mobil uyumlu özel HTML web siteleri.
 - **Google Yorum & Puan Kartları (NFC & QR Google Review Cards):** Google Haritalar üzerinde 5 yıldız yorum ve yerel arama görünürlüğü artışı sağlayan temassız kartlar.
 - **Instagram & WhatsApp NFC Kartları (Smart Social NFC Cards):** Tek dokunuşla Instagram profili açan ve numara kaydetmeden direkt WhatsApp sohbeti başlatan akıllı kartlar.
+- **QR Kodlu Dijital Afişler (QR-Coded Digital Posters):** Markaya özel afiş tasarımlarını taranabilir QR ile menü, iletişim veya kampanya sayfasına bağlar.
 
 ## Kapsam / Service Area
 - **Yerel Odak:** İzmir (Buca ve tüm ilçeler) ve Türkiye geneli esnaf, kafe, restoran, spor salonu, kuaför, klinik, mağaza ve tüm KOBİ'ler.
@@ -32,3 +33,4 @@
 
 ## İletişim / Contact
 - MT Digital: +90 533 694 02 51 (https://wa.me/905336940251)
+- Email: mtdigital35@hotmail.com

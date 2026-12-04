@@ -26,7 +26,8 @@ Bu depo, **MT Digital**'in resmi tanıtım, canlı portföy, etkileşimli demo v
 3. **Özel Web Siteleri & HTML Sayfalar:** İşletmeye özel kurumsal kimlikli, %100 mobil uyumlu, konum/sipariş odaklı web siteleri.
 4. **Google Yorum & Puan Kartları (NFC & QR):** Telefon yaklaştırıldığında veya QR okutulduğunda müşteriyi doğrudan Google Haritalar yorum ekranına yönlendiren kartlar.
 5. **Instagram & WhatsApp NFC/QR Kartları:** Tek dokunuşla Instagram profiline yönlendiren veya numara kaydettirmeden WhatsApp sohbeti başlatan akıllı kartlar.
-6. **Tüm Hizmetler Tek Pakette:** Tüm çözümlerin işletmeye özel toplu paket avantajıyla anahtar teslim kurulumu.
+6. **QR Kodlu Dijital Afişler:** İşletme, ürün veya kampanyayı taranabilir QR bağlantısıyla birleştiren markaya özel afiş tasarımları.
+7. **Tüm Hizmetler Tek Pakette:** Tüm çözümlerin işletmeye özel toplu paket avantajıyla anahtar teslim kurulumu.
 
 ---
 
@@ -55,7 +56,7 @@ MT DIGITAL/
 | :--- | :--- | :--- | :--- |
 | Üst | `header.navbar` | Sticky Header | SVG logo, masaüstü menü (`7` link), `Teklif Al` CTA ve `#mobileDrawer` mobil çekmece |
 | 1 | `section.hero` | `hero` | Ana başlık, 3 ana CTA butonu ve 4 istatistik kutusu (`%100`, `Tek Tık`, `5 Yıldız`, `7/24`) |
-| 2 | `#hizmetlerimiz` | `section` | 6 hizmet kartı (5 bireysel + `Tüm Hizmetler Tek Pakette — Özel Fiyat Al`), sektöre özel hızlı önizleme şeridi (`.sector-strip`) ve 6 canlı müşteri çipi |
+| 2 | `#hizmetlerimiz` | `section` | 7 hizmet kartı (6 bireysel + `Tüm Hizmetler Tek Pakette — Özel Fiyat Al`), sektöre özel hızlı önizleme şeridi (`.sector-strip`) ve 6 canlı müşteri çipi |
 | 3 | `#portfolyo` | `section section-alt` | 3 adet canlı gömülü QR Menü `iframe` vitrini, yükleniyor göstergesi, tam ekran modal & yeni sekme butonları |
 | 3A | `#qr-afisler` | `section` | QR kodlu dijital afiş örnekleri; Can Pide Buca afiş görseli HTML içine optimize biçimde gömülüdür |
 | 4 | `#iban-kartlari` | `section` | 11 adet canlı gömülü QR IBAN Kartı `iframe` vitrini, yükleniyor göstergesi, tam ekran modal & yeni sekme butonları |
@@ -97,7 +98,7 @@ MT DIGITAL/
 
 ## 6. İletişim Hatları
 
-* **MT Digital:** `0533 694 02 51` (`+905336940251` / `https://wa.me/905336940251`)
+* **MT Digital:** `0533 694 02 51` (`+905336940251` / `https://wa.me/905336940251`) · E-posta: `mtdigital35@hotmail.com`
 
 ---
 
@@ -125,7 +126,7 @@ MT DIGITAL/
 * **Varsayılan Açılış:** `currentLang` daima `'tr'` başlar; yalnızca URL'de `?lang=en` parametresi varsa İngilizce açılır.
 * `createQrMatrix(text)` & `renderQrSvg(containerEl, text)`: Harici API olmadan ISO/IEC 18004 Byte modunda **Versiyon 1–5 (ECC Seviye L)** QR matrisi üretir (GF(256) Reed-Solomon hata düzeltme, maske puanlama, BCH(15,5) format bitleri) ve `<svg>` olarak çizer.
 * `openFullPreview(url, name, kind)` / `closeFullPreview()`: Tam ekran proje önizleme modalını yönetir.
-* `selectServiceAndScroll(serviceKey)`, `selectPackageAndScroll(serviceKeys)`, `selectAllServicesAndScroll()`: Hizmet kartları, paketler, NFC demo ve stüdyodan gelen seçimleri `data-service-key` (`menu`, `iban`, `web`, `google`, `instagram`) üzerinden `#whatsappQuoteForm` onay kutularına senkronize eder ve `#iletisim` bölümüne kaydırır.
+* `selectServiceAndScroll(serviceKey)`, `selectPackageAndScroll(serviceKeys)`, `selectAllServicesAndScroll()`: Hizmet kartları, paketler, NFC demo ve stüdyodan gelen seçimleri `data-service-key` (`menu`, `iban`, `web`, `google`, `instagram`, `poster`) üzerinden `#whatsappQuoteForm` onay kutularına senkronize eder ve `#iletisim` bölümüne kaydırır.
 * `buildValidatedQuoteMessage()`: Seçili dile göre WhatsApp gönderimi ve "Mesajı Kopyala" butonunun paylaştığı doğrulama ve mesaj biçimlendirme yardımcısı.
 * `renderNfcPreview(modeKey, animateTap)`: `#nfc-demo` ekranını aktif dile göre günceller.
 * `renderStudioCard()` & `applySectorDemo(sectorKey, cardType)`: `#kendin-dene` canlı kartını ve gerçek `wa.me` QR kodunu aktif dile göre günceller.
@@ -144,7 +145,7 @@ Bu projede değişiklik yapacak bir geliştirici veya yapay zeka asistanı ayrı
 
 1. **Tek Dosya Yapısını Koru:** Kullanıcı aksini istemedikçe ayrı `.css`, `.js` veya build yapılandırma dosyaları oluşturmayın; tüm uygulama kodunu `index.html` içinde modüler yorum blokları altında tutun (`robots.txt` ve `llms.txt` hariç).
 2. **Mevcut İçeriği Bozma / Eksiltme:** Mevcut hizmetleri, müşteri projelerini, telefon numaralarını veya çalışan etkileşimleri silmeden genişletme yapın.
-3. **Üç Dil (`TR | EN | DE`) & Anahtar Sözleşmesini Koru:** Eklenen her yeni görünür metne `data-i18n` (veya `data-i18n-html` / `data-i18n-placeholder`) ekleyin ve karşılıklarını `i18nEn` ve `i18nDe` içine mutlaka yazın. Onay kutusu eşleştirmelerinde metin yerine `data-service-key` (`menu`, `iban`, `web`, `google`, `instagram`) kullanın. Site ilk açılışta daima `tr` başlamalıdır.
+3. **Üç Dil (`TR | EN | DE`) & Anahtar Sözleşmesini Koru:** Eklenen her yeni görünür metne `data-i18n` (veya `data-i18n-html` / `data-i18n-placeholder`) ekleyin ve karşılıklarını `i18nEn` ve `i18nDe` içine mutlaka yazın. Onay kutusu eşleştirmelerinde metin yerine `data-service-key` (`menu`, `iban`, `web`, `google`, `instagram`, `poster`) kullanın. Site ilk açılışta daima `tr` başlamalıdır.
 4. **QR Kapasite Sınırına Dikkat Et:** `createQrMatrix` Versiyon 1–5 ECC-L destekler (tek blok, en fazla **106 UTF-8 byte**). Dinamik QR URL'leri 102–106 byte sınırını aşmamalıdır.
 5. **Bölüm Arka Planlarını Koru:** Yeni `<section>` eklenirken komşu bölümlerle `section` / `section section-alt` sırasının bozulmamasına dikkat edin.
 6. **Gerçekçi Veri & ID Tekilliği:** Sahte müşteri yorumları veya çalışmayan örnek linkler eklemeyin; tüm `id` özniteliklerinin benzersiz olduğundan emin olun.

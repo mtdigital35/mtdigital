@@ -26,7 +26,8 @@ This repository contains the official showcase, live portfolio, interactive prod
 3. **Custom Business Websites & HTML Pages:** Brand-tailored, responsive websites focused on location, trust, and direct orders/contact.
 4. **Google Review & Rating Cards (NFC & QR):** Contactless NFC + backup QR cards that open the business's Google Maps review screen immediately.
 5. **Instagram & WhatsApp NFC/QR Cards:** Smart cards that launch the business's Instagram profile or start a WhatsApp chat without saving a phone number.
-6. **All-in-One Bundle Package:** Turnkey package combining all services at a bundled price.
+6. **QR-Coded Digital Posters:** Branded posters that connect a business, product, or campaign to a scannable QR destination.
+7. **All-in-One Bundle Package:** Turnkey package combining all services at a bundled price.
 
 ---
 
@@ -55,7 +56,7 @@ MT DIGITAL/
 | :--- | :--- | :--- | :--- |
 | Top | `header.navbar` | Sticky Header | Geometric SVG logo, desktop nav (`7` links), `Teklif Al` CTA, and `#mobileDrawer` mobile menu |
 | 1 | `section.hero` | `hero` | Hero headline, 3 primary CTAs, and 4 highlight stats (`%100`, `Tek Tık`, `5 Yıldız`, `7/24`) |
-| 2 | `#hizmetlerimiz` | `section` | 6 service cards (5 core services + `Tüm Hizmetler Tek Pakette — Özel Fiyat Al`), interactive sector strip (`.sector-strip`), and 6 live client jump chips |
+| 2 | `#hizmetlerimiz` | `section` | 7 service cards (6 core services + `Tüm Hizmetler Tek Pakette — Özel Fiyat Al`), interactive sector strip (`.sector-strip`), and 6 live client jump chips |
 | 3 | `#portfolyo` | `section section-alt` | 3 live embedded QR Menu `iframe` previews with loading spinners, full-screen modal trigger, and external link |
 | 3A | `#qr-afisler` | `section` | QR-coded digital poster showcase featuring the optimized Can Pide Buca image embedded in `index.html` |
 | 4 | `#iban-kartlari` | `section` | 11 live embedded QR IBAN `iframe` previews with loading spinners, full-screen modal trigger, and external link |
@@ -97,7 +98,7 @@ MT DIGITAL/
 
 ## 6. Contact Lines
 
-* **MT Digital:** `0533 694 02 51` (`+905336940251` / `https://wa.me/905336940251`)
+* **MT Digital:** `0533 694 02 51` (`+905336940251` / `https://wa.me/905336940251`) · Email: `mtdigital35@hotmail.com`
 
 ---
 
@@ -125,7 +126,7 @@ MT DIGITAL/
 * **Default Load Language:** Always initializes in `'tr'` after a visitor changes it to EN or DE; fresh page loads always start in Turkish. The German dictionary covers all localized text, HTML, placeholders, accessibility labels, dynamic previews, and WhatsApp messages.
 * `createQrMatrix(text)` & `renderQrSvg(containerEl, text)`: Implements ISO/IEC 18004 Byte mode for **Versions 1–5 (ECC Level L)** completely client-side (GF(256) Reed-Solomon ECC, 8-mask penalty scoring, BCH(15,5) format bits) and renders crisp `<svg>` QR codes with a white quiet zone.
 * `openFullPreview(url, name, kind)` / `closeFullPreview()`: Controls the full-screen project preview modal.
-* `selectServiceAndScroll(serviceKey)`, `selectPackageAndScroll(serviceKeys)`, `selectAllServicesAndScroll()`: Syncs service/package/demo/studio selections via stable `data-service-key` (`menu`, `iban`, `web`, `google`, `instagram`) into `#whatsappQuoteForm` checkboxes and smoothly scrolls to `#iletisim`.
+* `selectServiceAndScroll(serviceKey)`, `selectPackageAndScroll(serviceKeys)`, `selectAllServicesAndScroll()`: Syncs service/package/demo/studio selections via stable `data-service-key` (`menu`, `iban`, `web`, `google`, `instagram`, `poster`) into `#whatsappQuoteForm` checkboxes and smoothly scrolls to `#iletisim`.
 * `buildValidatedQuoteMessage()`: Shared validation and language-aware WhatsApp message formatter used by both form submission and `#copyQuoteBtn`.
 * `renderNfcPreview(modeKey, animateTap)`: Drives the interactive `#nfc-demo` phone simulator in the active language.
 * `renderStudioCard()` & `applySectorDemo(sectorKey, cardType)`: Drives the `#kendin-dene` live custom card studio and generates real `wa.me` QR codes.
@@ -144,7 +145,7 @@ Anyone (human or AI) modifying this repository must also follow these rules:
 
 1. **Preserve the Single-File Core:** Do not split CSS or JS out of `index.html` or introduce build pipelines unless explicitly requested (`robots.txt` and `llms.txt` are standalone crawler helper files only).
 2. **Non-Destructive Changes:** Never delete existing services, live portfolio embeds, phone lines, or working interactive features unless instructed.
-3. **Preserve Multilingual (`TR | EN | DE`) Coverage & Service Keys:** Tag every new visible string with `data-i18n` (or `data-i18n-html` / `data-i18n-placeholder`) and add its English and German translations to `i18nEn` and `i18nDe`. Always match form checkboxes using `data-service-key` (`menu`, `iban`, `web`, `google`, `instagram`). The initial language on load must remain `tr`.
+3. **Preserve Multilingual (`TR | EN | DE`) Coverage & Service Keys:** Tag every new visible string with `data-i18n` (or `data-i18n-html` / `data-i18n-placeholder`) and add its English and German translations to `i18nEn` and `i18nDe`. Always match form checkboxes using `data-service-key` (`menu`, `iban`, `web`, `google`, `instagram`, `poster`). The initial language on load must remain `tr`.
 4. **Respect the QR Payload Limit:** `createQrMatrix` supports Versions 1–5 ECC-L (single block, maximum **106 UTF-8 bytes**). Keep dynamic QR URLs within ~102–106 bytes.
 5. **Maintain Alternating Section Backgrounds:** When adding or reordering `<section>` blocks, keep `section` and `section section-alt` alternating cleanly.
 6. **No Fabricated Claims & Unique IDs:** Never invent fake customer testimonials or dead external links, and ensure every HTML `id` remains unique.

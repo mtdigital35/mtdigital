@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MT Digital | QR Menü, QR IBAN Kartı, Özel Web Tasarım & NFC/QR Kart Çözümleri — İzmir & Türkiye</title>
     <meta name="description" content="İzmir ve Türkiye genelindeki işletmeler ve global markalar için ışık hızında QR kodlu HTML menüler, tek tıkla kopyalanabilir QR IBAN kartları, özel web siteleri, Google Yorum, Instagram ve WhatsApp NFC/QR çözümleri.">
-    <meta name="keywords" content="QR menü, QR menü İzmir, dijital menü, QR IBAN kartı, NFC Google Yorum kartı, Instagram NFC kartı, WhatsApp NFC kartı, özel web tasarım İzmir, restoran QR menü, kafe dijital menü, HTML digital menu, QR IBAN payment card, NFC Google review card, custom HTML website design, contactless restaurant menu">
+    <meta name="keywords" content="QR menü, QR menü İzmir, dijital menü, QR IBAN kartı, QR kodlu dijital afiş, QR menü afişi, NFC Google Yorum kartı, Instagram NFC kartı, WhatsApp NFC kartı, özel web tasarım İzmir, restoran QR menü, kafe dijital menü, HTML digital menu, QR IBAN payment card, QR-coded digital poster, NFC Google review card, custom HTML website design, contactless restaurant menu">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="MT Digital">
     <meta name="geo.region" content="TR-35">
@@ -48,6 +48,7 @@
           ],
           "availableLanguage": ["Turkish", "English", "German"],
           "telephone": "+905336940251",
+          "email": "mtdigital35@hotmail.com",
           "serviceType": [
             "QR Kodlu Dijital Menü",
             "Digital QR Menu",
@@ -57,7 +58,8 @@
             "Custom HTML Website Design",
             "Google Yorum NFC ve QR Kartı",
             "NFC Google Review Card",
-            "Instagram ve WhatsApp NFC Kartı"
+            "Instagram ve WhatsApp NFC Kartı",
+            "QR Kodlu Dijital Afiş / QR-Coded Digital Poster"
           ],
           "hasOfferCatalog": {
             "@type": "OfferCatalog",
@@ -67,7 +69,8 @@
               { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "QR IBAN Kartı / One-Tap Copy QR IBAN Card" } },
               { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Özel Tasarım İşletme Web Sitesi / Custom Business Website" } },
               { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Google Yorum NFC & QR Kartı / NFC Google Review Card" } },
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Instagram & WhatsApp NFC Kartı / Smart Social NFC Card" } }
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Instagram & WhatsApp NFC Kartı / Smart Social NFC Card" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "QR Kodlu Dijital Afiş / QR-Coded Digital Poster" } }
             ]
           }
         },
@@ -1157,6 +1160,29 @@
             margin-bottom: 1rem;
         }
 
+        .email-contact {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+            width: fit-content;
+            max-width: 100%;
+            margin: -0.55rem 0 1rem;
+            color: #67e8f9;
+            font-size: 0.86rem;
+            overflow-wrap: anywhere;
+            transition: color 0.2s ease;
+        }
+
+        .email-contact:hover {
+            color: #c084fc;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .email-contact svg {
+            flex: 0 0 16px;
+        }
+
         .phone-btns {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -1500,7 +1526,7 @@
         }
 
         /* =====================================================================
-           HİZMET KARTI AKSİYONU & 6. KART (TÜM HİZMETLER TEK PAKETTE)
+           HİZMET KARTI AKSİYONU & PAKET KARTI
            ===================================================================== */
         .service-cta {
             margin-top: 1rem;
@@ -2577,13 +2603,117 @@
         }
 
         @media (max-width: 480px) {
+            .navbar-inner {
+                height: 68px;
+                gap: 0.45rem;
+            }
+            .brand {
+                min-width: 0;
+                flex-shrink: 1;
+                gap: 0.45rem;
+            }
+            .brand-logo-wrap {
+                width: 38px;
+                height: 38px;
+                flex: 0 0 38px;
+            }
+            .brand-logo-wrap svg {
+                width: 36px;
+                height: 36px;
+            }
+            .brand-title {
+                font-size: 1rem;
+                letter-spacing: 0.025em;
+                white-space: nowrap;
+            }
+            .brand-sub {
+                font-size: 0.56rem;
+                letter-spacing: 0.06em;
+                text-transform: none;
+                white-space: nowrap;
+            }
+            .nav-actions {
+                flex-shrink: 0;
+                gap: 0.35rem;
+            }
             .nav-actions .btn-primary {
-                padding: 0.65rem 0.9rem;
-                font-size: 0.82rem;
+                padding: 0.5rem 0.62rem;
+                gap: 0.3rem;
+                border-radius: 10px;
+                font-size: 0.74rem;
+                white-space: nowrap;
+            }
+            .nav-actions .btn-primary svg {
+                width: 13px;
+                height: 13px;
+            }
+            .mobile-menu-btn {
+                width: 40px;
+                height: 40px;
+            }
+            #langSwitcher {
+                display: none;
+            }
+            .mobile-lang-switcher {
+                display: flex;
+                width: fit-content;
+                margin: 0 0 1rem auto;
             }
             .lang-btn {
-                padding: 0.32rem 0.46rem;
-                font-size: 0.7rem;
+                padding: 0.28rem 0.36rem;
+                font-size: 0.65rem;
+            }
+        }
+
+        @media (max-width: 360px) {
+            .container {
+                padding-left: 0.65rem;
+                padding-right: 0.65rem;
+            }
+            .navbar-inner {
+                gap: 0.25rem;
+            }
+            .brand {
+                gap: 0.3rem;
+            }
+            .brand-logo-wrap {
+                width: 32px;
+                height: 32px;
+                flex-basis: 32px;
+            }
+            .brand-logo-wrap svg {
+                width: 32px;
+                height: 32px;
+            }
+            .brand-title {
+                font-size: 0.88rem;
+                letter-spacing: 0.015em;
+            }
+            .brand-sub {
+                font-size: 0.47rem;
+                letter-spacing: 0.04em;
+            }
+            .nav-actions {
+                gap: 0.2rem;
+            }
+            .nav-actions .btn-primary {
+                padding: 0.48rem 0.46rem;
+                font-size: 0.68rem;
+            }
+            .nav-actions .btn-primary svg {
+                display: none;
+            }
+            .mobile-menu-btn {
+                width: 36px;
+                height: 36px;
+            }
+            .lang-switcher {
+                padding: 2px;
+                gap: 0;
+            }
+            .lang-btn {
+                padding: 0.26rem 0.28rem;
+                font-size: 0.6rem;
             }
         }
     </style>
@@ -2617,7 +2747,7 @@
                 </div>
                 <div>
                     <div class="brand-title"><span class="cyan">MT</span> <span class="light">DIGITAL</span></div>
-                    <span class="brand-sub" data-i18n="brand.sub">Dijital Menü &amp; Çözümler</span>
+                    <span class="brand-sub" data-i18n="brand.sub">Dijital Çözümler</span>
                 </div>
             </a>
 
@@ -2657,6 +2787,11 @@
 
         <!-- Mobil Açılır Menü -->
         <div id="mobileDrawer" class="mobile-drawer" aria-hidden="true">
+            <div class="lang-switcher mobile-lang-switcher" role="group" aria-label="Dil Seçimi / Language Switcher">
+                <button type="button" class="lang-btn active" data-lang="tr" aria-pressed="true">TR</button>
+                <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+                <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+            </div>
             <a href="#hizmetlerimiz" class="mobile-nav-link" data-i18n="mnav.services">Hizmetlerimiz</a>
             <a href="#portfolyo" class="mobile-nav-link" data-i18n="mnav.menus">Ortaklarımız &amp; QR Menüler</a>
             <a href="#qr-afisler" class="mobile-nav-link" data-i18n="nav.posters">QR Afişler</a>
@@ -2857,6 +2992,30 @@
                         <li data-i18n="srv5.li2">✓ Direkt WhatsApp sipariş &amp; randevu</li>
                     </ul>
                     <button type="button" class="service-cta" onclick="selectServiceAndScroll('instagram')">
+                        <span data-i18n="srv.btn">Bu Hizmet İçin Teklif Al</span>
+                        <span>→</span>
+                    </button>
+                </div>
+
+
+                <div class="glass-card service-card">
+                    <div>
+                        <div class="service-icon purple">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="4" y="3" width="16" height="18" rx="2"></rect>
+                                <path d="M8 7h8M8 11h4M8 15h2"></path>
+                                <rect x="15" y="13" width="2" height="2"></rect>
+                                <rect x="18" y="16" width="2" height="2"></rect>
+                            </svg>
+                        </div>
+                        <h3 data-i18n="srv7.title">QR Kodlu Dijital Afişler</h3>
+                        <p data-i18n="srv7.desc">İşletme, ürün veya kampanyanızı; menü, iletişim ya da tanıtım sayfanıza yönlendiren taranabilir QR kodla bir afişte buluşturuyoruz.</p>
+                    </div>
+                    <ul class="service-list">
+                        <li data-i18n="srv7.li1">✓ Markanıza özel afiş tasarımı ve QR yönlendirme</li>
+                        <li data-i18n="srv7.li2">✓ Menü, kampanya ve iletişim için tek tarama</li>
+                    </ul>
+                    <button type="button" class="service-cta" onclick="selectServiceAndScroll('poster')">
                         <span data-i18n="srv.btn">Bu Hizmet İçin Teklif Al</span>
                         <span>→</span>
                     </button>
@@ -3757,6 +3916,13 @@
                                 </button>
                             </div>
                             <div class="phone-number">0533 694 02 51</div>
+                            <a class="email-contact" href="mailto:mtdigital35@hotmail.com" aria-label="E-posta gönder: mtdigital35@hotmail.com">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                                    <path d="m3 7 9 6 9-6"></path>
+                                </svg>
+                                <span>mtdigital35@hotmail.com</span>
+                            </a>
                             <div class="phone-btns">
                                 <a href="tel:+905336940251" class="btn-call">
                                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -3814,6 +3980,15 @@
                                         <span class="service-option-text">
                                             <span data-i18n="cb.menuTitle">QR Kodlu HTML Menü</span>
                                             <span class="service-option-sub" data-i18n="cb.menuSub">Masaya özel hızlı menü</span>
+                                        </span>
+                                    </label>
+
+
+                                    <label class="service-option">
+                                        <input type="checkbox" name="selectedServices" data-service-key="poster" value="QR Kodlu Dijital Afiş">
+                                        <span class="service-option-text">
+                                            <span data-i18n="cb.posterTitle">QR Kodlu Dijital Afiş</span>
+                                            <span class="service-option-sub" data-i18n="cb.posterSub">Markaya özel tasarım ve QR yönlendirme</span>
                                         </span>
                                     </label>
 
@@ -3967,7 +4142,7 @@
                 desc: 'Take your business digital. Ultra-fast HTML QR menus, one-tap copy QR IBAN cards, custom HTML websites, and NFC/QR Google Review, Instagram & WhatsApp smart cards.'
             },
             text: {
-                'brand.sub': 'Digital Menu & Solutions',
+                'brand.sub': 'Digital Solutions',
                 'nav.services': 'Services',
                 'nav.posters': 'QR Posters',
                 'nav.packages': 'Packages',
@@ -4021,6 +4196,10 @@
                 'srv5.desc': 'Smart cards that grow your Instagram followers in one tap and start a direct WhatsApp chat without saving a phone number.',
                 'srv5.li1': '✓ Instant Instagram profile launch',
                 'srv5.li2': '✓ Direct WhatsApp orders & bookings',
+                'srv7.title': 'QR-Coded Digital Posters',
+                'srv7.desc': 'Custom-designed posters pair your business, product, or campaign with a scannable QR code that opens your menu, contact, or promotional page.',
+                'srv7.li1': '✓ Branded poster design with QR destination',
+                'srv7.li2': '✓ One scan for menus, offers, and contact',
                 'srv6.ribbon': 'BEST VALUE',
                 'srv6.title': 'All Services in One Bundle — Get Special Pricing',
                 'srv6.desc': 'Launch your QR Menu, QR IBAN Card, Custom Website, Google Review, and Instagram/WhatsApp NFC solutions together with an exclusive bundle discount.',
@@ -4053,6 +4232,8 @@
                 'poster.kicker': 'QR-Coded Digital Menu Poster',
                 'poster.client': 'Can Pide Buca — QR Menu Poster',
                 'poster.caption': 'A poster designed for Can Pide Buca that invites customers to scan the QR code on the table and open the digital menu.',
+                'cb.posterTitle': 'QR-Coded Digital Poster',
+                'cb.posterSub': 'Branded design with a QR destination',
                 'btn.fullPreview': 'Full Screen Preview',
                 'btn.newTab': 'Open in New Tab ↗',
                 'iban.tag': 'One-Tap Bank Transfers',
@@ -4236,7 +4417,7 @@
                 desc: 'Digitalisieren Sie Ihr Unternehmen: schnelle HTML-QR-Menüs, QR-IBAN-Karten mit Ein-Klick-Kopierfunktion, individuelle Websites sowie NFC/QR-Karten für Google-Bewertungen, Instagram und WhatsApp.'
             },
             text: {
-                'brand.sub': 'Digitale Menüs & Lösungen', 'nav.services': 'Leistungen', 'nav.packages': 'Pakete', 'nav.faq': 'FAQ', 'nav.contact': 'Kontakt', 'nav.cta': 'Angebot anfordern',
+                'brand.sub': 'Digitale Lösungen', 'nav.services': 'Leistungen', 'nav.packages': 'Pakete', 'nav.faq': 'FAQ', 'nav.contact': 'Kontakt', 'nav.cta': 'Angebot anfordern',
                 'nav.posters': 'QR-Poster', 'mnav.services': 'Leistungen', 'mnav.menus': 'Partner & QR-Menüs', 'mnav.iban': 'QR-IBAN-Karten', 'mnav.nfc': 'NFC- & Google-Bewertungsdemo', 'mnav.studio': 'Mit Ihrem Unternehmensnamen testen', 'mnav.packages': 'Pakete', 'mnav.faq': 'Häufige Fragen', 'mnav.why': 'Warum MT Digital?', 'mnav.contact': 'Kontakt & Angebotsformular',
                 'hero.pill': 'Digitale Infrastruktur der nächsten Generation für Unternehmen', 'hero.cta1': 'Unsere Arbeit ansehen', 'hero.cta2': 'QR-IBAN-Karten ansehen', 'hero.cta3': 'Jetzt Angebot erstellen',
                 'stat1.val': '100 %', 'stat1.lbl': 'Schnelles, mobiloptimiertes HTML', 'stat2.val': '1 Klick', 'stat2.lbl': 'QR-IBAN kopieren', 'stat3.val': '5 Sterne', 'stat3.lbl': 'Mehr Google-Bewertungen', 'stat4.val': '24/7', 'stat4.lbl': 'Technischer Support rund um die Uhr',
@@ -4246,6 +4427,7 @@
                 'srv3.ribbon': 'INDIVIDUELLES DESIGN', 'srv3.title': 'Individuelle Websites & HTML-Seiten', 'srv3.desc': 'Wir erstellen markengerechte, mobiloptimierte Websites, die bei Google gefunden werden und Bestellungen sowie Anfragen erleichtern.', 'srv3.li1': '✓ Für Smartphone und Tablet optimiert', 'srv3.li2': '✓ Wegbeschreibung und Bestellung mit einem Klick',
                 'srv4.title': 'Google-Bewertungskarten', 'srv4.desc': 'Durch Antippen der Karte oder Scannen des QR-Codes gelangen Kunden direkt zu Ihrer Bewertungsseite auf Google Maps.', 'srv4.li1': '✓ Mehr 5-Sterne-Bewertungen', 'srv4.li2': '✓ Kontaktlose NFC- und QR-Technologie',
                 'srv5.title': 'Instagram- & WhatsApp-NFC-Karten', 'srv5.desc': 'Smarte Karten, die neue Instagram-Follower gewinnen und WhatsApp-Chats ohne gespeicherte Telefonnummer starten.', 'srv5.li1': '✓ Direkt zum Instagram-Profil', 'srv5.li2': '✓ WhatsApp-Bestellungen und Terminbuchungen',
+                'srv7.title': 'Digitale QR-Poster', 'srv7.desc': 'Individuell gestaltete Poster verbinden Ihr Unternehmen, Produkt oder Ihre Kampagne mit einem QR-Code zu Menü, Kontakt oder Angebotsseite.', 'srv7.li1': '✓ Markengerechtes Poster mit QR-Ziel', 'srv7.li2': '✓ Ein Scan für Menü, Angebote und Kontakt',
                 'srv6.ribbon': 'BESTES ANGEBOT', 'srv6.title': 'Alle Leistungen im Paket – zum Vorteilspreis', 'srv6.btn': 'Paketpreis anfragen →',
                 'sector.title': 'Für diese Branchen (anklicken und Vorschau ansehen)', 'sector.cafe': 'Restaurants & Cafés', 'sector.kebab': 'Döner & Pide', 'sector.salon': 'Friseursalons & Barbiere', 'sector.carwash': 'Autowäsche & Pflege', 'sector.gym': 'Fitnessstudios', 'sector.boutique': 'Boutiquen & Einzelhandel', 'sector.clinic': 'Kliniken & Apotheken', 'sector.bakery': 'Bäckereien & Konditoreien',
                 'clients.label': 'Unternehmen mit unseren Lösungen:', 'port.tag': 'Live-Kundenprojekte', 'port.title': 'Partner & Live-Beispiele (QR-Menüs)', 'port.kicker': 'Digitales HTML-QR-Menü', 'status.live': 'Live', 'loader.menu': 'Live-Menü wird geladen …', 'loader.iban': 'IBAN-Karte wird geladen …', 'btn.fullPreview': 'Vollbildvorschau', 'btn.newTab': 'In neuem Tab öffnen ↗',
@@ -4263,6 +4445,7 @@
                 'port2.desc': 'Individuelles HTML-QR-Menü für Enko’nun Yeri. Testen Sie das Live-Menü direkt in der Vorschau.',
                 'port3.desc': 'Individuelles HTML-QR-Menü für Can Pide Buca. Entdecken Sie Pide- und Grillgerichte direkt im Vorschaufenster.',
                 'poster.tag': 'Digitales QR-Poster', 'poster.title': 'Beispiele für digitale QR-Poster', 'poster.desc': 'Entdecken Sie digitale QR-Poster für Unternehmen. Unser erstes Beispiel wurde für Can Pide Buca erstellt.', 'poster.kicker': 'Digitales QR-Menüposter', 'poster.client': 'Can Pide Buca — QR-Menüposter', 'poster.caption': 'Ein Poster für Can Pide Buca, das Kunden einlädt, den QR-Code auf dem Tisch zu scannen und das digitale Menü zu öffnen.',
+                'cb.posterTitle': 'Digitales QR-Poster', 'cb.posterSub': 'Markengerechtes Design mit QR-Ziel',
                 'iban.desc': 'Kunden scannen den QR-Code am Tisch oder an der Kasse, öffnen Ihre HTML-Zahlungsseite und kopieren IBAN sowie Empfängername fehlerfrei.',
                 'iban1.title': 'Tolga Doğan — QR-IBAN-Karte', 'iban1.desc': 'HTML-QR-IBAN-Karte für Tolga Doğan mit Kopierfunktion per Fingertipp. Testen Sie IBAN und Empfängername direkt im Live-Fenster.',
                 'iban2.title': 'Perde Evi — QR-IBAN-Karte', 'iban2.desc': 'Individuelle QR-IBAN-Karte für Perde Evi. Testen Sie die Live-Zahlungsseite für schnelle und fehlerfreie Überweisungen.',
@@ -4407,17 +4590,19 @@
                 iban: 'QR IBAN Kartı (Tek Tıkla Kopyalanabilir HTML)',
                 web: 'Özel Tasarım İşletme Web Sitesi',
                 google: 'Google Yorum Kartları (NFC & QR)',
-                instagram: 'Instagram & WhatsApp NFC/QR Kartları'
+                instagram: 'Instagram & WhatsApp NFC/QR Kartları',
+                poster: 'QR Kodlu Dijital Afiş'
             },
             en: {
                 menu: 'HTML QR Digital Menu',
                 iban: 'QR IBAN Card (One-Tap Copy HTML)',
                 web: 'Custom Business Website Design',
                 google: 'Google Review Cards (NFC & QR)',
-                instagram: 'Instagram & WhatsApp NFC/QR Cards'
+                instagram: 'Instagram & WhatsApp NFC/QR Cards',
+                poster: 'QR-Coded Digital Poster'
             }
         };
-        checkboxServiceLabels.de = { menu: 'Digitales HTML-QR-Menü', iban: 'QR-IBAN-Karte (IBAN per Fingertipp kopieren)', web: 'Individuelle Unternehmenswebsite', google: 'Google-Bewertungskarten (NFC & QR)', instagram: 'Instagram- & WhatsApp-NFC/QR-Karten' };
+        checkboxServiceLabels.de = { menu: 'Digitales HTML-QR-Menü', iban: 'QR-IBAN-Karte (IBAN per Fingertipp kopieren)', web: 'Individuelle Unternehmenswebsite', google: 'Google-Bewertungskarten (NFC & QR)', instagram: 'Instagram- & WhatsApp-NFC/QR-Karten', poster: 'Digitales QR-Poster' };
 
         // Güncel yılı alt bilgiye yazdırır
         document.getElementById('currentYear').textContent = new Date().getFullYear();
