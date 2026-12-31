@@ -2717,6 +2717,16 @@
             }
         }
     </style>
+    <style>
+        /* === Daha Fazla Göster sistemi (Portföy + IBAN) === */
+        .is-hidden-card { display: none !important; }
+        .show-more-wrap { text-align: center; margin-top: 2.25rem; position: relative; z-index: 5; }
+        .btn-show-more { position: relative; z-index: 6; pointer-events: auto !important; }
+        .btn-show-more { padding: 0.85rem 2.1rem; border-radius: 999px; background: rgba(168, 85, 247, 0.16); border: 1px solid rgba(168, 85, 247, 0.5); color: #e9d5ff; font-size: 0.92rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; transition: all 0.25s ease; font-family: inherit; }
+        .btn-show-more:hover { background: rgba(168, 85, 247, 0.3); transform: translateY(-2px); box-shadow: 0 10px 25px rgba(168, 85, 247, 0.25); }
+        .btn-show-more .show-more-count { opacity: 0.75; font-weight: 600; font-size: 0.82rem; }
+    </style>
+    <noscript><style>.is-hidden-card { display: block !important; } .show-more-wrap { display: none !important; }</style></noscript>
 </head>
 <body>
 
@@ -3076,11 +3086,11 @@
                 <span class="section-tag purple" data-i18n="port.tag">Canlı Müşteri Projelerimiz</span>
                 <h2 class="section-title" data-i18n="port.title">Canlı QR Menü ve Restoran Sipariş Projelerimiz</h2>
                 <p class="section-desc" data-i18n="port.desc">
-                    Canlı QR menü ve restoran sipariş deneyimlerini aşağıdaki pencerelerde inceleyebilir, tam ekran önizleyebilir veya yeni sekmede açabilirsiniz.
+                    Canlı QR menü, restoran sipariş, WhatsApp sipariş ve uygulama kartı deneyimlerini aşağıdaki pencerelerde inceleyebilir, tam ekran önizleyebilir veya yeni sekmede açabilirsiniz.
                 </p>
             </div>
 
-            <div class="portfolio-grid">
+            <div class="portfolio-grid" id="portfolioGrid">
                 <article class="glass-card project-card">
                     <div class="project-head">
                         <div>
@@ -3234,7 +3244,7 @@
                     </div>
                 </article>
 
-                <article class="glass-card project-card">
+                <article class="glass-card project-card is-hidden-card">
                     <div class="project-head">
                         <div>
                             <span class="project-kicker purple" data-i18n="port.kicker">QR Kodlu HTML Dijital Menü</span>
@@ -3268,7 +3278,7 @@
                     </div>
                 </article>
 
-                <article class="glass-card project-card">
+                <article class="glass-card project-card is-hidden-card">
                     <div class="project-head">
                         <div>
                             <span class="project-kicker" data-i18n="port5.kicker">Dijital Menü &amp; Online Sipariş</span>
@@ -3301,7 +3311,29 @@
                         <a href="https://mtdigital35.github.io/ankaradonercisiramazanusta/" target="_blank" rel="noopener noreferrer" class="btn-ext"><span data-i18n="btn.newTab">Yeni Sekmede Aç ↗</span></a>
                     </div>
                 </article>
+                <!-- YENİ: ANKARA DÖNERCİSİ — WHATSAPP SİPARİŞ KARTI -->
+                <article class="glass-card project-card is-hidden-card">
+                    <div class="project-head"><div><span class="project-kicker purple" data-i18n="port6.kicker">WhatsApp Sipariş Kartı</span><h3 class="project-title">Ankara Dönercisi — WhatsApp Sipariş Kartı</h3></div><span class="status-pill"><span class="status-dot"></span><span data-i18n="status.live">Canlı Yayın</span></span></div>
+                    <div class="device-frame purple-border"><div class="device-topbar"><div class="traffic-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div><span class="device-url">ankaradonercisiwhatsapp</span><span>WA</span></div><div class="device-screen-wrap"><div class="iframe-loader"><span class="loader-spinner"></span><span data-i18n="loader.whatsapp">WhatsApp Kartı Yükleniyor...</span></div><iframe src="https://mtdigital35.github.io/ankaradonercisiwhatsapp/" title="Ankara Dönercisi — WhatsApp Sipariş Kartı" loading="lazy" class="device-iframe"></iframe></div></div>
+                    <p class="project-desc" data-i18n="port6.desc">Ankara Dönercisi Ramazan Usta için hazırlanan WhatsApp sipariş kartı. Müşteriler hazır mesajla siparişini saniyeler içinde iletir; canlı kartı pencere içinde önizleyin.</p>
+                    <div class="project-actions"><button type="button" onclick="openFullPreview('https://mtdigital35.github.io/ankaradonercisiwhatsapp/', 'Ankara Dönercisi', 'whatsapp')" class="btn-preview purple"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><span data-i18n="btn.fullPreview">Tam Ekran Önizle</span></button><a href="https://mtdigital35.github.io/ankaradonercisiwhatsapp/" target="_blank" rel="noopener noreferrer" class="btn-ext"><span data-i18n="btn.newTab">Yeni Sekmede Aç ↗</span></a></div>
+                </article>
+                <!-- YENİ: ANKARA DÖNERCİSİ — QMOVE UYGULAMA KARTI -->
+                <article class="glass-card project-card is-hidden-card">
+                    <div class="project-head"><div><span class="project-kicker" data-i18n="port7.kicker">QMOVE Uygulama İndirme Kartı</span><h3 class="project-title">Ankara Dönercisi — QMOVE Uygulama Kartı</h3></div><span class="status-pill"><span class="status-dot"></span><span data-i18n="status.live">Canlı Yayın</span></span></div>
+                    <div class="device-frame"><div class="device-topbar"><div class="traffic-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div><span class="device-url">ankaradonercisiqmove</span><span>QMOVE</span></div><div class="device-screen-wrap"><div class="iframe-loader"><span class="loader-spinner"></span><span data-i18n="loader.qmove">QMOVE Kartı Yükleniyor...</span></div><iframe src="https://mtdigital35.github.io/ankaradonercisiqmove/" title="Ankara Dönercisi — QMOVE Uygulama Kartı" loading="lazy" class="device-iframe"></iframe></div></div>
+                    <p class="project-desc" data-i18n="port7.desc">Ankara Dönercisi için hazırlanan QMOVE uygulama indirme kartı. Müşteriler uygulamayı Google Play üzerinden indirir, adresi tek dokunuşla kopyalar; canlı kartı pencere içinde önizleyin.</p>
+                    <div class="project-actions"><button type="button" onclick="openFullPreview('https://mtdigital35.github.io/ankaradonercisiqmove/', 'Ankara Dönercisi', 'qmove')" class="btn-preview"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><span data-i18n="btn.fullPreview">Tam Ekran Önizle</span></button><a href="https://mtdigital35.github.io/ankaradonercisiqmove/" target="_blank" rel="noopener noreferrer" class="btn-ext"><span data-i18n="btn.newTab">Yeni Sekmede Aç ↗</span></a></div>
+                </article>
+                <!-- YENİ: TOLGA & ARMINA — ÖZEL WEB SİTESİ -->
+                <article class="glass-card project-card is-hidden-card">
+                    <div class="project-head"><div><span class="project-kicker purple" data-i18n="port8.kicker">Özel Tasarım Web Sitesi</span><h3 class="project-title">Tolga &amp; Armina — Özel Web Sitesi</h3></div><span class="status-pill"><span class="status-dot"></span><span data-i18n="status.live">Canlı Yayın</span></span></div>
+                    <div class="device-frame purple-border"><div class="device-topbar"><div class="traffic-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div><span class="device-url">arminatolga</span><span>WEB</span></div><div class="device-screen-wrap"><div class="iframe-loader"><span class="loader-spinner"></span><span data-i18n="loader.site">Web Sitesi Yükleniyor...</span></div><iframe src="https://mtdigital35.github.io/arminatolga/" title="Tolga &amp; Armina — Özel Web Sitesi" loading="lazy" class="device-iframe"></iframe></div></div>
+                    <p class="project-desc" data-i18n="port8.desc">Tolga &amp; Armina için hazırlanan özel tasarım hikâye ve anı web sitesi. Canlı siteyi pencere içinde önizleyin.</p>
+                    <div class="project-actions"><button type="button" onclick="openFullPreview('https://mtdigital35.github.io/arminatolga/', 'Tolga &amp; Armina', 'site')" class="btn-preview purple"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><span data-i18n="btn.fullPreview">Tam Ekran Önizle</span></button><a href="https://mtdigital35.github.io/arminatolga/" target="_blank" rel="noopener noreferrer" class="btn-ext"><span data-i18n="btn.newTab">Yeni Sekmede Aç ↗</span></a></div>
+                </article>
             </div>
+            <div class="show-more-wrap"><button type="button" class="btn-show-more" data-showmore-btn="portfolioGrid" aria-expanded="false"><span class="show-more-label" data-i18n="btn.showMore">Daha Fazla Göster</span><span class="show-more-count" data-showmore-count></span></button></div>
         </div>
     </section>
 
@@ -3338,7 +3370,7 @@
                 </p>
             </div>
 
-            <div class="iban-showcase-grid">
+            <div class="iban-showcase-grid" id="ibanGrid">
                 <!-- IBAN PROJESİ 1: TOLGA DOĞAN — QR IBAN KARTI -->
                 <article class="glass-card project-card">
                     <div class="project-head">
@@ -3495,25 +3527,25 @@
                     </div>
                 </article>
                 <!-- IBAN PROJELERİ 4–7: BUGÜN HAZIRLANAN QR IBAN KARTLARI -->
-                <article class="glass-card project-card">
+                <article class="glass-card project-card is-hidden-card">
                     <div class="project-head"><div><span class="project-kicker purple" data-i18n="iban.kicker">QR Kodlu HTML IBAN Kartı</span><h3 class="project-title" data-i18n="iban4.title">Ata Midye — QR IBAN Kartı</h3></div><span class="status-pill"><span class="status-dot"></span><span data-i18n="status.live">Canlı Yayın</span></span></div>
                     <div class="device-frame purple-border"><div class="device-topbar"><div class="traffic-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div><span class="device-url">atamidyeiban</span><span>IBAN</span></div><div class="device-screen-wrap"><div class="iframe-loader"><span class="loader-spinner"></span><span data-i18n="loader.iban">IBAN Kartı Yükleniyor...</span></div><iframe src="https://mtdigital35.github.io/atamidyeiban/" title="Ata Midye — QR IBAN Kartı" loading="lazy" class="device-iframe"></iframe></div></div>
                     <p class="project-desc" data-i18n="iban4.desc">Ata Midye için hazırlanan tek dokunuşla kopyalanabilir QR IBAN Kartı. Canlı ödeme sayfasını önizleyin.</p>
                     <div class="project-actions"><button type="button" onclick="openFullPreview('https://mtdigital35.github.io/atamidyeiban/', 'Ata Midye', 'iban')" class="btn-preview purple"><span data-i18n="btn.fullPreview">Tam Ekran Önizle</span></button><a href="https://mtdigital35.github.io/atamidyeiban/" target="_blank" rel="noopener noreferrer" class="btn-ext"><span data-i18n="btn.newTab">Yeni Sekmede Aç ↗</span></a></div>
                 </article>
-                <article class="glass-card project-card">
+                <article class="glass-card project-card is-hidden-card">
                     <div class="project-head"><div><span class="project-kicker" data-i18n="iban.kicker">QR Kodlu HTML IBAN Kartı</span><h3 class="project-title" data-i18n="iban5.title">Sineklik Cam Balkon Dünyası — QR IBAN Kartı</h3></div><span class="status-pill"><span class="status-dot"></span><span data-i18n="status.live">Canlı Yayın</span></span></div>
                     <div class="device-frame"><div class="device-topbar"><div class="traffic-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div><span class="device-url">sineklikcambalkondunyasiiban</span><span>IBAN</span></div><div class="device-screen-wrap"><div class="iframe-loader"><span class="loader-spinner"></span><span data-i18n="loader.iban">IBAN Kartı Yükleniyor...</span></div><iframe src="https://mtdigital35.github.io/sineklikcambalkondunyasiiban/" title="Sineklik Cam Balkon Dünyası — QR IBAN Kartı" loading="lazy" class="device-iframe"></iframe></div></div>
                     <p class="project-desc" data-i18n="iban5.desc">Sineklik Cam Balkon Dünyası için hazırlanan QR IBAN Kartı. Canlı ödeme sayfasını önizleyin.</p>
                     <div class="project-actions"><button type="button" onclick="openFullPreview('https://mtdigital35.github.io/sineklikcambalkondunyasiiban/', 'Sineklik Cam Balkon Dünyası', 'iban')" class="btn-preview"><span data-i18n="btn.fullPreview">Tam Ekran Önizle</span></button><a href="https://mtdigital35.github.io/sineklikcambalkondunyasiiban/" target="_blank" rel="noopener noreferrer" class="btn-ext"><span data-i18n="btn.newTab">Yeni Sekmede Aç ↗</span></a></div>
                 </article>
-                <article class="glass-card project-card">
+                <article class="glass-card project-card is-hidden-card">
                     <div class="project-head"><div><span class="project-kicker purple" data-i18n="iban.kicker">QR Kodlu HTML IBAN Kartı</span><h3 class="project-title" data-i18n="iban6.title">Emir Aktar Baharat — QR IBAN Kartı</h3></div><span class="status-pill"><span class="status-dot"></span><span data-i18n="status.live">Canlı Yayın</span></span></div>
                     <div class="device-frame purple-border"><div class="device-topbar"><div class="traffic-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div><span class="device-url">emiraktarbaharatiban</span><span>IBAN</span></div><div class="device-screen-wrap"><div class="iframe-loader"><span class="loader-spinner"></span><span data-i18n="loader.iban">IBAN Kartı Yükleniyor...</span></div><iframe src="https://mtdigital35.github.io/emiraktarbaharatiban/" title="Emir Aktar Baharat — QR IBAN Kartı" loading="lazy" class="device-iframe"></iframe></div></div>
                     <p class="project-desc" data-i18n="iban6.desc">Emir Aktar Baharat için hazırlanan tek dokunuşla kopyalanabilir QR IBAN Kartı. Canlı ödeme sayfasını önizleyin.</p>
                     <div class="project-actions"><button type="button" onclick="openFullPreview('https://mtdigital35.github.io/emiraktarbaharatiban/', 'Emir Aktar Baharat', 'iban')" class="btn-preview purple"><span data-i18n="btn.fullPreview">Tam Ekran Önizle</span></button><a href="https://mtdigital35.github.io/emiraktarbaharatiban/" target="_blank" rel="noopener noreferrer" class="btn-ext"><span data-i18n="btn.newTab">Yeni Sekmede Aç ↗</span></a></div>
                 </article>
-                <article class="glass-card project-card">
+                <article class="glass-card project-card is-hidden-card">
                     <div class="project-head"><div><span class="project-kicker" data-i18n="iban.kicker">QR Kodlu HTML IBAN Kartı</span><h3 class="project-title" data-i18n="iban7.title">Studio Neo — QR IBAN Kartı</h3></div><span class="status-pill"><span class="status-dot"></span><span data-i18n="status.live">Canlı Yayın</span></span></div>
                     <div class="device-frame"><div class="device-topbar"><div class="traffic-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div><span class="device-url">studioneoiban</span><span>IBAN</span></div><div class="device-screen-wrap"><div class="iframe-loader"><span class="loader-spinner"></span><span data-i18n="loader.iban">IBAN Kartı Yükleniyor...</span></div><iframe src="https://mtdigital35.github.io/studioneoiban/" title="Studio Neo — QR IBAN Kartı" loading="lazy" class="device-iframe"></iframe></div></div>
                     <p class="project-desc" data-i18n="iban7.desc">Studio Neo için hazırlanan QR IBAN Kartı. Canlı ödeme sayfasını önizleyin.</p>
@@ -3521,37 +3553,45 @@
                 </article>
 
                 <!-- IBAN PROJELERİ 8–11: YENİ CANLI QR IBAN KARTLARI -->
-                <article class="glass-card project-card">
+                <article class="glass-card project-card is-hidden-card">
                     <div class="project-head"><div><span class="project-kicker" data-i18n="iban.kicker">QR Kodlu HTML IBAN Kartı</span><h3 class="project-title" data-i18n="iban8.title">BATIEGE Dayanıklı Tüketim — QR IBAN Kartı</h3></div><span class="status-pill"><span class="status-dot"></span><span data-i18n="status.live">Canlı Yayın</span></span></div>
                     <div class="device-frame"><div class="device-topbar"><div class="traffic-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div><span class="device-url">batiegedayaniklituketimiban</span><span>IBAN</span></div><div class="device-screen-wrap"><div class="iframe-loader"><span class="loader-spinner"></span><span data-i18n="loader.iban">IBAN Kartı Yükleniyor...</span></div><iframe src="https://mtdigital35.github.io/batiegedayaniklituketimiban/" title="BATIEGE Dayanıklı Tüketim — QR IBAN Kartı" loading="lazy" class="device-iframe"></iframe></div></div>
                     <p class="project-desc" data-i18n="iban8.desc">BATIEGE Dayanıklı Tüketim için hazırlanan QR IBAN Kartı. Canlı ödeme sayfasını önizleyin.</p>
                     <div class="project-actions"><button type="button" onclick="openFullPreview('https://mtdigital35.github.io/batiegedayaniklituketimiban/', 'BATIEGE Dayanıklı Tüketim', 'iban')" class="btn-preview"><span data-i18n="btn.fullPreview">Tam Ekran Önizle</span></button><a href="https://mtdigital35.github.io/batiegedayaniklituketimiban/" target="_blank" rel="noopener noreferrer" class="btn-ext"><span data-i18n="btn.newTab">Yeni Sekmede Aç ↗</span></a></div>
                 </article>
-                <article class="glass-card project-card">
+                <article class="glass-card project-card is-hidden-card">
                     <div class="project-head"><div><span class="project-kicker purple" data-i18n="iban.kicker">QR Kodlu HTML IBAN Kartı</span><h3 class="project-title" data-i18n="iban9.title">Mehmet Koçero Hair Club — QR IBAN Kartı</h3></div><span class="status-pill"><span class="status-dot"></span><span data-i18n="status.live">Canlı Yayın</span></span></div>
                     <div class="device-frame purple-border"><div class="device-topbar"><div class="traffic-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div><span class="device-url">mehmetkocerohairclubiban</span><span>IBAN</span></div><div class="device-screen-wrap"><div class="iframe-loader"><span class="loader-spinner"></span><span data-i18n="loader.iban">IBAN Kartı Yükleniyor...</span></div><iframe src="https://mtdigital35.github.io/mehmetkocerohairclubiban/" title="Mehmet Koçero Hair Club — QR IBAN Kartı" loading="lazy" class="device-iframe"></iframe></div></div>
                     <p class="project-desc" data-i18n="iban9.desc">Mehmet Koçero Hair Club için hazırlanan QR IBAN Kartı. Canlı ödeme sayfasını önizleyin.</p>
                     <div class="project-actions"><button type="button" onclick="openFullPreview('https://mtdigital35.github.io/mehmetkocerohairclubiban/', 'Mehmet Koçero Hair Club', 'iban')" class="btn-preview purple"><span data-i18n="btn.fullPreview">Tam Ekran Önizle</span></button><a href="https://mtdigital35.github.io/mehmetkocerohairclubiban/" target="_blank" rel="noopener noreferrer" class="btn-ext"><span data-i18n="btn.newTab">Yeni Sekmede Aç ↗</span></a></div>
                 </article>
-                <article class="glass-card project-card">
+                <article class="glass-card project-card is-hidden-card">
                     <div class="project-head"><div><span class="project-kicker" data-i18n="iban.kicker">QR Kodlu HTML IBAN Kartı</span><h3 class="project-title" data-i18n="iban10.title">Didem Nails — QR IBAN Kartı</h3></div><span class="status-pill"><span class="status-dot"></span><span data-i18n="status.live">Canlı Yayın</span></span></div>
                     <div class="device-frame"><div class="device-topbar"><div class="traffic-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div><span class="device-url">didemnailsiban</span><span>IBAN</span></div><div class="device-screen-wrap"><div class="iframe-loader"><span class="loader-spinner"></span><span data-i18n="loader.iban">IBAN Kartı Yükleniyor...</span></div><iframe src="https://mtdigital35.github.io/didemnailsiban/" title="Didem Nails — QR IBAN Kartı" loading="lazy" class="device-iframe"></iframe></div></div>
                     <p class="project-desc" data-i18n="iban10.desc">Didem Nails için hazırlanan QR IBAN Kartı. Canlı ödeme sayfasını önizleyin.</p>
                     <div class="project-actions"><button type="button" onclick="openFullPreview('https://mtdigital35.github.io/didemnailsiban/', 'Didem Nails', 'iban')" class="btn-preview"><span data-i18n="btn.fullPreview">Tam Ekran Önizle</span></button><a href="https://mtdigital35.github.io/didemnailsiban/" target="_blank" rel="noopener noreferrer" class="btn-ext"><span data-i18n="btn.newTab">Yeni Sekmede Aç ↗</span></a></div>
                 </article>
-                <article class="glass-card project-card">
+                <article class="glass-card project-card is-hidden-card">
                     <div class="project-head"><div><span class="project-kicker purple" data-i18n="iban.kicker">QR Kodlu HTML IBAN Kartı</span><h3 class="project-title" data-i18n="iban11.title">Özmen Bazaar — QR IBAN Kartı</h3></div><span class="status-pill"><span class="status-dot"></span><span data-i18n="status.live">Canlı Yayın</span></span></div>
                     <div class="device-frame purple-border"><div class="device-topbar"><div class="traffic-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div><span class="device-url">ozmenbazaariban</span><span>IBAN</span></div><div class="device-screen-wrap"><div class="iframe-loader"><span class="loader-spinner"></span><span data-i18n="loader.iban">IBAN Kartı Yükleniyor...</span></div><iframe src="https://mtdigital35.github.io/ozmenbazaariban/" title="Özmen Bazaar — QR IBAN Kartı" loading="lazy" class="device-iframe"></iframe></div></div>
                     <p class="project-desc" data-i18n="iban11.desc">Özmen Bazaar için hazırlanan QR IBAN Kartı. Canlı ödeme sayfasını önizleyin.</p>
                     <div class="project-actions"><button type="button" onclick="openFullPreview('https://mtdigital35.github.io/ozmenbazaariban/', 'Özmen Bazaar', 'iban')" class="btn-preview purple"><span data-i18n="btn.fullPreview">Tam Ekran Önizle</span></button><a href="https://mtdigital35.github.io/ozmenbazaariban/" target="_blank" rel="noopener noreferrer" class="btn-ext"><span data-i18n="btn.newTab">Yeni Sekmede Aç ↗</span></a></div>
                 </article>
-                <article class="glass-card project-card">
+                <article class="glass-card project-card is-hidden-card">
                     <div class="project-head"><div><span class="project-kicker purple" data-i18n="iban.kicker">QR Kodlu HTML IBAN Kartı</span><h3 class="project-title" data-i18n="iban12.title">Perdega — QR IBAN Kartı</h3></div><span class="status-pill"><span class="status-dot"></span><span data-i18n="status.live">Canlı Yayın</span></span></div>
                     <div class="device-frame purple-border"><div class="device-topbar"><div class="traffic-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div><span class="device-url">perdegaiban</span><span>IBAN</span></div><div class="device-screen-wrap"><div class="iframe-loader"><span class="loader-spinner"></span><span data-i18n="loader.iban">IBAN Kartı Yükleniyor...</span></div><iframe src="https://mtdigital35.github.io/perdegaiban/" title="Perdega — QR IBAN Kartı" loading="lazy" class="device-iframe"></iframe></div></div>
                     <p class="project-desc" data-i18n="iban12.desc">Perdega için hazırlanan QR IBAN kartının canlı ödeme sayfasını önizleyin.</p>
                     <div class="project-actions"><button type="button" onclick="openFullPreview('https://mtdigital35.github.io/perdegaiban/', 'Perdega', 'iban')" class="btn-preview purple"><span data-i18n="btn.fullPreview">Tam Ekran Önizle</span></button><a href="https://mtdigital35.github.io/perdegaiban/" target="_blank" rel="noopener noreferrer" class="btn-ext"><span data-i18n="btn.newTab">Yeni Sekmede Aç ↗</span></a></div>
                 </article>
+                <!-- IBAN PROJESİ 13: ANKARA DÖNERCİSİ — QR IBAN KARTI -->
+                <article class="glass-card project-card is-hidden-card">
+                    <div class="project-head"><div><span class="project-kicker" data-i18n="iban.kicker">QR Kodlu HTML IBAN Kartı</span><h3 class="project-title" data-i18n="iban13.title">Ankara Dönercisi — QR IBAN Kartı</h3></div><span class="status-pill"><span class="status-dot"></span><span data-i18n="status.live">Canlı Yayın</span></span></div>
+                    <div class="device-frame"><div class="device-topbar"><div class="traffic-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div><span class="device-url">ankaradonercisiiban</span><span>IBAN</span></div><div class="device-screen-wrap"><div class="iframe-loader"><span class="loader-spinner"></span><span data-i18n="loader.iban">IBAN Kartı Yükleniyor...</span></div><iframe src="https://mtdigital35.github.io/ankaradonercisiiban/" title="Ankara Dönercisi — QR IBAN Kartı" loading="lazy" class="device-iframe"></iframe></div></div>
+                    <p class="project-desc" data-i18n="iban13.desc">Ankara Dönercisi için hazırlanan QR IBAN Kartı. Canlı ödeme sayfasını önizleyin.</p>
+                    <div class="project-actions"><button type="button" onclick="openFullPreview('https://mtdigital35.github.io/ankaradonercisiiban/', 'Ankara Dönercisi', 'iban')" class="btn-preview"><span data-i18n="btn.fullPreview">Tam Ekran Önizle</span></button><a href="https://mtdigital35.github.io/ankaradonercisiiban/" target="_blank" rel="noopener noreferrer" class="btn-ext"><span data-i18n="btn.newTab">Yeni Sekmede Aç ↗</span></a></div>
+                </article>
             </div>
+            <div class="show-more-wrap"><button type="button" class="btn-show-more" data-showmore-btn="ibanGrid" aria-expanded="false"><span class="show-more-label" data-i18n="btn.showMore">Daha Fazla Göster</span><span class="show-more-count" data-showmore-count></span></button></div>
         </div>
     </section>
 
@@ -4292,7 +4332,7 @@
                 'clients.label': 'Live Businesses Using Our Work:',
                 'port.tag': 'Live Client Projects',
                 'port.title': 'Live QR Menus & Restaurant Ordering Projects',
-                'port.desc': 'Explore live QR menus and restaurant ordering experiences below, scroll inside each preview, open it full screen, or launch it in a new browser tab.',
+                'port.desc': 'Explore live QR menu, restaurant ordering, WhatsApp ordering and app download card experiences in the windows below — preview fullscreen or open in a new tab.',
                 'port.kicker': 'QR-Coded HTML Digital Menu',
                 'status.live': 'Live',
                 'loader.menu': 'Loading Live Menu...',
@@ -4302,7 +4342,7 @@
                 'port3.desc': 'Custom QR-coded HTML digital menu system crafted for Can Pide Buca. Browse pide and grill items right inside the frame.',
                 'port4.desc': 'Nezih Pide’s digital menu, featuring wood-fired pide and signature dishes. Browse the live QR menu directly in the preview frame.',
                 'port5.kicker': 'Digital Menu & Online Ordering',
-                'port5.desc': 'A live restaurant menu and ordering experience for Ankara Dönercisi Ramazan Usta, with searchable items, portion choices, a shopping cart, and order tracking.',
+                'port5.desc': 'A live restaurant menu and ordering experience for Ankara Dönercisi Ramazan Usta, with searchable items, portion choices, a shopping cart, and order tracking.', 'port6.kicker': 'WhatsApp Ordering Card', 'port6.desc': 'A WhatsApp ordering card prepared for Ankara Dönercisi Ramazan Usta: customers send their order in seconds with a ready-made message. Preview the live card in the frame.', 'port7.kicker': 'QMOVE App Download Card', 'port7.desc': 'A QMOVE app download card prepared for Ankara Dönercisi: customers download the app from Google Play and copy the address in one tap. Preview the live card in the frame.', 'port8.kicker': 'Custom Designed Website', 'port8.desc': 'A custom-designed story and memories website prepared for Tolga & Armina. Preview the live site in the frame.', 'loader.whatsapp': 'Loading WhatsApp Card...', 'loader.qmove': 'Loading QMOVE Card...', 'loader.site': 'Loading Website...', 'btn.showMore': 'Show More', 'btn.showLess': 'Show Less',
                 'poster.tag': 'QR-Coded Digital Poster',
                 'poster.title': 'QR-Coded Digital Poster Showcase',
                 'poster.desc': 'Explore QR-coded digital poster designs created for businesses. Our first example was made for Can Pide Buca.',
@@ -4331,7 +4371,7 @@
                 'iban9.title': 'Mehmet Koçero Hair Club — QR IBAN Card', 'iban9.desc': 'QR IBAN Card prepared for Mehmet Koçero Hair Club. Preview the live payment page.',
                 'iban10.title': 'Didem Nails — QR IBAN Card', 'iban10.desc': 'QR IBAN Card prepared for Didem Nails. Preview the live payment page.',
                 'iban11.title': 'Özmen Bazaar — QR IBAN Card', 'iban11.desc': 'QR IBAN Card prepared for Özmen Bazaar. Preview the live payment page.',
-                'iban12.title': 'Perdega — QR IBAN Card', 'iban12.desc': 'Preview Perdega’s live payment page and QR IBAN card.',
+                'iban12.title': 'Perdega — QR IBAN Card', 'iban12.desc': 'Preview Perdega’s live payment page and QR IBAN card.', 'iban13.title': 'Ankara Dönercisi — QR IBAN Card', 'iban13.desc': 'Preview Ankara Dönercisi’s live QR IBAN payment page.',
                 'nfc.tag': 'Test the Contactless Experience',
                 'nfc.title': 'NFC & QR Smart Card Simulator',
                 'nfc.desc': 'Select a card type below to preview what your customers see on their phone screen the moment they tap your NFC card or scan the QR code.',
@@ -4518,13 +4558,13 @@
                 'form.title': 'WhatsApp-Angebotsformular', 'form.bizLabel': 'Unternehmensname', 'form.srvLabel': 'Gewünschte Leistungen (Mehrfachauswahl)', 'form.submit': 'Angebot per WhatsApp anfordern', 'form.copyBtn': 'Nachricht kopieren', 'footer.rights': 'Alle Rechte vorbehalten.', 'modal.close': 'Schließen ✕', 'float.wa': 'Schnell per WhatsApp',
                 'srv6.desc': 'QR-Menü, QR-IBAN-Karte, individuelle Website, Google-Bewertungen sowie Instagram- und WhatsApp-NFC-Lösungen gemeinsam im Paket einrichten und von einem exklusiven Paketpreis profitieren.',
                 'srv6.li1': '✓ Preisvorteil gegenüber einzelnen Leistungen', 'srv6.li2': '✓ Einheitliches QR-/NFC-Design für Tische und Kasse',
-                'port.desc': 'Entdecken Sie Live-QR-Menüs und Restaurant-Bestellerlebnisse. Scrollen Sie in der Vorschau oder öffnen Sie ein Projekt im Vollbild beziehungsweise in einem neuen Browser-Tab.',
+                'port.desc': 'Erleben Sie Live-QR-Menüs, Restaurant-Bestellungen, WhatsApp-Bestell- und App-Downloadkarten in den Fenstern unten — in Vollbild ansehen oder in einem neuen Tab öffnen.',
                 'port1.desc': 'Individuelles HTML-QR-Menü für Bizim Dönerci Musa Usta. Scrollen Sie im Live-Fenster durch die Speisekarte.',
                 'port2.desc': 'Individuelles HTML-QR-Menü für Enko’nun Yeri. Testen Sie das Live-Menü direkt in der Vorschau.',
                 'port3.desc': 'Individuelles HTML-QR-Menü für Can Pide Buca. Entdecken Sie Pide- und Grillgerichte direkt im Vorschaufenster.',
                 'port4.desc': 'Digitale Speisekarte von Nezih Pide mit Holzofen-Pide und Spezialitäten. Entdecken Sie das Live-QR-Menü direkt im Vorschaufenster.',
                 'port5.kicker': 'Digitale Speisekarte & Online-Bestellung',
-                'port5.desc': 'Live-Speisekarte und Bestellerlebnis für Ankara Dönercisi Ramazan Usta mit durchsuchbaren Gerichten, Portionsauswahl, Warenkorb und Bestellverfolgung.',
+                'port5.desc': 'Live-Speisekarte und Bestellerlebnis für Ankara Dönercisi Ramazan Usta mit durchsuchbaren Gerichten, Portionsauswahl, Warenkorb und Bestellverfolgung.', 'port6.kicker': 'WhatsApp-Bestellkarte', 'port6.desc': 'WhatsApp-Bestellkarte für Ankara Dönercisi Ramazan Usta: Kunden senden ihre Bestellung in Sekunden mit einer vorbereiteten Nachricht. Live-Karte im Fenster ansehen.', 'port7.kicker': 'QMOVE-App-Downloadkarte', 'port7.desc': 'QMOVE-App-Downloadkarte für Ankara Dönercisi: Kunden laden die App bei Google Play herunter und kopieren die Adresse mit einem Fingertipp. Live-Karte im Fenster ansehen.', 'port8.kicker': 'Individuell gestaltete Website', 'port8.desc': 'Individuell gestaltete Story- und Erinnerungs-Website für Tolga & Armina. Live-Website im Fenster ansehen.', 'loader.whatsapp': 'WhatsApp-Karte wird geladen …', 'loader.qmove': 'QMOVE-Karte wird geladen …', 'loader.site': 'Website wird geladen …', 'btn.showMore': 'Mehr anzeigen', 'btn.showLess': 'Weniger anzeigen',
                 'poster.tag': 'Digitales QR-Poster', 'poster.title': 'Beispiele für digitale QR-Poster', 'poster.desc': 'Entdecken Sie digitale QR-Poster für Unternehmen. Unser erstes Beispiel wurde für Can Pide Buca erstellt.', 'poster.kicker': 'Digitales QR-Menüposter', 'poster.client': 'Can Pide Buca — QR-Menüposter', 'poster.caption': 'Ein Poster für Can Pide Buca, das Kunden einlädt, den QR-Code auf dem Tisch zu scannen und das digitale Menü zu öffnen.',
                 'cb.posterTitle': 'Digitales QR-Poster', 'cb.posterSub': 'Markengerechtes Design mit QR-Ziel',
                 'iban.desc': 'Kunden scannen den QR-Code am Tisch oder an der Kasse, öffnen Ihre HTML-Zahlungsseite und kopieren IBAN sowie Empfängername fehlerfrei.',
@@ -4539,7 +4579,7 @@
                 'iban9.title': 'Mehmet Koçero Hair Club — QR-IBAN-Karte', 'iban9.desc': 'QR-IBAN-Karte für Mehmet Koçero Hair Club. Sehen Sie sich die Live-Zahlungsseite an.',
                 'iban10.title': 'Didem Nails — QR-IBAN-Karte', 'iban10.desc': 'QR-IBAN-Karte für Didem Nails. Sehen Sie sich die Live-Zahlungsseite an.',
                 'iban11.title': 'Özmen Bazaar — QR-IBAN-Karte', 'iban11.desc': 'QR-IBAN-Karte für Özmen Bazaar. Sehen Sie sich die Live-Zahlungsseite an.',
-                'iban12.title': 'Perdega — QR-IBAN-Karte', 'iban12.desc': 'Sehen Sie sich Perdegas Live-Zahlungsseite und QR-IBAN-Karte an.',
+                'iban12.title': 'Perdega — QR-IBAN-Karte', 'iban12.desc': 'Sehen Sie sich Perdegas Live-Zahlungsseite und QR-IBAN-Karte an.', 'iban13.title': 'Ankara Dönercisi — QR-IBAN-Karte', 'iban13.desc': 'Sehen Sie sich die Live-Zahlungsseite der QR-IBAN-Karte von Ankara Dönercisi an.',
                 'nfc.desc': 'Wählen Sie unten einen Kartentyp und sehen Sie, was Ihre Kunden auf dem Smartphone sehen, wenn sie die NFC-Karte antippen oder den QR-Code scannen.',
                 'nfc.tab1.title': 'Google-Bewertung & 5-Sterne-Karte', 'nfc.tab1.desc': 'Leitet Kunden in Sekunden direkt zur Bewertungsseite auf Google Maps – am Tisch oder an der Kasse.',
                 'nfc.tab2.title': 'Instagram-Follower-Karte', 'nfc.tab2.desc': 'Öffnet beim Antippen sofort Ihr Instagram-Profil – ohne Benutzernamen einzugeben oder zu suchen.',
@@ -4624,7 +4664,7 @@
                 sectorToast: (name) => `${name} örneği hazırlandı`,
                 vcardToast: 'Rehber dosyası (.vcf) indirildi ✓',
                 modalMenuSuffix: 'QR Dijital Menü',
-                modalIbanSuffix: 'QR IBAN Kartı',
+                modalIbanSuffix: 'QR IBAN Kartı', modalWhatsappSuffix: 'WhatsApp Sipariş Kartı', modalQmoveSuffix: 'QMOVE Uygulama Kartı', modalSiteSuffix: 'Özel Web Sitesi',
                 studioDefaultName: 'Örnek Kafe & Bistro',
                 studioFallbackName: 'İşletmeniz',
                 waQuickText: 'Merhaba MT Digital, hizmetleriniz hakkında hızlı bilgi almak istiyorum.',
@@ -4652,7 +4692,7 @@
                 sectorToast: (name) => `${name} preview ready`,
                 vcardToast: 'Contact card (.vcf) downloaded ✓',
                 modalMenuSuffix: 'QR Digital Menu',
-                modalIbanSuffix: 'QR IBAN Card',
+                modalIbanSuffix: 'QR IBAN Card', modalWhatsappSuffix: 'WhatsApp Ordering Card', modalQmoveSuffix: 'QMOVE App Card', modalSiteSuffix: 'Custom Website',
                 studioDefaultName: 'Sample Café & Bistro',
                 studioFallbackName: 'Your Business',
                 waQuickText: 'Hello MT Digital, I would like quick information about your services.',
@@ -4664,7 +4704,7 @@
                 quoteClosing: 'I would like to receive details and pricing.'
             }
         };
-        uiStrings.de = { ...uiStrings.en, selectAll: 'Alle auswählen', clearAll: 'Leeren', selectedCount: n => n ? `${n} ausgewählt` : 'Keine Auswahl', copiedFallback: 'Kopiert', copyFailed: 'Kopieren fehlgeschlagen', phoneCopied: () => 'MT Digital Nummer kopiert', pkgTransferred: 'Paket zum Angebotsformular hinzugefügt', allSelected: 'Alle Leistungen als Paket ausgewählt', errBizName: 'Bitte geben Sie Ihren Unternehmensnamen ein.', errNoService: 'Bitte wählen Sie mindestens eine Leistung aus.', errQuote: 'Der Angebotslink konnte nicht erstellt werden.', quoteCopied: 'Angebotsnachricht kopiert', nfcToast: 'Kontaktloses NFC-/QR-Scannen simuliert', sectorToast: name => `Vorschau für ${name} bereit`, vcardToast: 'Kontaktdatei (.vcf) heruntergeladen ✓', modalMenuSuffix: 'Digitales QR-Menü', modalIbanSuffix: 'QR-IBAN-Karte', studioDefaultName: 'Muster Café & Bistro', studioFallbackName: 'Ihr Unternehmen', waQuickText: 'Hallo MT Digital, ich hätte gerne kurze Informationen zu Ihren Leistungen.', waLineText: 'Hallo MT Digital, ich hätte gerne Informationen zu QR-Menüs, QR-IBAN-Karten und digitalen Lösungen.', quoteHello: 'Hallo MT Digital,', quoteBiz: '*Unternehmensname:*', quoteServices: '*Gewünschte Leistungen:*', quoteNote: '*Zusätzliche Anmerkung:*', quoteClosing: 'Ich hätte gerne weitere Informationen und ein Angebot.' };
+        uiStrings.de = { ...uiStrings.en, selectAll: 'Alle auswählen', clearAll: 'Leeren', selectedCount: n => n ? `${n} ausgewählt` : 'Keine Auswahl', copiedFallback: 'Kopiert', copyFailed: 'Kopieren fehlgeschlagen', phoneCopied: () => 'MT Digital Nummer kopiert', pkgTransferred: 'Paket zum Angebotsformular hinzugefügt', allSelected: 'Alle Leistungen als Paket ausgewählt', errBizName: 'Bitte geben Sie Ihren Unternehmensnamen ein.', errNoService: 'Bitte wählen Sie mindestens eine Leistung aus.', errQuote: 'Der Angebotslink konnte nicht erstellt werden.', quoteCopied: 'Angebotsnachricht kopiert', nfcToast: 'Kontaktloses NFC-/QR-Scannen simuliert', sectorToast: name => `Vorschau für ${name} bereit`, vcardToast: 'Kontaktdatei (.vcf) heruntergeladen ✓', modalMenuSuffix: 'Digitales QR-Menü', modalIbanSuffix: 'QR-IBAN-Karte', modalWhatsappSuffix: 'WhatsApp-Bestellkarte', modalQmoveSuffix: 'QMOVE-App-Karte', modalSiteSuffix: 'Individuelle Website', studioDefaultName: 'Muster Café & Bistro', studioFallbackName: 'Ihr Unternehmen', waQuickText: 'Hallo MT Digital, ich hätte gerne kurze Informationen zu Ihren Leistungen.', waLineText: 'Hallo MT Digital, ich hätte gerne Informationen zu QR-Menüs, QR-IBAN-Karten und digitalen Lösungen.', quoteHello: 'Hallo MT Digital,', quoteBiz: '*Unternehmensname:*', quoteServices: '*Gewünschte Leistungen:*', quoteNote: '*Zusätzliche Anmerkung:*', quoteClosing: 'Ich hätte gerne weitere Informationen und ein Angebot.' };
 
         const checkboxServiceLabels = {
             tr: {
@@ -4767,7 +4807,8 @@
                 const extLink = document.getElementById('modalExternalLink');
 
                 const s = uiStrings[currentLang];
-                const suffix = kind === 'iban' ? s.modalIbanSuffix : s.modalMenuSuffix;
+                const suffixMap = { iban: s.modalIbanSuffix, whatsapp: s.modalWhatsappSuffix, qmove: s.modalQmoveSuffix, site: s.modalSiteSuffix };
+                const suffix = suffixMap[kind] || s.modalMenuSuffix;
                 titleEl.textContent = kind ? `${name} — ${suffix}` : name;
                 iframe.setAttribute('src', url);
                 extLink.setAttribute('href', url);
@@ -5654,6 +5695,76 @@
         });
 
         // Site her ziyarette Türkiye'deki ana kitle için Türkçe açılır.
+    </script>
+    <script>
+        // === Daha Fazla Göster motoru: Portföy + IBAN (responsive sayfa boyutu, gizli kartların iframe'leri ertelenir) ===
+        (function () {
+            var TEXTS = {
+                tr: { more: 'Daha Fazla Göster', less: 'Daha Az Göster', left: 'kalan' },
+                en: { more: 'Show More', less: 'Show Less', left: 'remaining' },
+                de: { more: 'Mehr anzeigen', less: 'Weniger anzeigen', left: 'übrig' }
+            };
+            function langKey() { var l = (document.documentElement.lang || 'tr').split('-')[0]; return TEXTS[l] ? l : 'tr'; }
+            function pageSize() {
+                if (window.matchMedia('(min-width: 1024px)').matches) return 6;
+                if (window.matchMedia('(min-width: 640px)').matches) return 4;
+                return 3;
+            }
+            function initShowMore(gridId) {
+                var grid = document.getElementById(gridId);
+                var btn = document.querySelector('[data-showmore-btn="' + gridId + '"]');
+                if (!grid || !btn) return;
+                var cards = [];
+                for (var i = 0; i < grid.children.length; i++) {
+                    if (grid.children[i].classList && grid.children[i].classList.contains('project-card')) cards.push(grid.children[i]);
+                }
+                var visible = 0;
+                function render() {
+                    var ps = pageSize();
+                    if (visible < ps) visible = ps;
+                    if (visible > cards.length) visible = cards.length;
+                    cards.forEach(function (c, i) {
+                        var hidden = i >= visible;
+                        c.classList.toggle('is-hidden-card', hidden);
+                        var f = c.querySelector('iframe');
+                        if (f) {
+                            if (hidden) {
+                                if (f.getAttribute('src')) { f.setAttribute('data-src', f.getAttribute('src')); f.removeAttribute('src'); }
+                            } else if (f.getAttribute('data-src')) {
+                                f.setAttribute('src', f.getAttribute('data-src')); f.removeAttribute('data-src');
+                            }
+                        }
+                    });
+                    var wrap = btn.closest('.show-more-wrap') || btn.parentElement;
+                    var remaining = cards.length - visible;
+                    var t = TEXTS[langKey()];
+                    var labelEl = btn.querySelector('.show-more-label');
+                    var countEl = btn.querySelector('[data-showmore-count]');
+                    if (cards.length <= ps) { wrap.style.display = 'none'; return; }
+                    wrap.style.display = '';
+                    btn.setAttribute('aria-expanded', remaining <= 0 ? 'true' : 'false');
+                    if (labelEl) labelEl.textContent = remaining > 0 ? t.more : t.less;
+                    if (countEl) countEl.textContent = remaining > 0 ? '(' + remaining + ' ' + t.left + ')' : '';
+                }
+                function handleShowMore() {
+                    var ps = pageSize();
+                    if (visible >= cards.length) {
+                        visible = ps; render();
+                        grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                        return;
+                    }
+                    visible += ps; render();
+                }
+                btn.addEventListener('click', handleShowMore);
+                btn.addEventListener('touchend', function (ev) { ev.preventDefault(); handleShowMore(); }, { passive: false });
+                var rto;
+                window.addEventListener('resize', function () { clearTimeout(rto); rto = setTimeout(render, 150); });
+                document.querySelectorAll('.lang-btn').forEach(function (b) { b.addEventListener('click', function () { setTimeout(render, 80); }); });
+                render();
+            }
+            function boot() { initShowMore('portfolioGrid'); initShowMore('ibanGrid'); }
+            if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', boot); } else { boot(); }
+        })();
     </script>
 </body>
 </html>

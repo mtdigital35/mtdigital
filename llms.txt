@@ -31,6 +31,14 @@
 - Didem Nails (QR IBAN Kartı): https://mtdigital35.github.io/didemnailsiban/
 - Özmen Bazaar (QR IBAN Kartı): https://mtdigital35.github.io/ozmenbazaariban/
 
+- Nezih Pide (QR Menü): https://mtdigital35.github.io/nezihpidemenu/
+- Ankara Dönercisi Ramazan Usta (Dijital Menü & Sipariş): https://mtdigital35.github.io/ankaradonercisiramazanusta/
+- Ankara Dönercisi (WhatsApp Sipariş Kartı): https://mtdigital35.github.io/ankaradonercisiwhatsapp/
+- Ankara Dönercisi (QMOVE Uygulama İndirme Kartı): https://mtdigital35.github.io/ankaradonercisiqmove/
+- Ankara Dönercisi (QR IBAN Kartı): https://mtdigital35.github.io/ankaradonercisiiban/
+- Tolga & Armina (Özel Tasarım Web Sitesi): https://mtdigital35.github.io/arminatolga/
+- Perdega (QR IBAN Kartı): https://mtdigital35.github.io/perdegaiban/
+
 ## İletişim / Contact
 - MT Digital: +90 533 694 02 51 (https://wa.me/905336940251)
 - Email: mtdigital35@hotmail.com
