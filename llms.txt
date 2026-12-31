@@ -40,8 +40,11 @@
 - Ankara Dönercisi (QR IBAN Kartı): https://mtdigital35.github.io/ankaradonercisiiban/
 - Perdega (QR IBAN Kartı): https://mtdigital35.github.io/perdegaiban/
 
-- WhatsApp Sipariş Kartları (Ürün Bölümü): #whatsapp-kartlari
-- QMOVE Uygulama Kartları (Ürün Bölümü): #qmove-kartlari
+- QR IBAN Kartları (Bölüm Sırası 1): #iban-kartlari
+- QR Menüler & Ortaklarımız (Bölüm Sırası 2): #portfolyo
+- QR Afişler (Bölüm Sırası 3): #qr-afisler
+- WhatsApp Sipariş Kartları (Bölüm Sırası 4): #whatsapp-kartlari
+- QMOVE Uygulama Kartları (Bölüm Sırası 5): #qmove-kartlari
 
 ## İletişim / Contact
 - MT Digital: +90 533 694 02 51 (https://wa.me/905336940251)
