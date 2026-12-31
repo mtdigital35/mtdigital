@@ -8,6 +8,8 @@
 - **Özel Web Siteleri & HTML Sayfalar (Custom Business Websites):** Ömür boyu ücretsiz statik hosting altyapısına uygun, %100 mobil uyumlu özel HTML web siteleri.
 - **Google Yorum & Puan Kartları (NFC & QR Google Review Cards):** Google Haritalar üzerinde 5 yıldız yorum ve yerel arama görünürlüğü artışı sağlayan temassız kartlar.
 - **Instagram & WhatsApp NFC Kartları (Smart Social NFC Cards):** Tek dokunuşla Instagram profili açan ve numara kaydetmeden direkt WhatsApp sohbeti başlatan akıllı kartlar.
+- **WhatsApp Sipariş Kartları (WhatsApp Ordering Cards):** Hazır mesajla saniyeler içinde WhatsApp siparişi alan QR kartlar.
+- **QMOVE Uygulama Kartları (QMOVE App Cards):** Google Play üzerinden QMOVE indirmesi sağlayan ve adresi tek dokunuşla kopyalatan QR kartlar.
 - **QR Kodlu Dijital Afişler (QR-Coded Digital Posters):** Markaya özel afiş tasarımlarını taranabilir QR ile menü, iletişim veya kampanya sayfasına bağlar.
 
 ## Kapsam / Service Area
@@ -36,8 +38,10 @@
 - Ankara Dönercisi (WhatsApp Sipariş Kartı): https://mtdigital35.github.io/ankaradonercisiwhatsapp/
 - Ankara Dönercisi (QMOVE Uygulama İndirme Kartı): https://mtdigital35.github.io/ankaradonercisiqmove/
 - Ankara Dönercisi (QR IBAN Kartı): https://mtdigital35.github.io/ankaradonercisiiban/
-- Tolga & Armina (Özel Tasarım Web Sitesi): https://mtdigital35.github.io/arminatolga/
 - Perdega (QR IBAN Kartı): https://mtdigital35.github.io/perdegaiban/
+
+- WhatsApp Sipariş Kartları (Ürün Bölümü): #whatsapp-kartlari
+- QMOVE Uygulama Kartları (Ürün Bölümü): #qmove-kartlari
 
 ## İletişim / Contact
 - MT Digital: +90 533 694 02 51 (https://wa.me/905336940251)
