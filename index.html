@@ -2724,6 +2724,20 @@
         .logo-glow, .btn-primary, .btn-show-more { animation: none !important; }
         section[id] { content-visibility: auto; contain-intrinsic-size: auto 900px; }
         .device-screen-wrap { content-visibility: auto; contain-intrinsic-size: auto 420px; }
+        /* === SIKIŞTIRMA: sayfa boyu kısaltıldı (görsellik korundu) === */
+        .section { padding: 2.6rem 0 !important; }
+        .section-header { margin-bottom: 1.9rem !important; }
+        .hero { padding: 3rem 0 3.2rem !important; }
+        .glass-card { padding: 1.15rem !important; }
+        .device-frame { height: 380px !important; }
+        .project-desc { margin-bottom: 0.8rem !important; }
+        .poster-showcase-image { max-height: 560px !important; }
+        .services-grid, .packages-grid { gap: 1rem !important; }
+        @media (max-width: 767px) {
+            .section { padding: 2.1rem 0 !important; }
+            .device-frame { height: 330px !important; }
+            .poster-showcase-image { max-height: 420px !important; }
+        }
     </style>
     <style>
         /* === Daha Fazla Göster sistemi (Portföy + IBAN) === */
@@ -2843,7 +2857,7 @@
             </h1>
 
             <p data-i18n-html="hero.desc">
-                Kafe, restoran ve tüm yerel işletmeler için ışık hızında <strong>QR Kodlu HTML Menüler</strong>, tek tıkla kopyalanabilir <strong>QR IBAN Kartları</strong>, özel tasarım <strong>İşletme Web Siteleri</strong>, hazır mesajla sipariş alan <strong>WhatsApp Sipariş Kartları</strong>, Google Play üzerinden indirme sağlayan <strong>QMOVE Uygulama Kartları</strong> ve <strong>Google Yorum, Instagram & WhatsApp NFC/QR kartları</strong> ile müşteri etkileşiminizi artırıyoruz.
+                Kafe, restoran ve yerel işletmeler için ışık hızında <strong>QR HTML menüler</strong>, tek tıkla kopyalanabilir <strong>QR IBAN kartları</strong>, özel <strong>web siteleri</strong>, hazır mesajla sipariş alan <strong>WhatsApp kartları</strong>, Google Play indirmeli <strong>QMOVE kartları</strong> ve <strong>Google Yorum, Instagram & WhatsApp NFC/QR kartları</strong> ile müşteri etkileşiminizi artırıyoruz.
             </p>
 
             <div class="hero-cta-group">
@@ -2901,7 +2915,7 @@
                 <span class="section-tag" data-i18n="srv.tag">Neler Yapıyoruz?</span>
                 <h2 class="section-title" data-i18n="srv.title">İşletmenizi Büyüten Dijital Hizmetler</h2>
                 <p class="section-desc" data-i18n="srv.desc">
-                    Müşterilerinizin masaya oturduğu veya ödeme yaptığı andan itibaren işletmenizle temassız ve hızlı etkileşime geçmesini sağlayan modern altyapılar kuruyoruz.
+                    Masadan kasaya, müşterinizin işletmenizle temassız ve hızlı etkileşimini sağlayan modern altyapılar.
                 </p>
             </div>
 
@@ -2917,7 +2931,7 @@
                             </svg>
                         </div>
                         <h3 data-i18n="srv1.title">QR Kodlu Dijital Menüler</h3>
-                        <p data-i18n="srv1.desc">Uygulama indirmeden saniyeler içinde açılan, görselli ve kategorize edilmiş modern QR kodlu dijital menü sayfaları hazırlıyoruz.</p>
+                        <p data-i18n="srv1.desc">Uygulama indirmeden saniyeler içinde açılan, görselli ve kategorize edilmiş QR dijital menüler hazırlıyoruz.</p>
                     </div>
                     <ul class="service-list">
                         <li data-i18n="srv1.li1">✓ Işık hızında açılan saf HTML</li>
@@ -2940,7 +2954,7 @@
                             </svg>
                         </div>
                         <h3 data-i18n="srv2.title">QR IBAN Kartları</h3>
-                        <p data-i18n="srv2.desc">Müşterileriniz masadaki veya kasadaki QR kodu okuttuğunda özel HTML sayfanız açılır; IBAN numaranız ve alıcı adınız tek dokunuşla hatasız kopyalanır.</p>
+                        <p data-i18n="srv2.desc">QR okutulunca ödeme sayfanız açılır; IBAN ve alıcı adı tek dokunuşla hatasız kopyalanır.</p>
                     </div>
                     <ul class="service-list">
                         <li data-i18n="srv2.li1">✓ Yanlış IBAN yazma derdine son</li>
@@ -2962,7 +2976,7 @@
                             </svg>
                         </div>
                         <h3 data-i18n="srv3.title">Özel Web Siteleri &amp; HTML Sayfalar</h3>
-                        <p data-i18n="srv3.desc">İşletmenizin kurumsal kimliğine özel, mobil uyumlu, Google'da kolay bulunan ve doğrudan sipariş/iletişim odaklı web siteleri kodluyoruz.</p>
+                        <p data-i18n="srv3.desc">Kurumsal kimliğinize özel, mobil uyumlu, Google'da kolay bulunan ve sipariş/iletişime odaklı web siteleri kodluyoruz.</p>
                     </div>
                     <ul class="service-list">
                         <li data-i18n="srv3.li1">✓ %100 mobil &amp; tablet uyumlu</li>
@@ -2982,7 +2996,7 @@
                             </svg>
                         </div>
                         <h3 data-i18n="srv4.title">Google Yorum &amp; Puan Kartları</h3>
-                        <p data-i18n="srv4.desc">Müşterileriniz telefonunu karta yaklaştırdığı veya QR okuttuğu an doğrudan işletmenizin Google Haritalar yorum ekranına yönlenir.</p>
+                        <p data-i18n="srv4.desc">Telefon karta yaklaştırılınca veya QR okutulunca müşteri doğrudan Google yorum ekranınıza yönlenir.</p>
                     </div>
                     <ul class="service-list">
                         <li data-i18n="srv4.li1">✓ 5 yıldız yorum sayısında hızlı artış</li>
@@ -3005,7 +3019,7 @@
                             </svg>
                         </div>
                         <h3 data-i18n="srv5.title">Instagram &amp; WhatsApp NFC Kartları</h3>
-                        <p data-i18n="srv5.desc">Tek dokunuşla Instagram sayfanıza takipçi kazandıran ve numara kaydetme derdi olmadan direkt WhatsApp sohbeti başlatan akıllı kartlar.</p>
+                        <p data-i18n="srv5.desc">Tek dokunuşla Instagram takipçisi kazandıran, numara kaydetmeden direkt WhatsApp sohbeti başlatan akıllı kartlar.</p>
                     </div>
                     <ul class="service-list">
                         <li data-i18n="srv5.li1">✓ Anında Instagram profil yönlendirme</li>
@@ -3029,7 +3043,7 @@
                             </svg>
                         </div>
                         <h3 data-i18n="srv7.title">QR Kodlu Dijital Afişler</h3>
-                        <p data-i18n="srv7.desc">İşletme, ürün veya kampanyanızı; menü, iletişim ya da tanıtım sayfanıza yönlendiren taranabilir QR kodla bir afişte buluşturuyoruz.</p>
+                        <p data-i18n="srv7.desc">İşletme, ürün veya kampanyanızı menü, iletişim ya da tanıtım sayfanıza yönlendiren QR kodlu afişler hazırlıyoruz.</p>
                     </div>
                     <ul class="service-list">
                         <li data-i18n="srv7.li1">✓ Markanıza özel afiş tasarımı ve QR yönlendirme</li>
@@ -3048,7 +3062,7 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
                         </div>
                         <h3 data-i18n="srv8.title">WhatsApp Sipariş Kartları</h3>
-                        <p data-i18n="srv8.desc">Müşterileriniz QR kodunuzu okuttuğunda siparişi hazır mesajla WhatsApp üzerinden saniyeler içinde size iletir; siz de siparişi düzenlenebilir mesajla anında alırsınız.</p>
+                        <p data-i18n="srv8.desc">QR okutulunca müşteri siparişini hazır mesajla saniyeler içinde WhatsApp’tan iletir; mesajı göndermeden önce düzenleyebilir.</p>
                     </div>
                     <ul class="service-list">
                         <li data-i18n="srv8.li1">✓ Hazır mesajla saniyeler içinde sipariş</li>
@@ -3067,7 +3081,7 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"></rect><path d="M12 18h.01"></path><path d="M10 6h4M9 10l3 3 3-3"></path></svg>
                         </div>
                         <h3 data-i18n="srv9.title">QMOVE Uygulama Kartları</h3>
-                        <p data-i18n="srv9.desc">Müşterileriniz QR kodunuzu okuttuğunda QMOVE uygulamasını Google Play üzerinden indirir; işletmenizin adresini tek dokunuşla kopyalayıp uygulamaya yapıştırabilir.</p>
+                        <p data-i18n="srv9.desc">QR okutulunca QMOVE Google Play’den indirilir; adresiniz tek dokunuşla kopyalanıp uygulamaya yapıştırılabilir.</p>
                     </div>
                     <ul class="service-list">
                         <li data-i18n="srv9.li1">✓ Google Play üzerinden uygulama indirme</li>
@@ -3134,7 +3148,7 @@
                 <span class="section-tag purple" data-i18n="iban.tag">Tek Dokunuşla Kolay Havale / EFT</span>
                 <h2 class="section-title" data-i18n="iban.title">QR IBAN Kartları &amp; Dijital Ödeme Çözümleri</h2>
                 <p class="section-desc" data-i18n="iban.desc">
-                    Müşterileriniz masadaki veya kasadaki QR kodu telefon kamerasıyla tarattığında özel HTML ödeme sayfanız anında açılır; IBAN numaralarınız ve alıcı isimleriniz tek dokunuşla hatasız kopyalanır.
+                    QR telefon kamerasıyla taratılınca ödeme sayfanız anında açılır; IBAN ve alıcı adı tek dokunuşla hatasız kopyalanır.
                 </p>
             </div>
 
@@ -3370,7 +3384,7 @@
                 <span class="section-tag purple" data-i18n="port.tag">Canlı Müşteri Projelerimiz</span>
                 <h2 class="section-title" data-i18n="port.title">Canlı QR Menü ve Restoran Sipariş Projelerimiz</h2>
                 <p class="section-desc" data-i18n="port.desc">
-                    Canlı QR menü, restoran sipariş, WhatsApp sipariş ve uygulama kartı deneyimlerini aşağıdaki pencerelerde inceleyebilir, tam ekran önizleyebilir veya yeni sekmede açabilirsiniz.
+                    Canlı QR menü ve sipariş deneyimlerini pencerede inceleyin, tam ekran açın veya yeni sekmede deneyin.
                 </p>
             </div>
 
@@ -3613,7 +3627,7 @@
             <div class="section-header">
                 <span class="section-tag purple" data-i18n="poster.tag">QR Kodlu Dijital Afiş</span>
                 <h2 class="section-title" data-i18n="poster.title">QR Kodlu Dijital Afiş Örnek İşlerimiz</h2>
-                <p class="section-desc" data-i18n="poster.desc">İşletmeler için hazırladığımız QR kodlu dijital afiş tasarımlarını inceleyin. İlk örneğimiz Can Pide Buca için hazırlandı.</p>
+                <p class="section-desc" data-i18n="poster.desc">QR kodlu dijital afiş tasarımlarımız. İlk örneğimiz: Can Pide Buca.</p>
             </div>
 
             <article class="glass-card poster-showcase">
@@ -3635,7 +3649,7 @@
             <div class="section-header">
                 <span class="section-tag purple" data-i18n="wa.tag">WhatsApp Üzerinden Sipariş</span>
                 <h2 class="section-title" data-i18n="wa.title">WhatsApp Sipariş Kartları</h2>
-                <p class="section-desc" data-i18n="wa.desc">Müşterileriniz kartınızı okuttuğunda siparişleri hazır mesajla WhatsApp üzerinden saniyeler içinde size ulaşır. Aşağıdaki canlı örneği inceleyin.</p>
+                <p class="section-desc" data-i18n="wa.desc">Kartı okutan müşteri siparişini hazır mesajla saniyeler içinde WhatsApp’tan iletir. Canlı örneği inceleyin.</p>
             </div>
             <div class="iban-showcase-grid" id="whatsappGrid">
 <article class="glass-card project-card is-hidden-card">
@@ -3655,7 +3669,7 @@
             <div class="section-header">
                 <span class="section-tag purple" data-i18n="qm.tag">Uygulama İndirme Kartı</span>
                 <h2 class="section-title" data-i18n="qm.title">QMOVE Uygulama Kartları</h2>
-                <p class="section-desc" data-i18n="qm.desc">Müşterileriniz kartınızı okuttuğunda QMOVE uygulamasını Google Play üzerinden indirir, adresinizi tek dokunuşla kopyalar. Aşağıdaki canlı örneği inceleyin.</p>
+                <p class="section-desc" data-i18n="qm.desc">Kartı okutan müşteri QMOVE’u Google Play’den indirir, adresinizi tek dokunuşla kopyalar. Canlı örneği inceleyin.</p>
             </div>
             <div class="iban-showcase-grid" id="qmoveGrid">
 <article class="glass-card project-card is-hidden-card">
@@ -3676,7 +3690,7 @@
                 <span class="section-tag" data-i18n="nfc.tag">Temassız Deneyimi Test Edin</span>
                 <h2 class="section-title" data-i18n="nfc.title">NFC &amp; QR Akıllı Kart Simülatörü</h2>
                 <p class="section-desc" data-i18n="nfc.desc">
-                    Müşterileriniz telefonunu kartınıza yaklaştırdığında veya QR kodu okuttuğunda karşısına çıkacak ekranı aşağıdan seçip canlı olarak deneyin.
+                    Telefonu karta yaklaştırınca veya QR okutulunca çıkacak ekranı seçin, canlı deneyin.
                 </p>
             </div>
 
@@ -3755,7 +3769,7 @@
                 <span class="section-tag purple" data-i18n="studio.tag">Canlı Kart Önizleme Stüdyosu</span>
                 <h2 class="section-title" data-i18n="studio.title">Kendi İşletme Adınla Anında Dene</h2>
                 <p class="section-desc" data-i18n="studio.desc">
-                    İşletmenizin adını yazın ve kart türünü seçin; markanıza özel QR kartının telefon ekranında nasıl görüneceğini gerçek QR koduyla hemen görün.
+                    İşletme adınızı yazın, kart türünü seçin; kartınızın telefon ekranında gerçek QR ile nasıl göründüğünü hemen görün.
                 </p>
             </div>
 
@@ -3811,7 +3825,7 @@
                 <span class="section-tag" data-i18n="proc.tag">Hızlı &amp; Sorunsuz Süreç</span>
                 <h2 class="section-title" data-i18n="proc.title">İşletmeniz 4 Adımda Dijitale Hazır</h2>
                 <p class="section-desc" data-i18n="proc.desc">
-                    Karmaşık panellerle veya teknik işlerle uğraşmayın; tüm tasarım, kodlama ve QR/NFC hazırlığını sizin yerinize anahtar teslim tamamlıyoruz.
+                    Panel ve teknik işlerle uğraşmayın; tasarım, kodlama ve QR/NFC hazırlığı anahtar teslim bizden.
                 </p>
             </div>
 
@@ -3849,7 +3863,7 @@
                 <span class="section-tag purple" data-i18n="pkg.tag">İhtiyacınıza Göre Seçin</span>
                 <h2 class="section-title" data-i18n="pkg.title">En Çok Tercih Edilen Dijital Paketler</h2>
                 <p class="section-desc" data-i18n="pkg.desc">
-                    İster tek bir hizmetle başlayın ister tüm çözümleri avantajlı pakette birleştirin. Seçtiğiniz paket otomatik olarak teklif formuna aktarılır.
+                    Tek hizmetle başlayın veya hepsini avantajlı pakette birleştirin; seçiminiz teklif formuna aktarılır.
                 </p>
             </div>
 
@@ -3911,7 +3925,7 @@
                 <span class="section-tag" data-i18n="faq.tag">Merak Edilenler</span>
                 <h2 class="section-title" data-i18n="faq.title">Sıkça Sorulan Sorular</h2>
                 <p class="section-desc" data-i18n="faq.desc">
-                    QR menü, QR IBAN kartları ve NFC çözümlerimiz hakkında en sık sorulan soruların yanıtları.
+                    QR menü, QR IBAN ve NFC çözümlerimizde en sık sorulanlar.
                 </p>
             </div>
 
@@ -3988,7 +4002,7 @@
                 <span class="section-tag" data-i18n="why.tag">Kazanç &amp; Tasarruf Rehberi</span>
                 <h2 class="section-title" data-i18n="why.title">Neden MT Digital? İşletmenize Ne Kazandırır?</h2>
                 <p class="section-desc" data-i18n="why.desc">
-                    Sadece şık bir sayfa veya kart değil; maliyetlerinizi düşüren, müşteri güvenini artıran ve işletmenizi internette sürekli görünür kılan gerçek bir dijital yatırım sunuyoruz.
+                    Şık bir sayfadan fazlası: maliyetinizi düşüren, güveninizi artıran ve sizi sürekli görünür kılan dijital yatırım.
                 </p>
             </div>
 
@@ -3996,49 +4010,49 @@
                 <article class="glass-card benefit-card">
                     <span class="benefit-tag emerald" data-i18n="why1.tag">Baskı Tasarrufu</span>
                     <h3 data-i18n="why1.title">Menü Basma Masrafına Son</h3>
-                    <p data-i18n="why1.desc">Her fiyat veya ürün değişiminde matbaada yüzlerce kağıt menüyü yeniden bastırmak zorunda kalmazsınız. QR kodunuz aynı kalır, menünüz dakikalar içinde güncellenir.</p>
+                    <p data-i18n="why1.desc">Fiyat veya ürün değişiminde yüzlerce kağıt menüyü yeniden bastırmazsınız. QR kodunuz aynı kalır, menünüz dakikalar içinde güncellenir.</p>
                 </article>
 
                 <article class="glass-card benefit-card">
                     <span class="benefit-tag" data-i18n="why2.tag">Sıfır Sunucu Kirası</span>
                     <h3 data-i18n="why2.title">Ömür Boyu Ücretsiz Hosting</h3>
-                    <p data-i18n="why2.desc">Aylık veya yıllık yüksek hosting ve sunucu faturaları ödemezsiniz. Saf HTML altyapımız sayesinde web siteniz ve QR menünüz kesintisiz şekilde internette yayında kalır.</p>
+                    <p data-i18n="why2.desc">Yüksek hosting faturaları ödemezsiniz. Saf HTML sayesinde siteniz ve QR menünüz kesintisiz yayında kalır.</p>
                 </article>
 
                 <article class="glass-card benefit-card">
                     <span class="benefit-tag purple" data-i18n="why3.tag">Premium Kalite</span>
                     <h3 data-i18n="why3.title">A Kalite Özel Web Tasarım</h3>
-                    <p data-i18n="why3.desc">Hazır şablonlar yerine işletmenizin kimliğine özel kodlanmış, telefonda ışık hızında açılan modern ve prestijli bir dijital vitrine sahip olursunuz.</p>
+                    <p data-i18n="why3.desc">Hazır şablon yerine kimliğinize özel kodlanmış, telefonda ışık hızında açılan modern bir dijital vitrine sahip olursunuz.</p>
                 </article>
 
                 <article class="glass-card benefit-card">
                     <span class="benefit-tag amber" data-i18n="why4.tag">Harita Sıralaması</span>
                     <h3 data-i18n="why4.title">Google Puan &amp; Yorum Artışı</h3>
-                    <p data-i18n="why4.desc">Google Yorum NFC/QR kartlarıyla memnun müşteriler saniyeler içinde 5 yıldız bırakır; Google Haritalar'da bulunurluğunuz ve rakiplerinize karşı güveniniz hızla artar.</p>
+                    <p data-i18n="why4.desc">Google Yorum NFC/QR kartlarıyla memnun müşteri saniyeler içinde 5 yıldız bırakır; Haritalar'da görünürlüğünüz ve güveniniz hızla artar.</p>
                 </article>
 
                 <article class="glass-card benefit-card">
                     <span class="benefit-tag purple" data-i18n="why5.tag">Sosyal Büyüme</span>
                     <h3 data-i18n="why5.title">Instagram Takipçi &amp; Etkileşim</h3>
-                    <p data-i18n="why5.desc">Müşterileriniz kullanıcı adınızı aramakla uğraşmadan tek dokunuşla Instagram profilinize ulaşır; takipçi, beğeni ve hikaye görüntülenmeniz organik olarak yükselir.</p>
+                    <p data-i18n="why5.desc">Müşteri kullanıcı adınızı aramadan tek dokunuşla Instagram profilinize ulaşır; takipçi ve beğenileriniz organik artar.</p>
                 </article>
 
                 <article class="glass-card benefit-card">
                     <span class="benefit-tag emerald" data-i18n="why6.tag">Hatasız Tahsilat</span>
                     <h3 data-i18n="why6.title">Kolay &amp; Hızlı Para Gönderimi</h3>
-                    <p data-i18n="why6.desc">QR IBAN kartınızla müşterileriniz IBAN numarasını ve alıcı adını tek dokunuşla hatasız kopyalar; kasada bekleme ve yanlış havale sorunları tamamen ortadan kalkar.</p>
+                    <p data-i18n="why6.desc">QR IBAN kartınızla müşteri IBAN ve alıcı adını tek dokunuşla hatasız kopyalar; kasa beklemesi ve yanlış havale sorunu biter.</p>
                 </article>
 
                 <article class="glass-card benefit-card">
                     <span class="benefit-tag" data-i18n="why7.tag">Anında İletişim</span>
                     <h3 data-i18n="why7.title">Müşteriler Size Kolay Ulaşır</h3>
-                    <p data-i18n="why7.desc">Numara kaydetme zahmeti olmadan tek tıkla WhatsApp mesajı, telefon araması ve yol tarifi sayesinde yeni müşteriler size zahmetsizce ulaşır ve sipariş verir.</p>
+                    <p data-i18n="why7.desc">Numara kaydetmeden tek tıkla WhatsApp mesajı, arama ve yol tarifi; yeni müşteriler size zahmetsizce ulaşıp sipariş verir.</p>
                 </article>
 
                 <article class="glass-card benefit-card">
                     <span class="benefit-tag amber" data-i18n="why8.tag">Marka İmajı</span>
                     <h3 data-i18n="why8.title">İlk İzlenimde Güven &amp; Prestij</h3>
-                    <p data-i18n="why8.desc">Masada modern QR menü, kasada tek tık QR IBAN ve temassız NFC kart gören müşteride işletmenize karşı anında profesyonel, düzenli ve güvenilir bir izlenim oluşur.</p>
+                    <p data-i18n="why8.desc">Masada QR menü, kasada tek tık QR IBAN ve temassız NFC kart gören müşteride işletmeniz anında profesyonel ve güvenilir görünür.</p>
                 </article>
             </div>
 
@@ -4369,29 +4383,29 @@
                 'srv.desc': 'We build modern, contactless digital infrastructure so customers can interact with your business effortlessly from the moment they sit down or pay.',
                 'srv.btn': 'Get Quote for This Service',
                 'srv1.title': 'QR-Coded Digital Menus',
-                'srv1.desc': 'We craft categorized, image-ready modern QR digital menu pages that open in seconds without downloading any app.',
+                'srv1.desc': 'We build visual, categorized QR digital menus that open in seconds — no app download needed.',
                 'srv1.li1': '✓ Lightning-fast pure HTML loading',
                 'srv1.li2': '✓ Table-ready custom QR integration',
                 'srv2.ribbon': 'NEW SERVICE',
                 'srv2.title': 'QR IBAN Cards',
-                'srv2.desc': 'When customers scan the QR code at your counter or table, your custom HTML page opens and your IBAN & recipient name copy in one tap with zero mistakes.',
+                'srv2.desc': 'Scan the QR code at the table or counter and your payment page opens; IBAN and recipient name copy error-free in one tap.',
                 'srv2.li1': '✓ No more mistyped IBAN numbers',
                 'srv2.li2': '✓ One-tap IBAN & Recipient Name copy',
                 'srv3.ribbon': 'CUSTOM DESIGN',
                 'srv3.title': 'Custom Websites & HTML Pages',
-                'srv3.desc': 'We code brand-tailored, mobile-responsive websites optimized for Google discovery and direct customer orders or inquiries.',
+                'srv3.desc': 'We code custom, mobile-friendly websites in your corporate identity — easy to find on Google and focused on orders and contact.',
                 'srv3.li1': '✓ 100% mobile & tablet responsive',
                 'srv3.li2': '✓ One-tap directions & ordering',
                 'srv4.title': 'Google Review & Rating Cards',
-                'srv4.desc': 'When customers tap their phone or scan the QR code, they go straight to your Google Maps review screen in seconds.',
+                'srv4.desc': 'As soon as customers tap their phone to the card or scan the QR code, they land directly on your Google Maps review screen.',
                 'srv4.li1': '✓ Rapid growth in 5-star reviews',
                 'srv4.li2': '✓ Dual contactless NFC + QR technology',
                 'srv5.title': 'Instagram & WhatsApp NFC Cards',
-                'srv5.desc': 'Smart cards that grow your Instagram followers in one tap and start a direct WhatsApp chat without saving a phone number.',
+                'srv5.desc': 'Smart cards that gain you Instagram followers with one tap and start a direct WhatsApp chat — no need to save your number.',
                 'srv5.li1': '✓ Instant Instagram profile launch',
                 'srv5.li2': '✓ Direct WhatsApp orders & bookings',
                 'srv7.title': 'QR-Coded Digital Posters',
-                'srv7.desc': 'Custom-designed posters pair your business, product, or campaign with a scannable QR code that opens your menu, contact, or promotional page.',
+                'srv7.desc': 'We combine your business, product or campaign with a scannable QR code on a poster that leads to your menu, contact or promo page.',
                 'srv7.li1': '✓ Branded poster design with QR destination',
                 'srv7.li2': '✓ One scan for menus, offers, and contact',
                 'srv6.ribbon': 'BEST VALUE',
@@ -4412,7 +4426,7 @@
                 'clients.label': 'Live Businesses Using Our Work:',
                 'port.tag': 'Live Client Projects',
                 'port.title': 'Live QR Menus & Restaurant Ordering Projects',
-                'port.desc': 'Explore live QR menu, restaurant ordering, WhatsApp ordering and app download card experiences in the windows below — preview fullscreen or open in a new tab.',
+                'port.desc': 'Explore live QR menu and ordering experiences in the windows below — preview fullscreen or open in a new tab.',
                 'port.kicker': 'QR-Coded HTML Digital Menu',
                 'status.live': 'Live',
                 'loader.menu': 'Loading Live Menu...',
@@ -4422,7 +4436,7 @@
                 'port3.desc': 'Custom QR-coded HTML digital menu system crafted for Can Pide Buca. Browse pide and grill items right inside the frame.',
                 'port4.desc': 'Nezih Pide’s digital menu, featuring wood-fired pide and signature dishes. Browse the live QR menu directly in the preview frame.',
                 'port5.kicker': 'Digital Menu & Online Ordering',
-                'port5.desc': 'A live restaurant menu and ordering experience for Ankara Dönercisi Ramazan Usta, with searchable items, portion choices, a shopping cart, and order tracking.', 'port6.kicker': 'WhatsApp Ordering Card', 'port6.desc': 'A WhatsApp ordering card prepared for Ankara Dönercisi Ramazan Usta: customers send their order in seconds with a ready-made message. Preview the live card in the frame.', 'port7.kicker': 'QMOVE App Download Card', 'port7.desc': 'A QMOVE app download card prepared for Ankara Dönercisi: customers download the app from Google Play and copy the address in one tap. Preview the live card in the frame.', 'port8.kicker': 'Custom Designed Website', 'port8.desc': 'A custom-designed story and memories website prepared for Tolga & Armina. Preview the live site in the frame.', 'wa.tag': 'Ordering via WhatsApp', 'wa.title': 'WhatsApp Ordering Cards', 'wa.desc': 'When your customers scan your card, their order reaches you in seconds via WhatsApp with a ready-made message. Explore the live example below.', 'qm.tag': 'App Download Card', 'qm.title': 'QMOVE App Cards', 'qm.desc': 'When your customers scan your card, they download the QMOVE app from Google Play and copy your address in one tap. Explore the live example below.', 'srv8.ribbon': 'NEW PRODUCT', 'srv8.title': 'WhatsApp Ordering Cards', 'srv8.desc': 'When your customers scan your QR code, they send their order to you via WhatsApp in seconds with a ready-made message — and you receive the order as an editable message right away.', 'srv8.li1': '✓ Orders in seconds with a ready-made message', 'srv8.li2': '✓ Direct chat without saving your number', 'srv9.ribbon': 'NEW PRODUCT', 'srv9.title': 'QMOVE App Cards', 'srv9.desc': 'When your customers scan your QR code, they download the QMOVE app from Google Play and can copy your business address in one tap and paste it into the app.', 'srv9.li1': '✓ App download via Google Play', 'srv9.li2': '✓ One-tap address copying', 'mnav.whatsapp': 'WhatsApp Ordering Cards', 'mnav.qmove': 'QMOVE App Cards', 'loader.whatsapp': 'Loading WhatsApp Card...', 'loader.qmove': 'Loading QMOVE Card...', 'loader.site': 'Loading Website...', 'btn.showMore': 'Show More', 'btn.showLess': 'Show Less',
+                'port5.desc': 'A live restaurant menu and ordering experience for Ankara Dönercisi Ramazan Usta, with searchable items, portion choices, a shopping cart, and order tracking.', 'port6.kicker': 'WhatsApp Ordering Card', 'port6.desc': 'A WhatsApp ordering card prepared for Ankara Dönercisi Ramazan Usta: customers send their order in seconds with a ready-made message. Preview the live card in the frame.', 'port7.kicker': 'QMOVE App Download Card', 'port7.desc': 'A QMOVE app download card prepared for Ankara Dönercisi: customers download the app from Google Play and copy the address in one tap. Preview the live card in the frame.', 'port8.kicker': 'Custom Designed Website', 'port8.desc': 'A custom-designed story and memories website prepared for Tolga & Armina. Preview the live site in the frame.', 'wa.tag': 'Ordering via WhatsApp', 'wa.title': 'WhatsApp Ordering Cards', 'wa.desc': 'Customers send their order via WhatsApp in seconds with a ready-made message. Explore the live example below.', 'qm.tag': 'App Download Card', 'qm.title': 'QMOVE App Cards', 'qm.desc': 'Customers download QMOVE from Google Play and copy your address in one tap. Explore the live example below.', 'srv8.ribbon': 'NEW PRODUCT', 'srv8.title': 'WhatsApp Ordering Cards', 'srv8.desc': 'When customers scan your QR code, they send their order via WhatsApp in seconds with a ready-made message — editable before sending.', 'srv8.li1': '✓ Orders in seconds with a ready-made message', 'srv8.li2': '✓ Direct chat without saving your number', 'srv9.ribbon': 'NEW PRODUCT', 'srv9.title': 'QMOVE App Cards', 'srv9.desc': 'When customers scan your QR code, QMOVE downloads from Google Play; your address copies in one tap and pastes straight into the app.', 'srv9.li1': '✓ App download via Google Play', 'srv9.li2': '✓ One-tap address copying', 'mnav.whatsapp': 'WhatsApp Ordering Cards', 'mnav.qmove': 'QMOVE App Cards', 'loader.whatsapp': 'Loading WhatsApp Card...', 'loader.qmove': 'Loading QMOVE Card...', 'loader.site': 'Loading Website...', 'btn.showMore': 'Show More', 'btn.showLess': 'Show Less',
                 'poster.tag': 'QR-Coded Digital Poster',
                 'poster.title': 'QR-Coded Digital Poster Showcase',
                 'poster.desc': 'Explore QR-coded digital poster designs created for businesses. Our first example was made for Can Pide Buca.',
@@ -4435,7 +4449,7 @@
                 'btn.newTab': 'Open in New Tab ↗',
                 'iban.tag': 'One-Tap Bank Transfers',
                 'iban.title': 'QR IBAN Cards & Digital Payment Solutions',
-                'iban.desc': 'Customers scan the table or counter QR code with their phone camera to open your custom HTML payment page and copy your IBAN & recipient name error-free.',
+                'iban.desc': 'Scan the QR code with your phone camera and your payment page opens instantly; IBAN and recipient name copy error-free in one tap.',
                 'iban.kicker': 'QR-Coded HTML IBAN Card',
                 'iban1.title': 'Tolga Doğan — QR IBAN Card',
                 'iban1.desc': 'One-tap copy QR IBAN Card HTML page built for Tolga Doğan. Test the instant IBAN and recipient copy buttons directly inside the live window.',
@@ -4528,28 +4542,28 @@
                 'why.desc': 'More than a sleek page or smart card—we deliver a real digital investment that cuts recurring print/hosting costs, boosts trust, and keeps you visible online.',
                 'why1.tag': 'Print Savings',
                 'why1.title': 'End Menu Reprinting Costs',
-                'why1.desc': 'Never pay print shops to reprint hundreds of paper menus every time prices change. Keep your existing QR codes and update your menu in minutes.',
+                'why1.desc': 'No more reprinting hundreds of paper menus for every price change. Your QR code stays the same — your menu updates in minutes.',
                 'why2.tag': 'Zero Server Rent',
                 'why2.title': 'Lifetime Free Hosting',
-                'why2.desc': 'Avoid expensive monthly or annual server and hosting bills. Our pure HTML architecture keeps your site and QR menu online reliably.',
+                'why2.desc': 'No high monthly or yearly hosting bills. Thanks to our pure HTML setup, your website and QR menu stay online without interruption.',
                 'why3.tag': 'Premium Quality',
                 'why3.title': 'A-Grade Custom Web Design',
-                'why3.desc': 'Stand out with a bespoke, fast-loading mobile showcase coded specifically for your brand instead of generic, slow templates.',
+                'why3.desc': 'Instead of ready-made templates, you get a modern, prestigious digital showcase coded to your identity — opening at lightning speed on phones.',
                 'why4.tag': 'Maps Ranking',
                 'why4.title': 'Higher Google Ratings & Reviews',
-                'why4.desc': 'Happy customers leave 5-star reviews in seconds via NFC/QR Google Review cards, boosting your Google Maps visibility above competitors.',
+                'why4.desc': 'With Google review NFC/QR cards, happy customers leave 5 stars in seconds — boosting your Google Maps visibility and trust over competitors.',
                 'why5.tag': 'Social Growth',
                 'why5.title': 'More Instagram Followers & Reach',
-                'why5.desc': 'Customers reach your Instagram page in a single tap without typing usernames, organically increasing followers, likes, and story views.',
+                'why5.desc': 'Customers reach your Instagram profile with one tap instead of searching your username — followers, likes and story views grow organically.',
                 'why6.tag': 'Error-Free Pay',
                 'why6.title': 'Fast & Mistake-Free Transfers',
-                'why6.desc': 'Customers copy your IBAN and recipient name in one tap via your QR IBAN card—eliminating counter delays and transfer typos.',
+                'why6.desc': 'With your QR IBAN card, customers copy IBAN and recipient name error-free in one tap — no waiting at the counter, no wrong transfers.',
                 'why7.tag': 'Instant Reach',
                 'why7.title': 'Customers Reach You Effortlessly',
-                'why7.desc': 'Direct WhatsApp chat without saving numbers, one-tap calling, and map directions bring new inquiries and orders without friction.',
+                'why7.desc': 'With one tap — no need to save a number — customers can message you on WhatsApp, call you or get directions, and place orders effortlessly.',
                 'why8.tag': 'Brand Image',
                 'why8.title': 'Instant Trust & First Impression',
-                'why8.desc': 'Modern QR menus, one-tap IBAN cards, and contactless NFC tags immediately signal professionalism and reliability to every visitor.',
+                'why8.desc': 'A modern QR menu on the table, one-tap QR IBAN at the counter and contactless NFC cards instantly make your business look professional, organized and trustworthy.',
                 'sav.tag': 'Smart Infrastructure Over Legacy Costs',
                 'sav.title': 'Set Up Once, Save for Years',
                 'sav.desc': 'Replace recurring print expenses, monthly website rentals, and missed review or follower opportunities with one permanent digital setup.',
@@ -4589,7 +4603,7 @@
                 'nav.menus': 'QR Menus <span class="badge-live">Live</span>',
                 'nav.iban': 'QR IBAN Cards <span class="badge-new">New</span>',
                 'hero.title': 'Next-Generation <br><span class="text-gradient">Digital Menus &amp; Contactless Solutions</span>',
-                'hero.desc': 'For cafés, restaurants and local businesses worldwide, we boost customer service with lightning-fast <strong>HTML QR menus</strong>, one-tap-copy <strong>QR IBAN cards</strong>, custom-designed <strong>business websites</strong>, <strong>WhatsApp ordering cards</strong> with ready-made messages, <strong>QMOVE app cards</strong> that drive Google Play downloads, and <strong>NFC/QR cards for Google reviews, Instagram and WhatsApp</strong>.',
+                'hero.desc': 'For cafés, restaurants and local businesses: lightning-fast <strong>HTML QR menus</strong>, one-tap <strong>QR IBAN cards</strong>, custom <strong>websites</strong>, <strong>WhatsApp ordering cards</strong>, Google Play <strong>QMOVE app cards</strong>, and <strong>NFC/QR cards for Google reviews, Instagram and WhatsApp</strong> — to boost your customer interaction.',
                 'pkg1.li1': '✓ HTML QR Menu <strong>or</strong> QR IBAN Card',
                 'sav.bad': '<strong style="color:#fda4af;">✕ Traditional Way</strong>• Reprinting menus on every price change<br>• Annual hosting &amp; maintenance fees<br>• Reading IBANs aloud &amp; transfer typos<br>• Hard to ask customers for reviews/follows',
                 'sav.good': '<strong style="color:#6ee7b7;">✓ With MT Digital</strong>• Zero print costs, instant updates<br>• Lifetime free static hosting infrastructure<br>• Error-free one-tap QR IBAN copy<br>• More 5-star Google reviews &amp; Instagram growth'
@@ -4620,12 +4634,12 @@
                 'hero.pill': 'Digitale Infrastruktur der nächsten Generation für Unternehmen', 'hero.cta1': 'Unsere Arbeit ansehen', 'hero.cta2': 'QR-IBAN-Karten ansehen', 'hero.cta3': 'Jetzt Angebot erstellen',
                 'stat1.val': '100 %', 'stat1.lbl': 'Schnelles, mobiloptimiertes HTML', 'stat2.val': '1 Klick', 'stat2.lbl': 'QR-IBAN kopieren', 'stat3.val': '5 Sterne', 'stat3.lbl': 'Mehr Google-Bewertungen', 'stat4.val': '24/7', 'stat4.lbl': 'Technischer Support rund um die Uhr',
                 'srv.tag': 'Unsere Leistungen', 'srv.title': 'Digitale Lösungen, die Ihr Unternehmen stärken', 'srv.desc': 'Wir entwickeln moderne, kontaktlose digitale Lösungen, damit Ihre Kunden mühelos mit Ihrem Unternehmen interagieren können.', 'srv.btn': 'Angebot für diese Leistung anfordern',
-                'srv1.title': 'Digitale QR-Menüs', 'srv1.desc': 'Moderne, bebilderte und kategorisierte QR-Menüs, die sich ohne App-Download in Sekunden öffnen.', 'srv1.li1': '✓ Blitzschnelles HTML', 'srv1.li2': '✓ Individuelle QR-Codes für Tische',
-                'srv2.ribbon': 'NEUE LEISTUNG', 'srv2.title': 'QR-IBAN-Karten', 'srv2.desc': 'Beim Scannen des QR-Codes öffnet sich Ihre individuelle HTML-Seite. IBAN und Empfängername lassen sich mit einem Fingertipp fehlerfrei kopieren.', 'srv2.li1': '✓ Keine falsch abgetippten IBANs mehr', 'srv2.li2': '✓ IBAN und Empfängername mit einem Klick kopieren',
-                'srv3.ribbon': 'INDIVIDUELLES DESIGN', 'srv3.title': 'Individuelle Websites & HTML-Seiten', 'srv3.desc': 'Wir erstellen markengerechte, mobiloptimierte Websites, die bei Google gefunden werden und Bestellungen sowie Anfragen erleichtern.', 'srv3.li1': '✓ Für Smartphone und Tablet optimiert', 'srv3.li2': '✓ Wegbeschreibung und Bestellung mit einem Klick',
-                'srv4.title': 'Google-Bewertungskarten', 'srv4.desc': 'Durch Antippen der Karte oder Scannen des QR-Codes gelangen Kunden direkt zu Ihrer Bewertungsseite auf Google Maps.', 'srv4.li1': '✓ Mehr 5-Sterne-Bewertungen', 'srv4.li2': '✓ Kontaktlose NFC- und QR-Technologie',
-                'srv5.title': 'Instagram- & WhatsApp-NFC-Karten', 'srv5.desc': 'Smarte Karten, die neue Instagram-Follower gewinnen und WhatsApp-Chats ohne gespeicherte Telefonnummer starten.', 'srv5.li1': '✓ Direkt zum Instagram-Profil', 'srv5.li2': '✓ WhatsApp-Bestellungen und Terminbuchungen',
-                'srv7.title': 'Digitale QR-Poster', 'srv7.desc': 'Individuell gestaltete Poster verbinden Ihr Unternehmen, Produkt oder Ihre Kampagne mit einem QR-Code zu Menü, Kontakt oder Angebotsseite.', 'srv7.li1': '✓ Markengerechtes Poster mit QR-Ziel', 'srv7.li2': '✓ Ein Scan für Menü, Angebote und Kontakt',
+                'srv1.title': 'Digitale QR-Menüs', 'srv1.desc': 'Wir erstellen visuelle, kategorisierte QR-Digitalmenüs, die in Sekunden öffnen — ganz ohne App-Download.', 'srv1.li1': '✓ Blitzschnelles HTML', 'srv1.li2': '✓ Individuelle QR-Codes für Tische',
+                'srv2.ribbon': 'NEUE LEISTUNG', 'srv2.title': 'QR-IBAN-Karten', 'srv2.desc': 'QR-Code am Tisch oder an der Kasse scannen und Ihre Zahlungsseite öffnet sich; IBAN und Empfängername werden fehlerfrei mit einem Fingertipp kopiert.', 'srv2.li1': '✓ Keine falsch abgetippten IBANs mehr', 'srv2.li2': '✓ IBAN und Empfängername mit einem Klick kopieren',
+                'srv3.ribbon': 'INDIVIDUELLES DESIGN', 'srv3.title': 'Individuelle Websites & HTML-Seiten', 'srv3.desc': 'Wir programmieren individuelle, mobilfreundliche Websites in Ihrer Corporate Identity — leicht auf Google zu finden und auf Bestellung und Kontakt ausgerichtet.', 'srv3.li1': '✓ Für Smartphone und Tablet optimiert', 'srv3.li2': '✓ Wegbeschreibung und Bestellung mit einem Klick',
+                'srv4.title': 'Google-Bewertungskarten', 'srv4.desc': 'Sobald Kunden ihr Telefon an die Karte halten oder den QR-Code scannen, landen sie direkt auf Ihrem Google-Bewertungsbildschirm.', 'srv4.li1': '✓ Mehr 5-Sterne-Bewertungen', 'srv4.li2': '✓ Kontaktlose NFC- und QR-Technologie',
+                'srv5.title': 'Instagram- & WhatsApp-NFC-Karten', 'srv5.desc': 'Smarte Karten, die Ihnen per Fingertipp Instagram-Follower bringen und einen direkten WhatsApp-Chat starten — ganz ohne Nummern speichern.', 'srv5.li1': '✓ Direkt zum Instagram-Profil', 'srv5.li2': '✓ WhatsApp-Bestellungen und Terminbuchungen',
+                'srv7.title': 'Digitale QR-Poster', 'srv7.desc': 'Wir verbinden Ihr Geschäft, Produkt oder Ihre Kampagne mit einem scannbaren QR-Code auf einem Poster, das zu Ihrem Menü, Kontakt oder Ihrer Aktionsseite führt.', 'srv7.li1': '✓ Markengerechtes Poster mit QR-Ziel', 'srv7.li2': '✓ Ein Scan für Menü, Angebote und Kontakt',
                 'srv6.ribbon': 'BESTES ANGEBOT', 'srv6.title': 'Alle Leistungen im Paket – zum Vorteilspreis', 'srv6.btn': 'Paketpreis anfragen →',
                 'sector.title': 'Für diese Branchen (anklicken und Vorschau ansehen)', 'sector.cafe': 'Restaurants & Cafés', 'sector.kebab': 'Döner & Pide', 'sector.salon': 'Friseursalons & Barbiere', 'sector.carwash': 'Autowäsche & Pflege', 'sector.gym': 'Fitnessstudios', 'sector.boutique': 'Boutiquen & Einzelhandel', 'sector.clinic': 'Kliniken & Apotheken', 'sector.bakery': 'Bäckereien & Konditoreien',
                 'clients.label': 'Unternehmen mit unseren Lösungen:', 'port.tag': 'Live-Kundenprojekte', 'port.title': 'Live-QR-Menüs & Restaurant-Bestellprojekte', 'port.kicker': 'Digitales HTML-QR-Menü', 'status.live': 'Live', 'loader.menu': 'Live-Menü wird geladen …', 'loader.iban': 'IBAN-Karte wird geladen …', 'btn.fullPreview': 'Vollbildvorschau', 'btn.newTab': 'In neuem Tab öffnen ↗',
@@ -4638,16 +4652,16 @@
                 'form.title': 'WhatsApp-Angebotsformular', 'form.bizLabel': 'Unternehmensname', 'form.srvLabel': 'Gewünschte Leistungen (Mehrfachauswahl)', 'form.submit': 'Angebot per WhatsApp anfordern', 'form.copyBtn': 'Nachricht kopieren', 'footer.rights': 'Alle Rechte vorbehalten.', 'modal.close': 'Schließen ✕', 'float.wa': 'Schnell per WhatsApp',
                 'srv6.desc': 'Starten Sie Ihr QR-Menü, Ihre QR-IBAN-Karte, Ihre WhatsApp-Bestellkarte, Ihre QMOVE-App-Karte, Ihre individuelle Website, Google-Bewertungen und Ihre Instagram-/WhatsApp-NFC-Lösungen gemeinsam mit exklusivem Paketrabatt.',
                 'srv6.li1': '✓ Preisvorteil gegenüber einzelnen Leistungen', 'srv6.li2': '✓ Einheitliches QR-/NFC-Design für Tische und Kasse',
-                'port.desc': 'Erleben Sie Live-QR-Menüs, Restaurant-Bestellungen, WhatsApp-Bestell- und App-Downloadkarten in den Fenstern unten — in Vollbild ansehen oder in einem neuen Tab öffnen.',
+                'port.desc': 'Erleben Sie Live-QR-Menüs und Bestellungen in den Fenstern unten — Vollbild oder neuer Tab.',
                 'port1.desc': 'Individuelles HTML-QR-Menü für Bizim Dönerci Musa Usta. Scrollen Sie im Live-Fenster durch die Speisekarte.',
                 'port2.desc': 'Individuelles HTML-QR-Menü für Enko’nun Yeri. Testen Sie das Live-Menü direkt in der Vorschau.',
                 'port3.desc': 'Individuelles HTML-QR-Menü für Can Pide Buca. Entdecken Sie Pide- und Grillgerichte direkt im Vorschaufenster.',
                 'port4.desc': 'Digitale Speisekarte von Nezih Pide mit Holzofen-Pide und Spezialitäten. Entdecken Sie das Live-QR-Menü direkt im Vorschaufenster.',
                 'port5.kicker': 'Digitale Speisekarte & Online-Bestellung',
-                'port5.desc': 'Live-Speisekarte und Bestellerlebnis für Ankara Dönercisi Ramazan Usta mit durchsuchbaren Gerichten, Portionsauswahl, Warenkorb und Bestellverfolgung.', 'port6.kicker': 'WhatsApp-Bestellkarte', 'port6.desc': 'WhatsApp-Bestellkarte für Ankara Dönercisi Ramazan Usta: Kunden senden ihre Bestellung in Sekunden mit einer vorbereiteten Nachricht. Live-Karte im Fenster ansehen.', 'port7.kicker': 'QMOVE-App-Downloadkarte', 'port7.desc': 'QMOVE-App-Downloadkarte für Ankara Dönercisi: Kunden laden die App bei Google Play herunter und kopieren die Adresse mit einem Fingertipp. Live-Karte im Fenster ansehen.', 'port8.kicker': 'Individuell gestaltete Website', 'port8.desc': 'Individuell gestaltete Story- und Erinnerungs-Website für Tolga & Armina. Live-Website im Fenster ansehen.', 'wa.tag': 'Bestellung per WhatsApp', 'wa.title': 'WhatsApp-Bestellkarten', 'wa.desc': 'Wenn Ihre Kunden Ihre Karte scannen, erreicht ihre Bestellung Sie in Sekunden per WhatsApp mit einer vorbereiteten Nachricht. Sehen Sie sich das Live-Beispiel unten an.', 'qm.tag': 'App-Downloadkarte', 'qm.title': 'QMOVE-App-Karten', 'qm.desc': 'Wenn Ihre Kunden Ihre Karte scannen, laden sie die QMOVE-App bei Google Play herunter und kopieren Ihre Adresse mit einem Fingertipp. Sehen Sie sich das Live-Beispiel unten an.', 'srv8.ribbon': 'NEUES PRODUKT', 'srv8.title': 'WhatsApp-Bestellkarten', 'srv8.desc': 'Wenn Ihre Kunden Ihren QR-Code scannen, senden sie ihre Bestellung in Sekunden per WhatsApp mit einer vorbereiteten Nachricht an Sie — und Sie erhalten die Bestellung sofort als bearbeitbare Nachricht.', 'srv8.li1': '✓ Bestellung in Sekunden mit vorbereiteter Nachricht', 'srv8.li2': '✓ Direktchat ohne Nummern speichern', 'srv9.ribbon': 'NEUES PRODUKT', 'srv9.title': 'QMOVE-App-Karten', 'srv9.desc': 'Wenn Ihre Kunden Ihren QR-Code scannen, laden sie die QMOVE-App bei Google Play herunter und können Ihre Geschäftsadresse mit einem Fingertipp kopieren und in die App einfügen.', 'srv9.li1': '✓ App-Download über Google Play', 'srv9.li2': '✓ Adresse mit einem Fingertipp kopieren', 'mnav.whatsapp': 'WhatsApp-Bestellkarten', 'mnav.qmove': 'QMOVE-App-Karten', 'loader.whatsapp': 'WhatsApp-Karte wird geladen …', 'loader.qmove': 'QMOVE-Karte wird geladen …', 'loader.site': 'Website wird geladen …', 'btn.showMore': 'Mehr anzeigen', 'btn.showLess': 'Weniger anzeigen',
+                'port5.desc': 'Live-Speisekarte und Bestellerlebnis für Ankara Dönercisi Ramazan Usta mit durchsuchbaren Gerichten, Portionsauswahl, Warenkorb und Bestellverfolgung.', 'port6.kicker': 'WhatsApp-Bestellkarte', 'port6.desc': 'WhatsApp-Bestellkarte für Ankara Dönercisi Ramazan Usta: Kunden senden ihre Bestellung in Sekunden mit einer vorbereiteten Nachricht. Live-Karte im Fenster ansehen.', 'port7.kicker': 'QMOVE-App-Downloadkarte', 'port7.desc': 'QMOVE-App-Downloadkarte für Ankara Dönercisi: Kunden laden die App bei Google Play herunter und kopieren die Adresse mit einem Fingertipp. Live-Karte im Fenster ansehen.', 'port8.kicker': 'Individuell gestaltete Website', 'port8.desc': 'Individuell gestaltete Story- und Erinnerungs-Website für Tolga & Armina. Live-Website im Fenster ansehen.', 'wa.tag': 'Bestellung per WhatsApp', 'wa.title': 'WhatsApp-Bestellkarten', 'wa.desc': 'Kunden senden ihre Bestellung in Sekunden per WhatsApp mit vorbereiteter Nachricht. Live-Beispiel unten ansehen.', 'qm.tag': 'App-Downloadkarte', 'qm.title': 'QMOVE-App-Karten', 'qm.desc': 'Kunden laden QMOVE bei Google Play herunter und kopieren Ihre Adresse mit einem Fingertipp. Live-Beispiel unten ansehen.', 'srv8.ribbon': 'NEUES PRODUKT', 'srv8.title': 'WhatsApp-Bestellkarten', 'srv8.desc': 'Wenn Kunden Ihren QR-Code scannen, senden sie ihre Bestellung in Sekunden per WhatsApp mit einer vorbereiteten Nachricht — vor dem Senden bearbeitbar.', 'srv8.li1': '✓ Bestellung in Sekunden mit vorbereiteter Nachricht', 'srv8.li2': '✓ Direktchat ohne Nummern speichern', 'srv9.ribbon': 'NEUES PRODUKT', 'srv9.title': 'QMOVE-App-Karten', 'srv9.desc': 'Wenn Kunden Ihren QR-Code scannen, lädt QMOVE bei Google Play herunter; Ihre Adresse wird per Fingertipp kopiert und direkt in die App eingefügt.', 'srv9.li1': '✓ App-Download über Google Play', 'srv9.li2': '✓ Adresse mit einem Fingertipp kopieren', 'mnav.whatsapp': 'WhatsApp-Bestellkarten', 'mnav.qmove': 'QMOVE-App-Karten', 'loader.whatsapp': 'WhatsApp-Karte wird geladen …', 'loader.qmove': 'QMOVE-Karte wird geladen …', 'loader.site': 'Website wird geladen …', 'btn.showMore': 'Mehr anzeigen', 'btn.showLess': 'Weniger anzeigen',
                 'poster.tag': 'Digitales QR-Poster', 'poster.title': 'Beispiele für digitale QR-Poster', 'poster.desc': 'Entdecken Sie digitale QR-Poster für Unternehmen. Unser erstes Beispiel wurde für Can Pide Buca erstellt.', 'poster.kicker': 'Digitales QR-Menüposter', 'poster.client': 'Can Pide Buca — QR-Menüposter', 'poster.caption': 'Ein Poster für Can Pide Buca, das Kunden einlädt, den QR-Code auf dem Tisch zu scannen und das digitale Menü zu öffnen.',
                 'cb.posterTitle': 'Digitales QR-Poster', 'cb.posterSub': 'Markengerechtes Design mit QR-Ziel',
-                'iban.desc': 'Kunden scannen den QR-Code am Tisch oder an der Kasse, öffnen Ihre HTML-Zahlungsseite und kopieren IBAN sowie Empfängername fehlerfrei.',
+                'iban.desc': 'Scannen Sie den QR-Code mit der Handykamera und Ihre Zahlungsseite öffnet sofort; IBAN und Empfängername werden fehlerfrei mit einem Fingertipp kopiert.',
                 'iban1.title': 'Tolga Doğan — QR-IBAN-Karte', 'iban1.desc': 'HTML-QR-IBAN-Karte für Tolga Doğan mit Kopierfunktion per Fingertipp. Testen Sie IBAN und Empfängername direkt im Live-Fenster.',
                 'iban2.title': 'Perde Evi — QR-IBAN-Karte', 'iban2.desc': 'Individuelle QR-IBAN-Karte für Perde Evi. Testen Sie die Live-Zahlungsseite für schnelle und fehlerfreie Überweisungen.',
                 'iban3.title': 'Hero Gym — QR-IBAN-Karte', 'iban3.desc': 'QR-IBAN-Karte für Hero Gym mit Kopierfunktion per Fingertipp. Die Live-Seite erleichtert Mitgliedsbeiträge und Zahlungen an der Kasse.',
@@ -4682,14 +4696,14 @@
                 'faq4.q': 'Wie schnell erfolgt die Bereitstellung?', 'faq4.a': 'QR-IBAN-Karten sind in der Regel noch am selben Tag fertig und online. QR-Menüs und individuelle HTML-Websites werden je nach Umfang schnell als Live-Vorschau bereitgestellt.',
                 'faq5.q': 'Können mehrere Bank-IBANs auf einer QR-IBAN-Karte angezeigt werden?', 'faq5.a': 'Ja. Auf einer einzelnen, an Ihre Markenfarben angepassten Seite können mehrere Bankkonten, Empfängernamen und Kopierfunktionen mit einem Fingertipp angezeigt werden.',
                 'why.tag': 'Mehrwert & Einsparungen', 'why.desc': 'Mehr als eine moderne Website oder smarte Karte: eine digitale Investition, die laufende Druck- und Hostingkosten senkt, Vertrauen stärkt und Ihre Online-Sichtbarkeit verbessert.',
-                'why1.tag': 'Druckkosten sparen', 'why1.title': 'Keine neuen Menüdrucke bei Preisänderungen', 'why1.desc': 'Lassen Sie nicht bei jeder Preisänderung Hunderte Papiermenüs neu drucken. Behalten Sie Ihre QR-Codes und aktualisieren Sie das Menü in wenigen Minuten.',
-                'why2.tag': 'Keine Servermiete', 'why2.title': 'Dauerhaft kostenloses Hosting', 'why2.desc': 'Vermeiden Sie teure monatliche oder jährliche Server- und Hostingkosten. Unsere HTML-Lösung hält Website und QR-Menü zuverlässig online.',
-                'why3.tag': 'Premiumqualität', 'why3.title': 'Individuelles Webdesign in Topqualität', 'why3.desc': 'Heben Sie sich mit einer individuellen, schnell ladenden und mobiloptimierten Website für Ihre Marke von langsamen Standardvorlagen ab.',
-                'why4.tag': 'Bessere Platzierung auf Maps', 'why4.title': 'Mehr und bessere Google-Bewertungen', 'why4.desc': 'Zufriedene Kunden geben über NFC-/QR-Bewertungskarten in Sekunden eine 5-Sterne-Bewertung ab. Das verbessert Ihre Sichtbarkeit auf Google Maps.',
-                'why5.tag': 'Mehr Reichweite', 'why5.title': 'Mehr Instagram-Follower und Reichweite', 'why5.desc': 'Kunden öffnen Ihr Instagram-Profil mit einem Fingertipp. So gewinnen Sie organisch mehr Follower, Likes und Story-Aufrufe.',
-                'why6.tag': 'Fehlerfrei bezahlen', 'why6.title': 'Schnelle und sichere Überweisungen', 'why6.desc': 'Kunden kopieren IBAN und Empfängername über Ihre QR-IBAN-Karte mit einem Fingertipp. Das verkürzt Wartezeiten und verhindert Tippfehler.',
-                'why7.tag': 'Direkt erreichbar', 'why7.title': 'Kunden erreichen Sie ganz einfach', 'why7.desc': 'WhatsApp-Chat ohne Nummernspeicherung, Anruf mit einem Fingertipp und Wegbeschreibung erleichtern neue Anfragen und Bestellungen.',
-                'why8.tag': 'Markenauftritt', 'why8.title': 'Vertrauen vom ersten Eindruck an', 'why8.desc': 'Moderne QR-Menüs, IBAN-Karten mit Kopierfunktion und kontaktlose NFC-Karten vermitteln Besuchern sofort Professionalität und Zuverlässigkeit.',
+                'why1.tag': 'Druckkosten sparen', 'why1.title': 'Keine neuen Menüdrucke bei Preisänderungen', 'why1.desc': 'Schluss mit dem Nachdruck von Hunderten Papiermenüs bei jeder Preisänderung. Ihr QR-Code bleibt gleich — Ihr Menü ist in Minuten aktualisiert.',
+                'why2.tag': 'Keine Servermiete', 'why2.title': 'Dauerhaft kostenloses Hosting', 'why2.desc': 'Keine hohen monatlichen oder jährlichen Hosting-Rechnungen. Dank reinem HTML bleiben Ihre Website und Ihr QR-Menü unterbrechungsfrei online.',
+                'why3.tag': 'Premiumqualität', 'why3.title': 'Individuelles Webdesign in Topqualität', 'why3.desc': 'Statt Fertigvorlagen erhalten Sie eine moderne, hochwertige digitale Präsenz, codiert nach Ihrer Identität — blitzschnell auf dem Handy.',
+                'why4.tag': 'Bessere Platzierung auf Maps', 'why4.title': 'Mehr und bessere Google-Bewertungen', 'why4.desc': 'Mit Google-Bewertungs-NFC/QR-Karten hinterlassen zufriedene Kunden in Sekunden 5 Sterne — mehr Sichtbarkeit auf Google Maps und mehr Vertrauen gegenüber der Konkurrenz.',
+                'why5.tag': 'Mehr Reichweite', 'why5.title': 'Mehr Instagram-Follower und Reichweite', 'why5.desc': 'Kunden erreichen Ihr Instagram-Profil mit einem Fingertipp, statt Ihren Namen zu suchen — Follower, Likes und Story-Aufrufe wachsen organisch.',
+                'why6.tag': 'Fehlerfrei bezahlen', 'why6.title': 'Schnelle und sichere Überweisungen', 'why6.desc': 'Mit Ihrer QR-IBAN-Karte kopieren Kunden IBAN und Empfängername fehlerfrei per Fingertipp — kein Warten an der Kasse, keine falschen Überweisungen.',
+                'why7.tag': 'Direkt erreichbar', 'why7.title': 'Kunden erreichen Sie ganz einfach', 'why7.desc': 'Per Fingertipp — ohne Nummer zu speichern — schreiben Kunden Ihnen per WhatsApp, rufen an oder lassen sich den Weg zeigen und bestellen mühelos.',
+                'why8.tag': 'Markenauftritt', 'why8.title': 'Vertrauen vom ersten Eindruck an', 'why8.desc': 'Ein modernes QR-Menü auf dem Tisch, QR-IBAN per Fingertipp an der Kasse und kontaktlose NFC-Karten machen Ihr Geschäft sofort professionell, ordentlich und vertrauenswürdig.',
                 'sav.tag': 'Smarte Infrastruktur statt laufender Kosten', 'sav.title': 'Einmal einrichten, jahrelang sparen', 'sav.desc': 'Ersetzen Sie wiederkehrende Druckkosten, monatliche Website-Mieten und verpasste Bewertungs- oder Followerchancen durch eine dauerhafte digitale Lösung.', 'sav.btn': 'Paketangebot erstellen →',
                 'cnt.desc': 'Rufen Sie uns für QR-Menüs, QR-IBAN-Karten, individuelle HTML-Websites oder NFC-Karten direkt an. Oder erstellen Sie unten über die Mehrfachauswahl eine passende WhatsApp-Anfrage.', 'cnt.line1': 'MT Digital', 'cnt.qrDesc': 'Am Computer? Scannen Sie den QR-Code mit der Smartphone-Kamera, um sofort einen WhatsApp-Chat zu starten.',
                 'form.desc': 'Wählen Sie einzelne Leistungen oder ein Komplettpaket und fordern Sie schnell ein Angebot per WhatsApp an.', 'cb.menuTitle': 'Digitales HTML-QR-Menü', 'cb.menuSub': 'Schnelles Menü für Ihre Tische', 'cb.ibanTitle': 'QR-IBAN-Karte', 'cb.ibanSub': 'IBAN und Namen mit einem Klick kopieren', 'cb.webTitle': 'Individuelle Website', 'cb.webSub': 'Mobiloptimierte HTML-Website', 'cb.googleTitle': 'Google-Bewertungskarte', 'cb.googleSub': 'Mehr 5-Sterne-Bewertungen', 'cb.instaTitle': 'Instagram- & WhatsApp-Karte', 'cb.instaSub': 'Kontaktloser Direktlink',
@@ -4698,7 +4712,7 @@
             html: {
                 'nav.menus': 'QR-Menüs <span class="badge-live">Live</span>', 'nav.iban': 'QR-IBAN-Karten <span class="badge-new">Neu</span>',
                 'hero.title': 'Digitale Lösungen der nächsten Generation <br><span class="text-gradient">Digitale Menüs &amp; kontaktlose Services</span>',
-                'hero.desc': 'Für Cafés, Restaurants und lokale Unternehmen weltweit verbessern wir den Kundenservice mit blitzschnellen <strong>HTML-QR-Menüs</strong>, <strong>QR-IBAN-Karten</strong> zum Kopieren mit einem Fingertipp, individuell gestalteten <strong>Unternehmenswebsites</strong>, <strong>WhatsApp-Bestellkarten</strong> mit vorbereiteter Nachricht, <strong>QMOVE-App-Karten</strong> für Google-Play-Downloads sowie <strong>NFC-/QR-Karten für Google-Bewertungen, Instagram und WhatsApp</strong>.',
+                'hero.desc': 'Für Cafés, Restaurants und lokale Unternehmen: blitzschnelle <strong>HTML-QR-Menüs</strong>, <strong>QR-IBAN-Karten</strong> zum Kopieren mit einem Fingertipp, individuelle <strong>Websites</strong>, <strong>WhatsApp-Bestellkarten</strong>, <strong>QMOVE-App-Karten</strong> für Google Play und <strong>NFC-/QR-Karten für Google-Bewertungen, Instagram und WhatsApp</strong> — für mehr Kundenkontakt.',
                 'pkg1.li1': '✓ HTML-QR-Menü <strong>oder</strong> QR-IBAN-Karte',
                 'sav.bad': '<strong style="color:#fda4af;">✕ Herkömmliche Lösung</strong>• Menüs bei jeder Preisänderung neu drucken<br>• Jährliche Hosting- und Wartungskosten<br>• IBANs vorlesen und Überweisungsfehler riskieren<br>• Kunden schwer um Bewertungen oder Follows bitten',
                 'sav.good': '<strong style="color:#6ee7b7;">✓ Mit MT Digital</strong>• Keine Druckkosten, sofortige Aktualisierungen<br>• Dauerhaft kostenloses statisches Hosting<br>• QR-IBAN fehlerfrei mit einem Klick kopieren<br>• Mehr 5-Sterne-Bewertungen und Instagram-Reichweite'
